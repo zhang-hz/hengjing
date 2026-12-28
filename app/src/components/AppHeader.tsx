@@ -15,9 +15,11 @@ const NAV: Array<{ label: string; href: string; key: HeaderSection }> = [
 export function AppHeader({
   active,
   onStart,
+  className = '',
 }: {
   active?: HeaderSection;
   onStart: () => void;
+  className?: string;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -35,7 +37,9 @@ export function AppHeader({
   }, [open]);
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-hairline/80 bg-paper/88 backdrop-blur-xl">
+    <header
+      className={`no-print sticky top-0 z-40 border-b border-hairline/80 bg-background/92 backdrop-blur-xl ${className}`}
+    >
       <div className="mx-auto flex h-[74px] max-w-[1220px] items-center justify-between px-5 sm:px-8">
         <Brand />
 

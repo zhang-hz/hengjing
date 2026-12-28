@@ -49,16 +49,10 @@ const TOOLS = [
 
 export function NpdToolsPage() {
   return (
-    <section className="mx-auto max-w-[1080px] px-5 pb-16 pt-10 sm:px-8 sm:pt-14">
+    <section className="pb-4 pt-1">
       <div className="max-w-3xl">
-        <p className="eyebrow flex items-center gap-2 text-copper">
-          <span className="size-1.5 rounded-full bg-copper" />
-          NPD 评估工具
-        </p>
-        <h1 className="mt-4 text-balance font-serif text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
-          评估 NPD，不是做一份自测就够了。
-        </h1>
-        <p className="mt-5 text-[15px] leading-8 text-ink-soft">
+        <h1 className="text-2xl font-semibold tracking-tight text-ink sm:text-[28px]">NPD 评估工具</h1>
+        <p className="mt-2 text-sm leading-7 text-ink-soft">
           不同工具回答不同问题：有的帮你找到线索，有的描述你的特质分布，有的只能由专业人员在面谈中完成。把它们混在一起，最容易得出“看病靠一个分数”的错误结论。
         </p>
       </div>
@@ -88,7 +82,7 @@ export function NpdToolsPage() {
 
       <section className="mt-12">
         <p className="eyebrow text-ink-soft">工具对照</p>
-        <h2 className="mt-2 font-serif text-3xl font-semibold text-ink">它们各自能回答什么</h2>
+        <h2 className="mt-2 text-lg font-semibold text-ink">它们各自能回答什么</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {TOOLS.map((tool) => (
             <article
@@ -113,7 +107,7 @@ export function NpdToolsPage() {
       <section className="mt-10 grid gap-5 rounded-[1.75rem] border border-ink/10 bg-pine p-6 text-cream sm:p-8">
         <div className="max-w-2xl">
           <p className="eyebrow text-copper-soft">记住这一点</p>
-          <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight">
+          <h2 className="mt-3 text-xl font-semibold leading-tight">
             结果是线索，不是身份。
           </h2>
           <p className="mt-3 text-sm leading-7 text-cream/80">

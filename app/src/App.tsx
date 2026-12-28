@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { AppHeader } from './components/AppHeader';
-import { SiteFooter } from './components/SiteFooter';
+import { AppShell, type AppSection } from './components/AppShell';
 import { ASSESSMENT_BY_ID } from './data/assessments';
 import { APP_VERSION } from './lib/constants';
 import { navigate, parseRoute, type AppRoute } from './lib/router';
@@ -32,7 +31,7 @@ interface ToastState {
   message: string;
 }
 
-function routeActive(route: AppRoute): Parameters<typeof AppHeader>[0]['active'] {
+function routeActive(route: AppRoute): AppSection | undefined {
   if (route.name === 'home') return 'home';
   if (route.name === 'npdTools') return 'npdTools';
   if (route.name === 'method') return 'method';
@@ -214,9 +213,8 @@ export default function App() {
     route.name === 'result' ? results.find((result) => result.id === route.id) : undefined;
 
   return (
-    <div className="flex min-h-screen flex-col bg-paper">
-      <AppHeader active={routeActive(route)} onStart={handleHeaderStart} />
-      <main className="flex-1">
+    <>
+      <AppShell active={routeActive(route)} latestProgress={latestProgress} onStart={handleHeaderStart}>
         {route.name === 'home' ? (
           <HomePage latestProgress={latestProgress} progressMap={progressMap} results={results} />
         ) : null}
@@ -244,11 +242,10 @@ export default function App() {
         {route.name === 'notFound' ? (
           <NotFoundView description="这个地址不存在，或测评已经下线。" title="页面不存在" />
         ) : null}
-      </main>
-      <SiteFooter />
+      </AppShell>
       <Toast toast={toast} />
       <span className="sr-only">{APP_VERSION}</span>
-    </div>
+    </>
   );
 }
 

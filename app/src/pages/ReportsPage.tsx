@@ -23,16 +23,12 @@ export function ReportsPage({
   const sorted = [...results].sort((a, b) => b.createdAt - a.createdAt);
 
   return (
-    <section className="mx-auto max-w-[1080px] px-5 pb-16 pt-10 sm:px-8 sm:pt-14">
+    <section className="pb-4 pt-1">
       <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
         <div>
-          <p className="eyebrow flex items-center gap-2 text-copper">
-            <span className="size-1.5 rounded-full bg-copper" />
-            我的报告
-          </p>
-          <h1 className="mt-4 font-serif text-4xl font-semibold tracking-tight text-ink">你的记录</h1>
-          <p className="mt-3 max-w-xl text-sm leading-7 text-ink-soft">
-            记录只保存在这台设备上。共用设备时，用完可以在这里删除。
+          <h1 className="text-2xl font-semibold tracking-tight text-ink sm:text-[28px]">我的报告</h1>
+          <p className="mt-1.5 max-w-xl text-sm text-ink-soft">
+            保存在这台设备上的结果。共用设备时，用完可以在这里删除。
           </p>
         </div>
         {results.length > 0 ? (
@@ -53,7 +49,7 @@ export function ReportsPage({
           <span className="grid size-14 place-items-center rounded-full bg-sage text-forest">
             <ClipboardList className="size-6" />
           </span>
-          <h2 className="mt-5 font-serif text-2xl font-semibold text-ink">还没有报告</h2>
+          <h2 className="mt-5 text-lg font-semibold text-ink">还没有报告</h2>
           <p className="mt-2 max-w-sm text-sm leading-7 text-ink-soft">
             完成任意一项测评后，结果会留在这里，方便你回看或带给专业人员。
           </p>

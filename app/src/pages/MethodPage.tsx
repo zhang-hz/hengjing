@@ -9,16 +9,10 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
   const [clearOpen, setClearOpen] = useState(false);
 
   return (
-    <section className="mx-auto max-w-[1080px] px-5 pb-16 pt-10 sm:px-8 sm:pt-14">
+    <section className="pb-4 pt-1">
       <div className="max-w-3xl">
-        <p className="eyebrow flex items-center gap-2 text-copper">
-          <span className="size-1.5 rounded-full bg-copper" />
-          方法与边界
-        </p>
-        <h1 className="mt-4 text-balance font-serif text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
-          先说清楚，它能做什么。
-        </h1>
-        <p className="mt-5 text-[15px] leading-8 text-ink-soft">
+        <h1 className="text-2xl font-semibold tracking-tight text-ink sm:text-[28px]">方法与边界</h1>
+        <p className="mt-2 text-sm leading-7 text-ink-soft">
           衡镜使用公开的心理测量工具，帮助你整理近期的感受和行为模式。它不是诊断，也不替代医生或心理师的专业评估。
         </p>
       </div>
