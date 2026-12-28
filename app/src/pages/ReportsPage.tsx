@@ -98,6 +98,10 @@ export function ReportsPage({
                       <Chip color="default" size="sm" variant="soft">
                         维度剖面
                       </Chip>
+                    ) : assessment.resultView === 'asrs18' ? (
+                      <Chip color="default" size="sm" variant="soft">
+                        6 项筛查 {result.computed.score} / 6
+                      </Chip>
                     ) : (
                       <>
                         <span className="font-display text-4xl leading-none text-ink">

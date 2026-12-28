@@ -1,4 +1,4 @@
-export type ScaleId = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScaleId = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs18' | 'asrs' | 'mdq';
 
 export type Tone = 'sage' | 'amber' | 'copper' | 'red' | 'neutral';
 
@@ -46,7 +46,7 @@ export interface Band {
   tone: Tone;
 }
 
-export type ScoringKind = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScoringKind = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs18' | 'asrs' | 'mdq';
 
 export interface Assessment {
   id: ScaleId;
@@ -59,7 +59,7 @@ export interface Assessment {
   /** User-facing role, e.g. 快速自筛 / 症状筛查 / 完整筛查 / 维度剖面. */
   roleLabel: string;
   /** Optional result presentation; defaults to the single-score report. */
-  resultView?: 'score' | 'pdq4' | 'pid5sf';
+  resultView?: 'score' | 'pdq4' | 'pid5sf' | 'asrs18';
   icon: IconName;
   accent: string;
   /** Short card copy. */

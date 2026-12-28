@@ -1,4 +1,5 @@
 import type { Assessment } from '../types';
+import { asrs18 } from './asrs18';
 import { pid5sf } from './pid5sf';
 import { pdq4 } from './pdq4';
 
@@ -384,9 +385,9 @@ const pcl5: Assessment = {
 const asrs: Assessment = {
   id: 'asrs',
   order: 5,
-  code: 'ASRS-v1.1',
-  name: 'ASRS 成人注意缺陷 / 多动初筛',
-  fullName: 'Adult ADHD Self-Report Scale v1.1 · Part A',
+  code: 'ASRS-v1.1 · 6 项',
+  name: 'ASRS 6 项快速筛查',
+  fullName: 'Adult ADHD Self-Report Scale v1.1 · 6-Item Screener',
   category: '注意与执行功能',
   categoryKey: 'attention',
   roleLabel: '快速筛查',
@@ -419,32 +420,32 @@ const asrs: Assessment = {
     {
       id: 'asrs-1',
       positiveFrom: 2,
-      text: '当一件事情里最难的部分已经完成后，你有多经常在收尾、处理最后细节时遇到困难？',
+      text: '一旦完成任何计划中最具挑战的部分之后，你多常有完成计划最后细节的困难？',
     },
     {
       id: 'asrs-2',
       positiveFrom: 2,
-      text: '当你需要做一件讲究条理的事情时，你有多经常难以把事情安排得井井有条？',
+      text: '当必须从事需要有组织规划性的任务时，你会多常有困难井然有序地去做？',
     },
     {
       id: 'asrs-3',
       positiveFrom: 2,
-      text: '你有多经常忘记约定或需要履行的事情？',
+      text: '你会多常有困难记得约会或是必须要做的事？',
     },
     {
       id: 'asrs-4',
       positiveFrom: 3,
-      text: '当一件事情需要动很多脑筋时，你有多经常回避或拖延、迟迟不肯开始？',
+      text: '当有一件需要多费心思考的工作时，你会多常逃避或是延后开始去做？',
     },
     {
       id: 'asrs-5',
       positiveFrom: 3,
-      text: '当你必须长时间坐着时，你有多经常手脚不停地动来动去、坐立不安？',
+      text: '当你必须长时间坐着时，你会多常坐不安稳或扭动手脚？',
     },
     {
       id: 'asrs-6',
       positiveFrom: 3,
-      text: '你有多经常感到自己过于亢奋、停不下来，好像身体里装了一台马达在驱使你？',
+      text: '你会多常像被马达所驱动一样，觉得自己过度地活跃，不得不做事情？',
     },
   ],
   options: asrsOptions,
@@ -458,7 +459,7 @@ const asrs: Assessment = {
   scoreLabel: '阳性条目',
   scoreUnit: '项',
   source: 'Kessler et al. (2005); ASRS v1.1 © NYU & Harvard',
-  resultTag: 'ASRS',
+  resultTag: 'ASRS-6',
 };
 
 const mdq: Assessment = {
@@ -577,7 +578,7 @@ const mdq: Assessment = {
   resultTag: 'MDQ',
 };
 
-export const ASSESSMENTS: Assessment[] = [pdq4, pid5sf, npd, phq9, gad7, pcl5, asrs, mdq];
+export const ASSESSMENTS: Assessment[] = [pdq4, pid5sf, asrs18, npd, phq9, gad7, pcl5, asrs, mdq];
 
 export const ASSESSMENT_BY_ID = Object.fromEntries(
   ASSESSMENTS.map((assessment) => [assessment.id, assessment]),

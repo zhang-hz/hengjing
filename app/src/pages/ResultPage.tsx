@@ -18,6 +18,7 @@ import { formatDate, formatDuration } from '../lib/format';
 import { buildNarrative } from '../lib/narrative';
 import { navigate } from '../lib/router';
 import type { Assessment, ComputedResult, ResultRecord } from '../types';
+import { Asrs18Report } from './Asrs18Report';
 import { Pid5Report } from './Pid5Report';
 import { PdqReport } from './PdqReport';
 
@@ -49,6 +50,9 @@ export function ResultPage({
   }
   if (assessment.scoring === 'pid5sf') {
     return <Pid5Report assessment={assessment} notify={notify} result={result} />;
+  }
+  if (assessment.scoring === 'asrs18') {
+    return <Asrs18Report assessment={assessment} notify={notify} result={result} />;
   }
 
   const computed = result.computed;

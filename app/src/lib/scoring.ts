@@ -111,6 +111,25 @@ function safetyForPdq4(answers: Record<string, number>): SafetyAlert | undefined
   };
 }
 
+const ASRS18_SCREENER: Array<{ item: number; positiveFrom: number }> = [
+  { item: 4, positiveFrom: 2 },
+  { item: 5, positiveFrom: 2 },
+  { item: 9, positiveFrom: 2 },
+  { item: 6, positiveFrom: 3 },
+  { item: 10, positiveFrom: 3 },
+  { item: 14, positiveFrom: 3 },
+];
+
+function asrs18Item(answers: Record<string, number>, item: number): number {
+  return answers[`asrs18-${item}`] ?? 0;
+}
+
+function asrs18Subscale(answers: Record<string, number>, start: number, end: number): number {
+  let total = 0;
+  for (let item = start; item <= end; item += 1) total += asrs18Item(answers, item);
+  return total;
+}
+
 export function computeResult(assessment: Assessment, answers: Record<string, number>): ComputedResult {
   const base = {
     max: assessment.maxScore,
@@ -119,6 +138,55 @@ export function computeResult(assessment: Assessment, answers: Record<string, nu
   };
 
   switch (assessment.scoring) {
+    case 'asrs18': {
+      const screenPositiveCount = ASRS18_SCREENER.filter(
+        (entry) => asrs18Item(answers, entry.item) >= entry.positiveFrom,
+      ).length;
+      const inattention = asrs18Subscale(answers, 1, 9);
+      const hyperactive = asrs18Subscale(answers, 10, 18);
+      const subscales: SubscaleScore[] = [
+        {
+          key: 'inattention',
+          label: 'A 部分：注意缺陷（9 项）',
+          score: inattention,
+          max: 36,
+          cutoff: 17,
+          positive: inattention >= 17,
+          tone: inattention >= 24 ? 'copper' : inattention >= 17 ? 'amber' : 'sage',
+        },
+        {
+          key: 'hyperactive',
+          label: 'B 部分：多动/冲动（9 项）',
+          score: hyperactive,
+          max: 36,
+          cutoff: 17,
+          positive: hyperactive >= 17,
+          tone: hyperactive >= 24 ? 'copper' : hyperactive >= 17 ? 'amber' : 'sage',
+        },
+      ];
+      const screenPositive = screenPositiveCount >= 4;
+      const highSymptom = inattention >= 24 || hyperactive >= 24;
+      const mediumSymptom = inattention >= 17 || hyperactive >= 17;
+      let verdict = screenPositive ? '6 项筛查达到界值' : '6 项筛查未达到界值';
+      if (!screenPositive && highSymptom) verdict += '；症状群分数较高';
+      return {
+        ...base,
+        score: screenPositiveCount,
+        band: bandFor(assessment, screenPositiveCount),
+        positive: screenPositive,
+        verdict,
+        counted:
+          '6 项快速筛查按各自阈值计数（≥4 为筛查阳性）；A 部分 9 项与 B 部分 9 项分别为 0–36 分。6 项筛查是 18 项中的一部分，不等同于 18 项症状清单的 A 部分。',
+        subscales,
+        actionLevel:
+          screenPositive || highSymptom
+            ? 'evaluate'
+            : mediumSymptom || screenPositiveCount === 3
+              ? 'discuss'
+              : 'routine',
+      };
+    }
+
     case 'pid5sf': {
       const facetScores = PID5_FACETS.map((facet) => {
         const total = facet.items.reduce((sum, itemNumber) => sum + (answers[`pid5-${itemNumber}`] ?? 0), 0);

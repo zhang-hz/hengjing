@@ -11,14 +11,14 @@
 | PHQ-9 | 9 | 0–3，总分 0–27 | ≥10 | 抑郁症状筛查 |
 | GAD-7 | 7 | 0–3，总分 0–21 | ≥10 | 焦虑症状筛查 |
 | PCL-5 | 20 | 0–4，总分 0–80 | ≥33 | 创伤后应激症状筛查 |
-| ASRS-v1.1 完整版 | 18 | Part A 筛查 + Part B 症状严重度 | Part A ≥4 | 成人注意缺陷/多动主测 |
-| ASRS-v1.1 Part A | 6 | 落在阴影区间的条目数 0–6 | ≥4 | 快速筛查 |
+| ASRS-v1.1 完整版 | 18 | A/B 两个症状群各 9 项（0–36）；嵌 6 项快速筛查 | 6 项筛查 ≥4；A/B 参考区间 17/24 | 成人注意缺陷/多动主测 |
+| ASRS-v1.1 6 项快速筛查 | 6 | 落在阈值区间的条目数 0–6 | ≥4 | 快速筛查 |
 | MDQ | 13+2 | 症状条目 ≥7、同时期发生、中度以上损害 | 三条件同时满足 | 双相谱系筛查 |
 | SCL-90 | 90 | 0–4；9 个症状维度 | 按维度常模/均分 | 整体症状自评（待准入） |
 | HCL-32 | 32 | 二分/多选；轻躁狂症状 | 按原始研究界值 | 轻躁狂自评（待准入，补充 MDQ） |
 | PSQI | 19 | 7 个成分；总分 0–21 | >5 提示睡眠质量差 | 睡眠质量自评（待准入） |
 
-当前实现状态：PDQ-4+ 完整版与 PID-5-SF 已接入（中文条目待临床复核）；ASRS-18 主测、SCL-90、HCL-32、PSQI 仍待接入。
+当前实现状态：PDQ-4+ 完整版、PID-5-SF 与 ASRS-18 已接入（中文条目待临床复核）；SCL-90、HCL-32、PSQI 仍待接入。
 
 ## 工具层级约束
 
@@ -80,6 +80,14 @@ PID-5-SF 是 DSM-5 人格障碍替代模型 Criterion B 的 100 题自评：25 �
 
 52 题，测量夸大型与脆弱型病理性自恋，共 7 个一阶维度、2 个高阶维度。仅作为可选研究模块；没有经核验的规范中文版时不在线提供。若上线，只在结果中明确它不是诊断工具，并报告维度剖面，不设诊断界值。
 
+### ASRS-18 实现说明
+
+- 完整 18 项症状清单：条目 1–9 为 A 部分（注意缺陷症状），条目 10–18 为 B 部分（多动/冲动症状）；各 9 项，总分均 0–36。
+- 18 项清单的临床参考区间为 A/B 各自 0–16、17–23、≥24；本实现只用这些区间提示进一步评估，不作诊断、不判断亚型。
+- 6 项快速筛查（WHO 6Q）是嵌在 18 项中的 6 个核心条目，阈值与原 6 项筛查相同：条目 4、5、9 以“有时”起，条目 6、10、14 以“经常”起；≥4 项阳性为筛查阳性。
+- **命名澄清**：6 项快速筛查常被简称为“Part A 短筛”，但它与 18 项清单的 A 部分（9 项注意缺陷）不是同一个计分。本项目 UI 将快速筛查标为“ASRS 6 项快速筛查”，将完整版中的 A/B 标为“两个症状群”。
+- A/B 分数和 6 项筛查均不能替代童年期起病、跨场景表现和功能损害评估。
+
 ### 不在线实施的诊断工具
 
 #### SCID-5-PD 与 SCID-5-SPQ
@@ -120,6 +128,7 @@ DSM-5 人格障碍替代模型。完整版 220 题；25 题简版为 PID-5-BF。
 - Maples JL, et al. Testing whether the DSM-5 personality disorder trait model can be measured with a reduced set of items: An item response theory investigation of the Personality Inventory for DSM-5. Psychol Assess. 2015;27(4):1195–1210.
 - Fang S, et al. Personality Inventory for DSM-5 in China: Evaluation of DSM-5 and ICD-11 Trait Structure and Continuity With Personality Disorder Types. Front Psychiatry. 2021;12:635214.
 - Kessler RC, et al. The WHO Adult ADHD Self-Report Scale (ASRS). Psychol Med. 2005;35(2):245–256.
+- Adult ADHD Self-Report Scale (ASRS) v1.1 Symptom Checklist, 18-item version. New York University & Ronald C. Kessler; Chinese translation by Susan Shur-Fen Gau.
 - Hirschfeld RMA, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873–1875.
 - Yang HC, et al. Validity of the Chinese version Mood Disorder Questionnaire (MDQ) and the optimal cutoff screening bipolar disorders. Psychiatry Res. 2011;189(3):446–450.
 - Pincus AL, et al. Initial construction and validation of the Pathological Narcissism Inventory. Psychol Assess. 2009;21(3):365–379.

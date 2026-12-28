@@ -105,7 +105,9 @@ export function HomePage({
                               <p className="text-xs font-medium text-ink">
                                 {assessment.resultView === 'pid5sf'
                                   ? '维度剖面已生成'
-                                  : `上次 ${latestResult.computed.score} / ${assessment.maxScore}`}
+                                  : assessment.resultView === 'asrs18'
+                                    ? `6 项筛查 ${latestResult.computed.score} / 6`
+                                    : `上次 ${latestResult.computed.score} / ${assessment.maxScore}`}
                               </p>
                               <Button
                                 className="mt-1 h-auto min-h-0 px-0"

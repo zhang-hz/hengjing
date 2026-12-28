@@ -6,6 +6,44 @@ function pctPhrase(value: number): string {
 
 export function buildNarrative(assessment: Assessment, result: ComputedResult): ResultNarrative {
   switch (assessment.id) {
+    case 'asrs18': {
+      const inattention = result.subscales?.find((item) => item.key === 'inattention');
+      const hyperactive = result.subscales?.find((item) => item.key === 'hyperactive');
+      const screenPositive = result.positive;
+      const highSymptom = (inattention?.score ?? 0) >= 24 || (hyperactive?.score ?? 0) >= 24;
+      const headline = screenPositive
+        ? '6 项筛查达到界值'
+        : highSymptom
+          ? '6 项筛查未达界值，症状群分数较高'
+          : '6 项筛查未达到界值';
+      const meaning = [
+        `6 项快速筛查中有 ${result.score}/6 项达到各自阈值，常用界值为 ≥4 项。`,
+        `A 部分（注意缺陷，9 项）合计 ${inattention?.score ?? 0}/36；B 部分（多动/冲动，9 项）合计 ${hyperactive?.score ?? 0}/36。`,
+        '两个症状群分数用于描述症状负荷，不代表注意缺陷型或多动冲动型的亚型诊断。',
+      ];
+      const limits = [
+        'ASRS-18 是症状自评，不是诊断；诊断还需要童年早期起病、跨场景表现、明确的功能损害和专业临床访谈。',
+        '焦虑、抑郁、睡眠不足、创伤、物质使用、甲状腺问题或药物副作用也可能造成类似表现。',
+        '6 项快速筛查与 18 项中的 A 部分（9 项注意缺陷）不是同一个计分。',
+      ];
+      const nextSteps = screenPositive || highSymptom
+        ? [
+            '建议预约有成人 ADHD 评估经验的精神科医生或临床心理师，讨论症状、童年史和功能损害。',
+            '如果能找到童年成绩单、老师评语或亲近人的反馈，会更有帮助。',
+          ]
+        : [
+            '如果这些症状持续影响工作、学习或关系，不要因为筛查未达界值就忽略。',
+            '可以先记录症状出现的场景、持续时间和睡眠情况，供专业评估参考。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我完成了 ASRS-v1.1 18 项症状清单。6 项快速筛查中有 ${result.score}/6 项达到阈值；A 部分（注意缺陷）${inattention?.score ?? 0}/36，B 部分（多动/冲动）${hyperactive?.score ?? 0}/36。我想讨论这些症状是否从童年期就存在、是否跨场景，以及它们对我生活的影响，而不是只按一个分数判断。`,
+      };
+    }
+
     case 'pid5sf': {
       const domains = result.subscales ?? [];
       const facets = result.facets ?? [];
