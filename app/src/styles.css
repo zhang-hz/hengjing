@@ -1,0 +1,273 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@theme {
+  --font-sans:
+    "HJ Sans", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui,
+    sans-serif;
+  --font-serif: "HJ Serif", "Noto Serif SC", "Songti SC", SimSun, Georgia, serif;
+  --font-display: "Instrument Serif", "HJ Serif", Georgia, serif;
+
+  --color-paper: #f3f0e8;
+  --color-paper-deep: #e9e4d8;
+  --color-cream: #fcfaf5;
+  --color-ink: #142b27;
+  --color-ink-soft: #5b6963;
+  --color-pine: #1e4b43;
+  --color-pine-deep: #0f2f2a;
+  --color-sage: #dde7da;
+  --color-sage-deep: #b9cbb9;
+  --color-copper: #bc5639;
+  --color-copper-soft: #e9bba9;
+  --color-hairline: #d9d3c7;
+  --color-alert-red: #9d3226;
+  --color-amber-deep: #96621f;
+  --color-forest: #2f6f5d;
+
+  --shadow-soft: 0 24px 80px -48px rgba(15, 47, 42, 0.36);
+  --shadow-card: 0 1px 0 rgba(20, 43, 39, 0.04), 0 18px 44px -36px rgba(15, 47, 42, 0.38);
+  --radius-4xl: 2rem;
+
+  --animate-rise: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade: fade 0.4s ease both;
+  --animate-soft-in: soft-in 0.32s ease both;
+  --animate-breathe: breathe 7s ease-in-out infinite;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes soft-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px) scale(0.995);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes breathe {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 0.55;
+    }
+    50% {
+      transform: scale(1.025);
+      opacity: 0.85;
+    }
+  }
+}
+
+/*
+ * HeroUI semantic tokens, tuned to the 衡镜 palette.
+ * These are intentionally plain CSS variables (not Tailwind theme tokens) so
+ * HeroUI components, our utilities and native form controls all agree.
+ */
+:root {
+  --background: #f3f0e8;
+  --foreground: #142b27;
+  --surface: #fcfaf5;
+  --surface-foreground: #142b27;
+  --surface-secondary: #f7f4ec;
+  --surface-secondary-foreground: #142b27;
+  --surface-tertiary: #eee9de;
+  --surface-tertiary-foreground: #142b27;
+  --overlay: #fcfaf5;
+  --overlay-foreground: #142b27;
+  --muted: #63716a;
+  --default: #ebe6da;
+  --default-foreground: #142b27;
+  --accent: #1e4b43;
+  --accent-foreground: #fbf8f0;
+  --success: #2f6f5d;
+  --success-foreground: #fbfdfb;
+  --warning: #b07b34;
+  --warning-foreground: #1e2a25;
+  --danger: #a23c30;
+  --danger-foreground: #fff9f6;
+  --border: #d9d3c7;
+  --separator: #e4dfd4;
+  --focus: #bc5639;
+  --link: #1e4b43;
+  --field-background: #fffdf8;
+  --field-foreground: #142b27;
+  --field-placeholder: #7b8781;
+  --field-border: #d9d3c7;
+  --backdrop: rgba(10, 29, 25, 0.46);
+  --radius: 0.9rem;
+  --field-radius: 1.1rem;
+  --surface-shadow: 0 1px 0 rgba(20, 43, 39, 0.04), 0 18px 44px -36px rgba(15, 47, 42, 0.38);
+  --overlay-shadow: 0 24px 70px -28px rgba(15, 47, 42, 0.42);
+  --focus-ring-width: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-feature-settings:
+    "ss01" 1,
+    "cv05" 1;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--copper, #bc5639) 22%, transparent);
+  color: var(--foreground);
+}
+
+button,
+a,
+input,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* A quiet grain keeps large warm surfaces from feeling flat. */
+.grain {
+  position: relative;
+  isolation: isolate;
+}
+
+.grain::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  content: "";
+  pointer-events: none;
+}
+
+.eyebrow {
+  font-size: 0.67rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hairline {
+  border-color: var(--border);
+}
+
+.report-surface {
+  background:
+    radial-gradient(circle at 88% 8%, rgba(188, 86, 57, 0.06), transparent 28%),
+    radial-gradient(circle at 4% 96%, rgba(30, 75, 67, 0.06), transparent 32%);
+}
+
+.tick-grid {
+  background-image: radial-gradient(rgba(20, 43, 39, 0.16) 0.75px, transparent 0.75px);
+  background-size: 14px 14px;
+}
+
+.rule-number {
+  font-family: var(--font-display);
+  font-feature-settings: "lnum" 1;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* HeroUI button size/rounding is nudged toward the app's palm-sized controls. */
+.hero-button {
+  min-height: 2.85rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+
+/* HeroUI's default control is intentionally quiet; on our cream surfaces it
+   needs a clearer edge to read as an interactive checkbox. */
+.checkbox__control {
+  border: 1px solid color-mix(in oklab, var(--foreground) 24%, transparent);
+  border-radius: 0.35rem;
+  background: var(--field-background);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #142b27 !important;
+    font-size: 11pt;
+  }
+
+  .print-page {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+
+  .print-soft-bg {
+    background: #f7f4ec !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

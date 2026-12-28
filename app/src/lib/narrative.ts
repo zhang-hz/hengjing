@@ -1,0 +1,233 @@
+import type { Assessment, ComputedResult, ResultNarrative } from '../types';
+
+function pctPhrase(value: number): string {
+  return `${value}`;
+}
+
+export function buildNarrative(assessment: Assessment, result: ComputedResult): ResultNarrative {
+  switch (assessment.id) {
+    case 'npd': {
+      const positive = result.positive;
+      const near = result.score === assessment.cutoff - 1;
+      const headline = positive
+        ? '自恋特质值得进一步评估'
+        : near
+          ? '离筛查界值只差 1 分'
+          : '这次没有达到筛查界值';
+      const meaning = positive
+        ? [
+            `9 项中勾选了 ${result.score} 项，达到 PDQ-4+ NPD 分量表的常用界值（≥5）。`,
+            '它提示夸大的自我感、特权感、渴求赞赏或共情困难等特质可能比较突出。',
+            '这不等于 NPD。诊断还要看这些模式是否长期、跨场景，并造成明显困扰或损害。',
+          ]
+        : near
+          ? [
+              `9 项中勾选了 ${result.score} 项，距离常用界值只差 1 分。`,
+              '接近界值本身不说明有问题；值得留意的是这些特质是否反复影响你的关系、工作或情绪。',
+            ]
+          : [
+              `9 项中勾选了 ${result.score} 项，低于常用界值（≥5）。`,
+              '这只说明这次自评没有达到筛查阳性，不等于排除 NPD，也不说明你没有相关困扰。',
+            ];
+      const limits = [
+        '9 个条目偏向外显的夸大型表述，不能充分识别隐性 / 脆弱型自恋。',
+        '近期躁狂、物质使用或强烈压力会影响作答；有些人也会低估自己的困难。',
+      ];
+      const nextSteps = positive
+        ? [
+            '如果这些模式反复影响关系、工作或让你痛苦，预约精神科或临床心理科做一次正式评估。',
+            '带上 1–2 个具体场景，比只报一个分数更有用。',
+          ]
+        : [
+            '如果困扰仍然持续，不必因为分数低就忽略它。',
+            '可以带着具体情境与专业人员讨论，而不是用分数给自己或别人定性。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 PDQ-4+ 的 NPD 分量表，9 项里勾选 ${result.score} 项。我想讨论这些特质是否长期存在、对生活造成了什么影响，而不是只要一个标签。`,
+      };
+    }
+
+    case 'phq9': {
+      const headline = `${result.band.label}抑郁症状`;
+      const meaning = [
+        `总分 ${result.score}/27，落在「${result.band.label}」范围。分数越高，过去两周的抑郁症状负担越重。`,
+        '它描述的是最近两周，不是你的全部。',
+      ];
+      const limits = [
+        '不能单独诊断抑郁症，还需要临床访谈、病程和功能损害评估。',
+        '躯体疾病、药物、物质使用、睡眠不足、丧亲等也可能造成类似症状。',
+      ];
+      const nextSteps =
+        result.score >= 15
+          ? ['建议尽快预约精神科或心理科进行评估。', '如果正在接受治疗，请把结果带给你的医生或咨询师。']
+          : result.score >= 10
+            ? ['建议预约专业人员，确认症状持续多久、对生活影响多大。', '可以先记录睡眠、精力和兴趣的变化，帮助评估。']
+            : result.score >= 5
+              ? ['先观察症状是否持续或加重；如果影响生活，预约评估。', '照顾好睡眠、饮食和活动量，别独自硬撑。']
+              : ['目前可先保持观察；如果之后持续低落或影响生活，再寻求评估。', '如果某一项对你影响很大，也可以直接告诉专业人员。'];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 PHQ-9，总分 ${result.score}/27，属于「${result.band.label}」范围。我想讨论是否需要进一步评估，以及这些症状持续多久、对生活影响多大。`,
+      };
+    }
+
+    case 'gad7': {
+      const headline = `${result.band.label}焦虑症状`;
+      const meaning = [
+        `总分 ${result.score}/21，落在「${result.band.label}」范围。`,
+        '它主要反映担心、紧张、放松困难和躯体唤起，不能区分焦虑的具体来源。',
+      ];
+      const limits = [
+        '不能单独诊断广泛性焦虑障碍。',
+        '惊恐、社交焦虑、创伤反应、强迫、抑郁或身体原因都可能造成类似表现。',
+      ];
+      const nextSteps =
+        result.score >= 15
+          ? ['建议尽快预约精神科或心理科。', '如果焦虑已经影响睡眠、工作或外出，不要等到撑不住再求助。']
+          : result.score >= 10
+            ? ['建议预约专业人员进一步评估。', '可以先记录焦虑出现的场景和身体反应。']
+            : result.score >= 5
+              ? ['留意焦虑是否持续或加重；如果影响生活，预约评估。', '规律作息、减少咖啡因，可能有助于观察变化。']
+              : ['目前可先保持观察；如果之后持续紧张或影响生活，再寻求评估。'];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 GAD-7，总分 ${result.score}/21，属于「${result.band.label}」范围。我想讨论这是否值得进一步评估，以及它对我的生活和睡眠有什么影响。`,
+      };
+    }
+
+    case 'pcl5': {
+      const positive = result.positive;
+      const headline = positive ? '创伤后应激症状值得进一步评估' : '这次没有达到筛查界值';
+      const meaning = positive
+        ? [
+            `总分 ${result.score}/80，达到常用筛查界值（≥33）。`,
+            '它提示创伤后应激症状可能已经在影响你的生活。',
+            '四个症状群中，你看上去最重的是「${topCluster(result)}」。',
+          ]
+        : [
+            `总分 ${result.score}/80，低于常用筛查界值（≥33）。`,
+            '这不能排除创伤后应激，尤其在创伤发生不久、症状波动或你最近才愿意谈及时。',
+          ];
+      const limits = [
+        'PCL-5 不能单独诊断 PTSD；诊断还需要创伤暴露、病程超过 1 个月和功能损害。',
+        '如果不适主要来自近期事件、丧亲或持续的不安全环境，解释会不同。',
+      ];
+      const nextSteps = positive
+        ? [
+            '建议预约有创伤治疗经验的精神科医生或临床心理师。',
+            '如果创伤不足 1 个月，优先寻求急性支持，不要只等量表结果。',
+          ]
+        : [
+            '如果症状持续或影响生活，即使分数不高，也值得和专业人员谈谈。',
+            '若你正处于不安全环境，请先联系可信任的人或当地紧急服务。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 PCL-5，总分 ${result.score}/80。我想讨论这些症状是否与一次创伤经历有关，以及是否需要进一步评估或治疗。`,
+      };
+    }
+
+    case 'asrs': {
+      const positive = result.positive;
+      const headline = positive ? '注意与多动症状值得进一步评估' : '这次没有达到筛查界值';
+      const meaning = positive
+        ? [
+            `6 项中有 ${result.score} 项落在各自的阳性区间（界值 4）。`,
+            '它提示注意、组织、拖延或坐立不安可能已经比较突出。',
+          ]
+        : [
+            `6 项中有 ${result.score} 项落在阳性区间（界值 4）。`,
+            '这不能排除 ADHD；本量表只覆盖当前症状，不回顾童年。',
+          ];
+      const limits = [
+        '不能诊断 ADHD，也不能判断具体亚型。',
+        '焦虑、抑郁、睡眠不足、创伤、酒精或药物也可能造成类似表现。',
+        '诊断还需要 12 岁前起病、跨场景表现和明确的功能损害。',
+      ];
+      const nextSteps = positive
+        ? [
+            '建议找有成人 ADHD 评估经验的医生或临床心理师。',
+            '如果还能找到童年成绩单、老师评语或他人反馈，会很有帮助。',
+          ]
+        : [
+            '如果注意力问题持续影响工作或关系，不要因为分数低就忽略。',
+            '可以记录问题出现的场景、持续时间和睡眠状况，供专业评估参考。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 ASRS-v1.1 Part A，6 项中有 ${result.score} 项阳性。我想讨论这是否符合成人 ADHD 的评估指征，以及童年表现和功能损害。`,
+      };
+    }
+
+    case 'mdq': {
+      const positive = result.positive;
+      const symptomCount = result.score;
+      const concurrence = result.conditions?.[1]?.met ?? false;
+      const impairment = result.conditions?.[2];
+      const headline = positive
+        ? '符合双相谱系筛查标准'
+        : symptomCount >= 7
+          ? '症状条目偏高，但三项条件未同时满足'
+          : '未达到 MDQ 筛查标准';
+      const meaning = positive
+        ? [
+            `13 个症状条目中有 ${symptomCount} 项为“是”，并同时满足同时期发生和功能损害条件。`,
+            '它提示你可能经历过需要专业评估的心境高涨或活动增加。',
+          ]
+        : symptomCount >= 7
+          ? [
+              `症状条目为 ${symptomCount}/13。`,
+              concurrence
+                ? `功能损害为「${impairment?.detail ?? '未知'}」，未达到中度或以上。`
+                : '这些症状没有被确认曾在同一时期发生。',
+              '所以按 MDQ 原始标准，本次不算筛查阳性；但仍值得与专业人员讨论。',
+            ]
+          : [
+              `13 个症状条目中有 ${symptomCount} 项为“是”，低于 7 项。`,
+              '阴性不能排除双相，尤其在目前处于抑郁期、过去只有轻躁狂时。',
+            ];
+      const limits = [
+        'MDQ 是筛查工具，不是诊断；普通人群中误报率不低。',
+        '物质使用、睡眠剥夺、甲状腺问题、ADHD、边缘型特质等也可能造成类似表现。',
+      ];
+      const nextSteps = positive
+        ? ['建议预约精神科进行评估，尤其是近期有严重失眠、冲动或自伤风险时。', '如果目前情绪低落，也请告诉医生过去是否有过“状态特别高”的时期。']
+        : symptomCount >= 7
+          ? ['建议把具体症状和发生时间带到精神科或心理科讨论。', '如果正在经历明显抑郁、失眠或冲动，请不要等待。']
+          : ['如果之后出现明显的精力、睡眠或冲动变化，再告知医生。', '如果正在治疗抑郁但效果不好，可以请医生重新评估双相的可能。'];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 MDQ，13 个症状条目中有 ${symptomCount} 项为“是”。我想讨论这些变化是否值得进一步评估，尤其是在我的抑郁治疗背景下。`,
+      };
+    }
+  }
+}
+
+function topCluster(result: ComputedResult): string {
+  if (!result.clusters?.length) return '症状群';
+  const sorted = [...result.clusters].sort((a, b) => b.score / b.max - a.score / a.max);
+  return sorted[0].label;
+}
+
+export function countPhrase(result: ComputedResult): string {
+  return pctPhrase(result.score);
+}

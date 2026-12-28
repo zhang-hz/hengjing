@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+server/internal/web/dist/*
+!server/internal/web/dist/.keep
