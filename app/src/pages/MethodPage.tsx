@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Button, Chip } from '@heroui/react';
+import { Accordion, Button, Card, Chip, Table } from '@heroui/react';
 import { ArrowUpRight, ChevronDown, LockKeyhole, ShieldCheck } from 'lucide-react';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { ASSESSMENTS } from '../data/assessments';
@@ -38,11 +38,10 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
       <section className="mt-12">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="eyebrow text-ink-soft">当前工具</p>
-            <h2 className="mt-2 font-serif text-3xl font-semibold text-ink">工具与判读方式</h2>
+            <p className="text-xs font-medium text-ink-soft">当前工具</p>
+            <h2 className="mt-2 text-lg font-semibold text-ink">工具与判读方式</h2>
           </div>
           <Button
-            className="rounded-full text-ink-soft"
             onPress={() => navigate('/npd-tools')}
             size="sm"
             variant="tertiary"
@@ -52,31 +51,36 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
           </Button>
         </div>
 
-        <div className="mt-6 overflow-hidden rounded-[1.5rem] border border-hairline/90 bg-cream">
-          <div className="hidden grid-cols-[1.1fr_2fr_0.8fr_1.2fr] gap-4 border-b border-hairline px-5 py-3 text-xs font-semibold text-ink-soft md:grid">
-            <span>工具</span>
-            <span>作用</span>
-            <span>定位</span>
-            <span>判断依据</span>
-          </div>
-          {ASSESSMENTS.map((assessment) => (
-            <div
-              className="grid gap-2 border-b border-hairline/70 px-5 py-4 last:border-0 md:grid-cols-[1.1fr_2fr_0.8fr_1.2fr] md:items-center md:gap-4"
-              key={assessment.id}
-            >
-              <div>
-                <p className="text-sm font-semibold text-ink">{assessment.name}</p>
-                <p className="mt-0.5 text-xs text-ink-soft">{assessment.code}</p>
-              </div>
-              <p className="text-sm leading-6 text-ink-soft">{assessment.cardDescription}</p>
-              <div>
-                <Chip color="default" size="sm" variant="soft">
-                  {assessment.roleLabel}
-                </Chip>
-              </div>
-              <p className="text-sm leading-6 text-ink-soft">{assessment.facts.threshold}</p>
-            </div>
-          ))}
+        <div className="mt-6">
+          <Table>
+            <Table.ScrollContainer>
+              <Table.Content aria-label="当前测评工具" className="min-w-[760px]">
+                <Table.Header>
+                  <Table.Column isRowHeader>工具</Table.Column>
+                  <Table.Column>作用</Table.Column>
+                  <Table.Column>定位</Table.Column>
+                  <Table.Column>判断依据</Table.Column>
+                </Table.Header>
+                <Table.Body>
+                  {ASSESSMENTS.map((assessment) => (
+                    <Table.Row id={assessment.id} key={assessment.id}>
+                      <Table.Cell>
+                        <p className="font-medium text-ink">{assessment.name}</p>
+                        <p className="mt-0.5 text-[11px] text-ink-soft">{assessment.code}</p>
+                      </Table.Cell>
+                      <Table.Cell>{assessment.cardDescription}</Table.Cell>
+                      <Table.Cell>
+                        <Chip color="default" size="sm" variant="soft">
+                          {assessment.roleLabel}
+                        </Chip>
+                      </Table.Cell>
+                      <Table.Cell>{assessment.facts.threshold}</Table.Cell>
+                    </Table.Row>
+                  ))}
+                </Table.Body>
+              </Table.Content>
+            </Table.ScrollContainer>
+          </Table>
         </div>
       </section>
 
@@ -135,10 +139,9 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
                 </p>
                 <div className="mt-4">
                   <Button
-                    className="rounded-full text-danger"
                     onPress={() => setClearOpen(true)}
                     size="sm"
-                    variant="tertiary"
+                    variant="danger"
                   >
                     清除这台设备的全部记录
                   </Button>
@@ -149,24 +152,25 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
         </Accordion>
       </section>
 
-      <section className="mt-10 rounded-[1.5rem] border border-hairline/90 bg-cream p-6 sm:p-8">
-        <p className="eyebrow text-ink-soft">需要立即帮助</p>
-        <h2 className="mt-2 font-serif text-2xl font-semibold text-ink">如果现在很难受</h2>
-        <p className="mt-3 max-w-2xl text-sm leading-7 text-ink-soft">
-          不要等到做完测评。找一个可信任的人陪着你，拨打下面的电话，或前往最近的医院急诊。
-        </p>
-        <div className="mt-5 flex flex-wrap gap-2">
-          <a className="rounded-full bg-pine px-5 py-2.5 text-sm font-semibold text-cream" href="tel:12356">
+      <Card className="mt-10">
+        <Card.Header>
+          <Card.Title>如果现在很难受</Card.Title>
+          <Card.Description>
+            不要等到做完测评。找一个可信任的人陪着你，拨打下面的电话，或前往最近的医院急诊。
+          </Card.Description>
+        </Card.Header>
+        <Card.Footer className="flex flex-wrap gap-2">
+          <Button onPress={() => { window.location.href = 'tel:12356'; }} size="sm">
             全国心理援助热线 12356
-          </a>
-          <a className="rounded-full border border-hairline px-5 py-2.5 text-sm font-semibold text-ink" href="tel:120">
+          </Button>
+          <Button onPress={() => { window.location.href = 'tel:120'; }} size="sm" variant="secondary">
             急救 120
-          </a>
-          <a className="rounded-full border border-hairline px-5 py-2.5 text-sm font-semibold text-ink" href="tel:110">
+          </Button>
+          <Button onPress={() => { window.location.href = 'tel:110'; }} size="sm" variant="secondary">
             报警 110
-          </a>
-        </div>
-      </section>
+          </Button>
+        </Card.Footer>
+      </Card>
 
       <p className="mt-8 text-xs leading-6 text-ink-soft">
         以上信息用于自我了解和与专业人员沟通，不构成医疗建议。正式诊断与治疗请咨询具备资质的专业人员。
@@ -197,10 +201,12 @@ function Principle({
   text: string;
 }) {
   return (
-    <div className="rounded-[1.5rem] border border-hairline/90 bg-cream p-5 sm:p-6">
-      <span className="grid size-10 place-items-center rounded-2xl bg-sage text-forest">{icon}</span>
-      <h2 className="mt-4 text-base font-semibold text-ink">{title}</h2>
-      <p className="mt-2 text-sm leading-7 text-ink-soft">{text}</p>
-    </div>
+    <Card>
+      <Card.Header>
+        <span className="text-forest">{icon}</span>
+        <Card.Title>{title}</Card.Title>
+        <Card.Description>{text}</Card.Description>
+      </Card.Header>
+    </Card>
   );
 }

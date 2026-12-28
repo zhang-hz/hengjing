@@ -1,4 +1,4 @@
-import { Button, Chip } from '@heroui/react';
+import { Button, Card, Chip } from '@heroui/react';
 import { ArrowRight, BookOpen, MoveRight } from 'lucide-react';
 import { navigate } from '../lib/router';
 
@@ -57,9 +57,11 @@ export function NpdToolsPage() {
         </p>
       </div>
 
-      <section className="mt-10 rounded-[1.75rem] border border-hairline/90 bg-cream p-6 sm:p-8">
-        <p className="eyebrow text-ink-soft">一个更完整的路径</p>
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <Card className="mt-10">
+        <Card.Header>
+          <Card.Title>一个更完整的路径</Card.Title>
+        </Card.Header>
+        <Card.Content className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             ['01', '自评初筛', '完整 PDQ-4+，看 12 类人格特质'],
             ['02', '维度剖面', 'PID-5-SF，看 25 个具体特质'],
@@ -77,46 +79,45 @@ export function NpdToolsPage() {
               ) : null}
             </div>
           ))}
-        </div>
-      </section>
+        </Card.Content>
+      </Card>
 
       <section className="mt-12">
-        <p className="eyebrow text-ink-soft">工具对照</p>
+        <p className="text-xs font-medium text-ink-soft">工具对照</p>
         <h2 className="mt-2 text-lg font-semibold text-ink">它们各自能回答什么</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {TOOLS.map((tool) => (
-            <article
-              className="rounded-[1.5rem] border border-hairline/90 bg-cream p-5 sm:p-6"
-              key={tool.name}
-            >
+            <Card key={tool.name}>
+              <Card.Header>
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <h3 className="font-serif text-xl font-semibold text-ink">{tool.name}</h3>
+                  <h3 className="text-lg font-semibold text-ink">{tool.name}</h3>
                   <p className="mt-1 text-xs text-ink-soft">{tool.meta}</p>
                 </div>
                 <Chip color={tool.color} size="sm" variant="soft">
                   {tool.role}
                 </Chip>
               </div>
-              <p className="mt-3 text-sm leading-7 text-ink-soft">{tool.description}</p>
-            </article>
+              <Card.Description>{tool.description}</Card.Description>
+              </Card.Header>
+            </Card>
           ))}
         </div>
       </section>
 
-      <section className="mt-10 grid gap-5 rounded-[1.75rem] border border-ink/10 bg-pine p-6 text-cream sm:p-8">
+      <Card className="mt-10">
+        <Card.Content className="grid gap-5">
         <div className="max-w-2xl">
-          <p className="eyebrow text-copper-soft">记住这一点</p>
+          <p className="text-xs font-medium text-ink-soft">记住这一点</p>
           <h2 className="mt-3 text-xl font-semibold leading-tight">
             结果是线索，不是身份。
           </h2>
-          <p className="mt-3 text-sm leading-7 text-cream/80">
+          <p className="mt-3 text-sm leading-7 text-ink-soft">
             自恋特质每个人都有一些。人格障碍的判断，需要看这些模式是否长期、跨场景，并造成明显困扰或损害。不要把一份自评结果变成给自己或别人的标签。
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Button
-            className="rounded-full bg-cream text-ink"
             onPress={() => navigate('/method')}
             size="sm"
           >
@@ -124,7 +125,6 @@ export function NpdToolsPage() {
             了解判读边界
           </Button>
           <Button
-            className="rounded-full"
             onPress={() => navigate('/')}
             size="sm"
             variant="secondary"
@@ -133,7 +133,8 @@ export function NpdToolsPage() {
             <ArrowRight className="size-4" />
           </Button>
         </div>
-      </section>
+        </Card.Content>
+      </Card>
     </section>
   );
 }

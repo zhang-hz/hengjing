@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Toast, toast } from '@heroui/react';
+import { Button, Toast, toast } from '@heroui/react';
 import { AppShell, type AppSection } from './components/AppShell';
 import { ASSESSMENT_BY_ID } from './data/assessments';
 import { requestServerScore } from './lib/api';
@@ -240,15 +240,12 @@ export default function App() {
 function NotFoundView({ title, description }: { title: string; description: string }) {
   return (
     <section className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center px-5 text-center">
-      <p className="eyebrow text-copper">404</p>
-      <h1 className="mt-5 font-serif text-4xl font-semibold text-ink">{title}</h1>
+      <p className="text-xs font-medium text-copper">404</p>
+      <h1 className="mt-5 text-3xl font-semibold text-ink">{title}</h1>
       <p className="mt-4 max-w-md text-sm leading-7 text-ink-soft">{description}</p>
-      <a
-        className="mt-8 inline-flex items-center rounded-full bg-pine px-6 py-3 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5"
-        href="#/"
-      >
+      <Button className="mt-8" onPress={() => navigate('/')} size="lg">
         回到首页
-      </a>
+      </Button>
     </section>
   );
 }

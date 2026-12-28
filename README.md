@@ -1,5 +1,7 @@
 # 衡镜 · HENGJING
 
+[![CI and GHCR](https://github.com/zhang-hz/hengjing/actions/workflows/ci.yml/badge.svg)](https://github.com/zhang-hz/hengjing/actions/workflows/ci.yml)
+
 面向成人的临床心理筛查 SPA。它帮助用户完成结构化自评，得到可以带进专业会谈的筛查结果，而不是给自己或别人贴诊断标签。
 
 > 筛查不是诊断。本项目不提供医疗诊断、治疗建议或紧急医疗服务。如你正处于危机，请拨打 12356、120 或 110，或前往最近医院急诊。
@@ -17,6 +19,7 @@
 - PHQ-9、GAD-7、PCL-5、MDQ 与 PDQ-4+ NPD 9 题快速自筛
 - 长量表分页作答、中断恢复、结果报告、历史记录、打印/保存 PDF
 - 方法学页面与 NPD 评估工具全景
+- 交互控件、卡片、表格、按钮、标签、进度条、折叠面板和弹窗均使用 HeroUI v3；页面不再包含自写组件样式
 - Go 服务：嵌入单文件前端、健康检查、版本信息与无状态计分接口
 - 多阶段 Docker 构建、非 root 运行、容器健康检查
 - GitHub Actions：前端构建、Go 测试/`go vet`、容器构建与冒烟测试、GHCR 发布
@@ -71,6 +74,15 @@ go test ./internal/scoring
 docker build -t hengjing .
 docker run --rm -p 8080:8080 hengjing
 ```
+
+公开镜像：
+
+```bash
+docker pull ghcr.io/zhang-hz/hengjing:latest
+docker run --rm -p 8080:8080 ghcr.io/zhang-hz/hengjing:latest
+```
+
+GHCR 包：[ghcr.io/zhang-hz/hengjing](https://github.com/users/zhang-hz/packages/container/package/hengjing)
 
 服务端点：
 

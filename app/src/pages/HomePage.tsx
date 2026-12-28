@@ -48,13 +48,13 @@ export function HomePage({
         <div className="mt-3">
           <Table>
             <Table.ScrollContainer>
-              <Table.Content aria-label="测评目录" className="min-w-[860px]">
+              <Table.Content aria-label="测评目录" className="xl:min-w-[860px]">
                 <Table.Header>
                   <Table.Column isRowHeader>测评</Table.Column>
-                  <Table.Column>类别</Table.Column>
-                  <Table.Column>题量 / 用时</Table.Column>
-                  <Table.Column>定位</Table.Column>
-                  <Table.Column>状态</Table.Column>
+                  <Table.Column className="hidden xl:table-cell">类别</Table.Column>
+                  <Table.Column className="hidden xl:table-cell">题量 / 用时</Table.Column>
+                  <Table.Column className="hidden xl:table-cell">定位</Table.Column>
+                  <Table.Column className="hidden xl:table-cell">状态</Table.Column>
                   <Table.Column className="text-end">操作</Table.Column>
                 </Table.Header>
                 <Table.Body>
@@ -78,21 +78,24 @@ export function HomePage({
                             <div>
                               <p className="font-medium text-ink">{assessment.name}</p>
                               <p className="mt-0.5 text-[11px] text-ink-soft">{assessment.code}</p>
+                              <p className="mt-0.5 text-[11px] text-ink-soft xl:hidden">
+                                {assessment.facts.items} · {assessment.facts.minutes}
+                              </p>
                             </div>
                           </div>
                         </Table.Cell>
-                        <Table.Cell>{assessment.category}</Table.Cell>
-                        <Table.Cell>
+                        <Table.Cell className="hidden xl:table-cell">{assessment.category}</Table.Cell>
+                        <Table.Cell className="hidden xl:table-cell">
                           {assessment.facts.items}
                           <br />
                           {assessment.facts.minutes}
                         </Table.Cell>
-                        <Table.Cell>
+                        <Table.Cell className="hidden xl:table-cell">
                           <Chip color="default" size="sm" variant="soft">
                             {assessment.roleLabel}
                           </Chip>
                         </Table.Cell>
-                        <Table.Cell>
+                        <Table.Cell className="hidden xl:table-cell">
                           {progress ? (
                             <div>
                               <p className="text-xs font-medium text-ink">进行中</p>
@@ -110,7 +113,6 @@ export function HomePage({
                                     : `上次 ${latestResult.computed.score} / ${assessment.maxScore}`}
                               </p>
                               <Button
-                                className="mt-1 h-auto min-h-0 px-0"
                                 onPress={() => navigate(`/result/${latestResult.id}`)}
                                 size="sm"
                                 variant="ghost"

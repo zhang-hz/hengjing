@@ -24,57 +24,6 @@
   --color-amber-deep: #90601c;
   --color-forest: #2c6b59;
 
-  --shadow-soft: 0 24px 80px -48px rgba(15, 47, 42, 0.36);
-  --shadow-card: 0 1px 0 rgba(20, 43, 39, 0.04), 0 18px 44px -36px rgba(15, 47, 42, 0.38);
-  --radius-4xl: 2rem;
-
-  --animate-rise: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-fade: fade 0.4s ease both;
-  --animate-soft-in: soft-in 0.32s ease both;
-  --animate-breathe: breathe 7s ease-in-out infinite;
-
-  @keyframes rise {
-    from {
-      opacity: 0;
-      transform: translateY(12px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes fade {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-
-  @keyframes soft-in {
-    from {
-      opacity: 0;
-      transform: translateY(6px) scale(0.995);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
-  }
-
-  @keyframes breathe {
-    0%,
-    100% {
-      transform: scale(1);
-      opacity: 0.55;
-    }
-    50% {
-      transform: scale(1.025);
-      opacity: 0.85;
-    }
-  }
 }
 
 /*
@@ -111,7 +60,8 @@
   --field-background: #ffffff;
   --field-foreground: #112824;
   --field-placeholder: #7d8a84;
-  --field-border: #d9e2df;
+  --field-border: #81978f;
+  --field-border-width: 1px;
   --backdrop: rgba(10, 29, 25, 0.46);
   --radius: 0.9rem;
   --field-radius: 1.1rem;
@@ -137,7 +87,7 @@ body {
 }
 
 ::selection {
-  background: color-mix(in oklab, var(--copper, #bc5639) 22%, transparent);
+  background: color-mix(in oklab, var(--color-copper) 22%, transparent);
   color: var(--foreground);
 }
 
@@ -146,82 +96,6 @@ a,
 input,
 label {
   -webkit-tap-highlight-color: transparent;
-}
-
-/* A quiet grain keeps large warm surfaces from feeling flat. */
-.grain {
-  position: relative;
-  isolation: isolate;
-}
-
-.grain::after {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
-  opacity: 0.035;
-  content: "";
-  pointer-events: none;
-}
-
-.eyebrow {
-  font-size: 0.67rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.hairline {
-  border-color: var(--border);
-}
-
-.report-surface {
-  background:
-    radial-gradient(circle at 88% 8%, rgba(188, 86, 57, 0.06), transparent 28%),
-    radial-gradient(circle at 4% 96%, rgba(30, 75, 67, 0.06), transparent 32%);
-}
-
-.tick-grid {
-  background-image: radial-gradient(rgba(20, 43, 39, 0.16) 0.75px, transparent 0.75px);
-  background-size: 14px 14px;
-}
-
-.rule-number {
-  font-family: var(--font-display);
-  font-feature-settings: "lnum" 1;
-}
-
-.text-balance {
-  text-wrap: balance;
-}
-
-.text-pretty {
-  text-wrap: pretty;
-}
-
-.no-scrollbar {
-  scrollbar-width: none;
-}
-
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-
-/* HeroUI button size/rounding is nudged toward the app's palm-sized controls. */
-.hero-button {
-  min-height: 2.85rem;
-  font-weight: 600;
-  letter-spacing: 0.005em;
-}
-
-/* HeroUI's default control is intentionally quiet; on our cream surfaces it
-   needs a clearer edge to read as an interactive checkbox. */
-.checkbox__control {
-  border: 1px solid color-mix(in oklab, var(--foreground) 24%, transparent);
-  border-radius: 0.35rem;
-  background: var(--field-background);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -265,9 +139,4 @@ label {
     break-inside: avoid;
   }
 
-  .print-soft-bg {
-    background: #f7f4ec !important;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
 }

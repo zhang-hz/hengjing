@@ -1,3 +1,5 @@
+import { Link } from '@heroui/react';
+
 export function BrandMark({ className = '' }: { className?: string }) {
   return (
     <svg
@@ -16,7 +18,7 @@ export function BrandMark({ className = '' }: { className?: string }) {
 
 export function Brand({ className = '' }: { className?: string }) {
   return (
-    <a
+    <Link
       aria-label="衡镜首页"
       className={`group inline-flex items-center gap-3 ${className}`}
       href="#/"
@@ -28,6 +30,6 @@ export function Brand({ className = '' }: { className?: string }) {
         <span className="font-serif text-[1.45rem] font-semibold tracking-[0.06em] text-ink">衡镜</span>
         <span className="mt-1.5 text-[9px] font-semibold tracking-[0.28em] text-ink-soft">HENGJING</span>
       </span>
-    </a>
+    </Link>
   );
 }
