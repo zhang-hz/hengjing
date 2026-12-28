@@ -10,6 +10,7 @@ import type {
   ValidityScore,
 } from '../types';
 import { PID5_DOMAINS, PID5_FACETS } from '../data/pid5sf';
+import { SCL90_FACTORS } from '../data/scl90';
 
 function bandFor(assessment: Assessment, score: number): Band {
   const band = assessment.bands.find((item) => score >= item.min && score <= item.max);
@@ -130,6 +131,17 @@ function asrs18Subscale(answers: Record<string, number>, start: number, end: num
   return total;
 }
 
+function safetyForScl90(answers: Record<string, number>): SafetyAlert | undefined {
+  const value = answers['scl90-15'];
+  if (value === undefined || value < 2) return undefined;
+  return {
+    level: value >= 4 ? 'urgent' : 'caution',
+    title: '你报告了与结束生命相关的想法',
+    message:
+      '你在 SCL-90 第 15 题“想结束自己的生命”上选择了有困扰的选项。请不要等待测评结果；尽快联系一个你信任的人或专业人员。若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。',
+  };
+}
+
 export function computeResult(assessment: Assessment, answers: Record<string, number>): ComputedResult {
   const base = {
     max: assessment.maxScore,
@@ -138,6 +150,65 @@ export function computeResult(assessment: Assessment, answers: Record<string, nu
   };
 
   switch (assessment.scoring) {
+    case 'scl90': {
+      const total = assessment.items.reduce(
+        (sum, item) => sum + (answers[item.id] ?? 1),
+        0,
+      );
+      const positiveItemCount = assessment.items.filter(
+        (item) => (answers[item.id] ?? 1) >= 2,
+      ).length;
+      const subscales: SubscaleScore[] = SCL90_FACTORS.map((factor) => {
+        const sum = factor.items.reduce(
+          (factorSum, itemNumber) => factorSum + (answers[`scl90-${itemNumber}`] ?? 1),
+          0,
+        );
+        const mean = round2(sum / factor.items.length);
+        return {
+          key: factor.key,
+          label: factor.label,
+          score: mean,
+          max: 5,
+          cutoff: 2,
+          positive: mean > 2,
+          tone: mean > 2 ? 'copper' : 'sage',
+        };
+      });
+      const positiveFactorCount = subscales.filter((factor) => factor.positive).length;
+      const conditions: ConditionCheck[] = [
+        {
+          label: '总分超过 160 分',
+          met: total > 160,
+          detail: `${total} 分`,
+        },
+        {
+          label: '阳性项目数超过 43 项',
+          met: positiveItemCount > 43,
+          detail: `${positiveItemCount} 项`,
+        },
+        {
+          label: '任一因子均分超过 2 分',
+          met: positiveFactorCount > 0,
+          detail: positiveFactorCount > 0 ? `${positiveFactorCount} 个因子` : '无',
+        },
+      ];
+      const positive = conditions.some((condition) => condition.met);
+      const safety = safetyForScl90(answers);
+      return {
+        ...base,
+        score: total,
+        band: bandFor(assessment, total),
+        positive,
+        verdict: positive ? '达到 SCL-90 常用筛查标准' : '未达到 SCL-90 常用筛查标准',
+        counted:
+          '90 个条目按 1–5 分相加；阳性项目指单项分 ≥2；9 个因子分为对应条目均分。另有 7 个附加条目（睡眠、饮食等）计入总分，不进入 9 个因子。',
+        subscales,
+        conditions,
+        safety,
+        actionLevel: positive || safety ? 'evaluate' : 'routine',
+      };
+    }
+
     case 'asrs18': {
       const screenPositiveCount = ASRS18_SCREENER.filter(
         (entry) => asrs18Item(answers, entry.item) >= entry.positiveFrom,

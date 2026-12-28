@@ -14,11 +14,11 @@
 | ASRS-v1.1 完整版 | 18 | A/B 两个症状群各 9 项（0–36）；嵌 6 项快速筛查 | 6 项筛查 ≥4；A/B 参考区间 17/24 | 成人注意缺陷/多动主测 |
 | ASRS-v1.1 6 项快速筛查 | 6 | 落在阈值区间的条目数 0–6 | ≥4 | 快速筛查 |
 | MDQ | 13+2 | 症状条目 ≥7、同时期发生、中度以上损害 | 三条件同时满足 | 双相谱系筛查 |
-| SCL-90 | 90 | 0–4；9 个症状维度 | 按维度常模/均分 | 整体症状自评（待准入） |
+| SCL-90 | 90 | 1–5；9 个症状维度 | 总分、阳性项目数与因子分 | 整体症状自评 |
 | HCL-32 | 32 | 二分/多选；轻躁狂症状 | 按原始研究界值 | 轻躁狂自评（待准入，补充 MDQ） |
 | PSQI | 19 | 7 个成分；总分 0–21 | >5 提示睡眠质量差 | 睡眠质量自评（待准入） |
 
-当前实现状态：PDQ-4+ 完整版、PID-5-SF 与 ASRS-18 已接入（中文条目待临床复核）；SCL-90、HCL-32、PSQI 仍待接入。
+当前实现状态：PDQ-4+ 完整版、PID-5-SF、ASRS-18 与 SCL-90 已接入（中文条目待临床复核）；HCL-32、PSQI 仍待接入。
 
 ## 工具层级约束
 
@@ -88,6 +88,15 @@ PID-5-SF 是 DSM-5 人格障碍替代模型 Criterion B 的 100 题自评：25 �
 - **命名澄清**：6 项快速筛查常被简称为“Part A 短筛”，但它与 18 项清单的 A 部分（9 项注意缺陷）不是同一个计分。本项目 UI 将快速筛查标为“ASRS 6 项快速筛查”，将完整版中的 A/B 标为“两个症状群”。
 - A/B 分数和 6 项筛查均不能替代童年期起病、跨场景表现和功能损害评估。
 
+### SCL-90 实现说明
+
+- 90 个条目，按最近一周的困扰程度以 1–5 计分（1 = 没有，2 = 很轻，3 = 中等，4 = 偏重，5 = 严重）。
+- 9 个症状维度：躯体化、强迫症状、人际关系敏感、抑郁、焦虑、敌对、恐怖、偏执、精神病性；各维度分为对应条目均分（1–5）。
+- 另有 7 个附加条目（睡眠、饮食等）计入总分，但不进入上述 9 个因子。
+- 常用中国常模筛查标准：总分 >160，或阳性项目数（单项分 ≥2）>43，或任一因子均分 >2；满足任一项即提示进一步评估。该标准不是诊断，且中文版因子归属在不同研究中略有差异。
+- 因子条目归属参考北京师范大学心理学部公开的 SCL-90 计分说明；中文条目列表参考公开中文版并修正明显打字错误。中文条目和因子归属仍需临床专业人员复核。
+- 第 15 题（“想结束自己的生命”）回答 2 分及以上时触发安全提示。
+
 ### 不在线实施的诊断工具
 
 #### SCID-5-PD 与 SCID-5-SPQ
@@ -111,6 +120,7 @@ DSM-5 人格障碍替代模型。完整版 220 题；25 题简版为 PID-5-BF。
 - PHQ-9 第 9 题大于 0 时，结果页优先显示安全提示。
 - PDQ-4+ 第 45 题（曾尝试伤害自己或自杀）回答“是”时触发安全提示。
 - PID-5-SF 第 26 题（如果我死了，世界会更好）回答 2 或 3 时触发安全提示。
+- SCL-90 第 15 题（想结束自己的生命）回答 2 分及以上时触发安全提示。
 - 全国统一心理援助热线：12356。
 - 紧急危险：120、110，或前往最近医院急诊。
 - 所有结果页都提示：筛查不是诊断，出现持续困扰或功能损害时寻求专业评估。
@@ -129,6 +139,7 @@ DSM-5 人格障碍替代模型。完整版 220 题；25 题简版为 PID-5-BF。
 - Fang S, et al. Personality Inventory for DSM-5 in China: Evaluation of DSM-5 and ICD-11 Trait Structure and Continuity With Personality Disorder Types. Front Psychiatry. 2021;12:635214.
 - Kessler RC, et al. The WHO Adult ADHD Self-Report Scale (ASRS). Psychol Med. 2005;35(2):245–256.
 - Adult ADHD Self-Report Scale (ASRS) v1.1 Symptom Checklist, 18-item version. New York University & Ronald C. Kessler; Chinese translation by Susan Shur-Fen Gau.
+- 金华, 吴文源, 张明园. 中国正常人SCL-90评定结果的初步分析. 中国神经精神疾病杂志. 1986;12(5):260–263.
 - Hirschfeld RMA, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873–1875.
 - Yang HC, et al. Validity of the Chinese version Mood Disorder Questionnaire (MDQ) and the optimal cutoff screening bipolar disorders. Psychiatry Res. 2011;189(3):446–450.
 - Pincus AL, et al. Initial construction and validation of the Pathological Narcissism Inventory. Psychol Assess. 2009;21(3):365–379.

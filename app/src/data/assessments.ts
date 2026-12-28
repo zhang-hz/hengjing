@@ -2,6 +2,7 @@ import type { Assessment } from '../types';
 import { asrs18 } from './asrs18';
 import { pid5sf } from './pid5sf';
 import { pdq4 } from './pdq4';
+import { scl90 } from './scl90';
 
 /**
  * Content and scoring thresholds are kept in one place so the UI can never
@@ -578,7 +579,7 @@ const mdq: Assessment = {
   resultTag: 'MDQ',
 };
 
-export const ASSESSMENTS: Assessment[] = [pdq4, pid5sf, asrs18, npd, phq9, gad7, pcl5, asrs, mdq];
+export const ASSESSMENTS: Assessment[] = [pdq4, pid5sf, asrs18, scl90, npd, phq9, gad7, pcl5, asrs, mdq];
 
 export const ASSESSMENT_BY_ID = Object.fromEntries(
   ASSESSMENTS.map((assessment) => [assessment.id, assessment]),

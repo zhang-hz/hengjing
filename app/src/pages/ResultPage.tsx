@@ -21,6 +21,7 @@ import type { Assessment, ComputedResult, ResultRecord } from '../types';
 import { Asrs18Report } from './Asrs18Report';
 import { Pid5Report } from './Pid5Report';
 import { PdqReport } from './PdqReport';
+import { Scl90Report } from './Scl90Report';
 
 const ACTION_LABEL: Record<ComputedResult['actionLevel'], string> = {
   routine: '可先观察',
@@ -53,6 +54,9 @@ export function ResultPage({
   }
   if (assessment.scoring === 'asrs18') {
     return <Asrs18Report assessment={assessment} notify={notify} result={result} />;
+  }
+  if (assessment.scoring === 'scl90') {
+    return <Scl90Report assessment={assessment} notify={notify} result={result} />;
   }
 
   const computed = result.computed;

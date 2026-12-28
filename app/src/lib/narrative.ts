@@ -6,6 +6,41 @@ function pctPhrase(value: number): string {
 
 export function buildNarrative(assessment: Assessment, result: ComputedResult): ResultNarrative {
   switch (assessment.id) {
+    case 'scl90': {
+      const positiveFactors = (result.subscales ?? []).filter((factor) => factor.positive);
+      const positiveCount = result.conditions?.[1]?.detail ?? '';
+      const overall = result.positive;
+      const headline = overall
+        ? '达到 SCL-90 常用筛查标准'
+        : '未达到 SCL-90 常用筛查标准';
+      const meaning = [
+        `总分 ${result.score}/450；阳性项目数 ${positiveCount}；${positiveFactors.length > 0 ? `超过 2 分的因子：${positiveFactors.map((factor) => `${factor.label}（${factor.score}）`).join('、')}。` : '没有因子均分超过 2 分。'}`,
+        '9 个症状维度分别反映了最近一周不同方面的困扰程度；总分和阳性项目数用于总体参考。',
+        '常用筛查标准为：总分 >160，或阳性项目数 >43，或任一因子均分 >2；满足其中一项即提示进一步评估。',
+      ];
+      const limits = [
+        'SCL-90 是症状自评，不是诊断；不能用它判断具体疾病，也不能替代临床访谈、病程和功能损害评估。',
+        '它询问最近一周的感受，容易受近期压力、睡眠、身体疾病、物质使用或急性事件影响。',
+        '分数高不等于患病，分数低也不能排除问题；不能用来评价第三人。',
+      ];
+      const nextSteps = overall
+        ? [
+            '建议预约精神科或临床心理专业人员，说明哪些维度分数较高，以及这些困扰持续了多久。',
+            '带上最近一周具体的睡眠、情绪、人际或身体不适场景，会比只报总分更有帮助。',
+          ]
+        : [
+            '如果困扰仍然持续或影响生活，不必因为未达到常用标准就忽略。',
+            '可以记录最困扰你的具体症状出现的情境和持续时间，必要时与专业人员讨论。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我完成了 SCL-90，总分 ${result.score}/450，阳性项目数 ${positiveCount}${positiveFactors.length > 0 ? `，因子均分较高的维度包括：${positiveFactors.map((factor) => `${factor.label} ${factor.score}`).join('、')}` : ''}。我想讨论这些最近一周的症状是否需要进一步评估，以及它们与我目前生活处境的关系。`,
+      };
+    }
+
     case 'asrs18': {
       const inattention = result.subscales?.find((item) => item.key === 'inattention');
       const hyperactive = result.subscales?.find((item) => item.key === 'hyperactive');
