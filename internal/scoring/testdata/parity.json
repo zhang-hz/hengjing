@@ -1,0 +1,5069 @@
+[
+  {
+    "testId": "pdq4",
+    "pattern": "min",
+    "answers": {
+      "pdq4-1": 0,
+      "pdq4-2": 0,
+      "pdq4-3": 0,
+      "pdq4-4": 0,
+      "pdq4-5": 0,
+      "pdq4-6": 0,
+      "pdq4-7": 0,
+      "pdq4-8": 0,
+      "pdq4-9": 0,
+      "pdq4-10": 0,
+      "pdq4-11": 0,
+      "pdq4-12": 0,
+      "pdq4-13": 0,
+      "pdq4-14": 0,
+      "pdq4-15": 0,
+      "pdq4-16": 0,
+      "pdq4-17": 0,
+      "pdq4-18": 0,
+      "pdq4-19": 0,
+      "pdq4-20": 0,
+      "pdq4-21": 0,
+      "pdq4-22": 0,
+      "pdq4-23": 0,
+      "pdq4-24": 0,
+      "pdq4-25": 0,
+      "pdq4-26": 0,
+      "pdq4-27": 0,
+      "pdq4-28": 0,
+      "pdq4-29": 0,
+      "pdq4-30": 0,
+      "pdq4-31": 0,
+      "pdq4-32": 0,
+      "pdq4-33": 0,
+      "pdq4-34": 0,
+      "pdq4-35": 0,
+      "pdq4-36": 0,
+      "pdq4-37": 0,
+      "pdq4-38": 0,
+      "pdq4-39": 0,
+      "pdq4-40": 0,
+      "pdq4-41": 0,
+      "pdq4-42": 0,
+      "pdq4-43": 0,
+      "pdq4-44": 0,
+      "pdq4-45": 0,
+      "pdq4-46": 0,
+      "pdq4-47": 0,
+      "pdq4-48": 0,
+      "pdq4-49": 0,
+      "pdq4-50": 0,
+      "pdq4-51": 0,
+      "pdq4-52": 0,
+      "pdq4-53": 0,
+      "pdq4-54": 0,
+      "pdq4-55": 0,
+      "pdq4-56": 0,
+      "pdq4-57": 0,
+      "pdq4-58": 0,
+      "pdq4-59": 0,
+      "pdq4-60": 0,
+      "pdq4-61": 0,
+      "pdq4-62": 0,
+      "pdq4-63": 0,
+      "pdq4-64": 0,
+      "pdq4-65": 0,
+      "pdq4-66": 0,
+      "pdq4-67": 0,
+      "pdq4-68": 0,
+      "pdq4-69": 0,
+      "pdq4-70": 0,
+      "pdq4-71": 0,
+      "pdq4-72": 0,
+      "pdq4-73": 0,
+      "pdq4-74": 0,
+      "pdq4-75": 0,
+      "pdq4-76": 0,
+      "pdq4-77": 0,
+      "pdq4-78": 0,
+      "pdq4-79": 0,
+      "pdq4-80": 0,
+      "pdq4-81": 0,
+      "pdq4-82": 0,
+      "pdq4-83": 0,
+      "pdq4-84": 0,
+      "pdq4-85": 0,
+      "pdq4-86": 0,
+      "pdq4-87": 0,
+      "pdq4-88": 0,
+      "pdq4-89": 0,
+      "pdq4-90": 0,
+      "pdq4-91": 0,
+      "pdq4-92": 0,
+      "pdq4-93": 0,
+      "pdq4-94": 0,
+      "pdq4-95": 0,
+      "pdq4-96": 0,
+      "pdq4-97": 0,
+      "pdq4-98": 0,
+      "pdq4-99": 0,
+      "pdq4-100": 0,
+      "pdq4-101": 0,
+      "pdq4-102": 0,
+      "pdq4-103": 0,
+      "pdq4-104": 0,
+      "pdq4-105": 0,
+      "pdq4-106": 0,
+      "pdq4-107": 0,
+      "pdq4-108": 0,
+      "pdq4-109": 0,
+      "pdq4-110": 0,
+      "pdq4-111": 0,
+      "pdq4-112": 0,
+      "pdq4-113": 0,
+      "pdq4-114": 0,
+      "pdq4-115": 0,
+      "pdq4-116": 0,
+      "pdq4-117": 0,
+      "pdq4-118": 0,
+      "pdq4-119": 0,
+      "pdq4-120": 0,
+      "pdq4-121": 0,
+      "pdq4-122": 0,
+      "pdq4-123": 0,
+      "pdq4-124": 0,
+      "pdq4-125": 0
+    },
+    "computed": {
+      "max": 93,
+      "cutoff": 30,
+      "band": {
+        "min": 0,
+        "max": 19,
+        "label": "总体分数较低",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "没有分量表达到筛查界值；效度提示需核对",
+      "counted": "12 个分量表共 93 个计分单元。第 60 题在分裂样与分裂型中共享，总分只计一次；第 106、107 题按成组子题折算。",
+      "subscales": [
+        {
+          "key": "paranoid",
+          "label": "偏执型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "schizoid",
+          "label": "分裂样型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "schizotypal",
+          "label": "分裂型",
+          "score": 0,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "antisocial",
+          "label": "反社会型",
+          "score": 0,
+          "max": 8,
+          "cutoff": 3,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "borderline",
+          "label": "边缘型",
+          "score": 0,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "histrionic",
+          "label": "表演型",
+          "score": 0,
+          "max": 8,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "narcissistic",
+          "label": "自恋型",
+          "score": 0,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "avoidant",
+          "label": "回避型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "dependent",
+          "label": "依赖型",
+          "score": 0,
+          "max": 8,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "ocpd",
+          "label": "强迫型",
+          "score": 0,
+          "max": 8,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "passiveAggressive",
+          "label": "被动攻击型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "depressive",
+          "label": "抑郁型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        }
+      ],
+      "validity": [
+        {
+          "key": "tooGood",
+          "label": "过度良好作答",
+          "score": 3,
+          "max": 4,
+          "note": "4 个效度条目中，落在过度良好方向的个数。",
+          "flagged": true
+        },
+        {
+          "key": "suspect",
+          "label": "可疑作答",
+          "score": 0,
+          "max": 2,
+          "note": "2 个可疑作答条目中回答“是”的个数。",
+          "flagged": false
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "pdq4",
+    "pattern": "max",
+    "answers": {
+      "pdq4-1": 1,
+      "pdq4-2": 1,
+      "pdq4-3": 1,
+      "pdq4-4": 1,
+      "pdq4-5": 1,
+      "pdq4-6": 1,
+      "pdq4-7": 1,
+      "pdq4-8": 1,
+      "pdq4-9": 1,
+      "pdq4-10": 1,
+      "pdq4-11": 1,
+      "pdq4-12": 1,
+      "pdq4-13": 1,
+      "pdq4-14": 1,
+      "pdq4-15": 1,
+      "pdq4-16": 1,
+      "pdq4-17": 1,
+      "pdq4-18": 1,
+      "pdq4-19": 1,
+      "pdq4-20": 1,
+      "pdq4-21": 1,
+      "pdq4-22": 1,
+      "pdq4-23": 1,
+      "pdq4-24": 1,
+      "pdq4-25": 1,
+      "pdq4-26": 1,
+      "pdq4-27": 1,
+      "pdq4-28": 1,
+      "pdq4-29": 1,
+      "pdq4-30": 1,
+      "pdq4-31": 1,
+      "pdq4-32": 1,
+      "pdq4-33": 1,
+      "pdq4-34": 1,
+      "pdq4-35": 1,
+      "pdq4-36": 1,
+      "pdq4-37": 1,
+      "pdq4-38": 1,
+      "pdq4-39": 1,
+      "pdq4-40": 1,
+      "pdq4-41": 1,
+      "pdq4-42": 1,
+      "pdq4-43": 1,
+      "pdq4-44": 1,
+      "pdq4-45": 1,
+      "pdq4-46": 1,
+      "pdq4-47": 1,
+      "pdq4-48": 1,
+      "pdq4-49": 1,
+      "pdq4-50": 1,
+      "pdq4-51": 1,
+      "pdq4-52": 1,
+      "pdq4-53": 1,
+      "pdq4-54": 1,
+      "pdq4-55": 1,
+      "pdq4-56": 1,
+      "pdq4-57": 1,
+      "pdq4-58": 1,
+      "pdq4-59": 1,
+      "pdq4-60": 1,
+      "pdq4-61": 1,
+      "pdq4-62": 1,
+      "pdq4-63": 1,
+      "pdq4-64": 1,
+      "pdq4-65": 1,
+      "pdq4-66": 1,
+      "pdq4-67": 1,
+      "pdq4-68": 1,
+      "pdq4-69": 1,
+      "pdq4-70": 1,
+      "pdq4-71": 1,
+      "pdq4-72": 1,
+      "pdq4-73": 1,
+      "pdq4-74": 1,
+      "pdq4-75": 1,
+      "pdq4-76": 1,
+      "pdq4-77": 1,
+      "pdq4-78": 1,
+      "pdq4-79": 1,
+      "pdq4-80": 1,
+      "pdq4-81": 1,
+      "pdq4-82": 1,
+      "pdq4-83": 1,
+      "pdq4-84": 1,
+      "pdq4-85": 1,
+      "pdq4-86": 1,
+      "pdq4-87": 1,
+      "pdq4-88": 1,
+      "pdq4-89": 1,
+      "pdq4-90": 1,
+      "pdq4-91": 1,
+      "pdq4-92": 1,
+      "pdq4-93": 1,
+      "pdq4-94": 1,
+      "pdq4-95": 1,
+      "pdq4-96": 1,
+      "pdq4-97": 1,
+      "pdq4-98": 1,
+      "pdq4-99": 1,
+      "pdq4-100": 1,
+      "pdq4-101": 1,
+      "pdq4-102": 1,
+      "pdq4-103": 1,
+      "pdq4-104": 1,
+      "pdq4-105": 1,
+      "pdq4-106": 1,
+      "pdq4-107": 1,
+      "pdq4-108": 1,
+      "pdq4-109": 1,
+      "pdq4-110": 1,
+      "pdq4-111": 1,
+      "pdq4-112": 1,
+      "pdq4-113": 1,
+      "pdq4-114": 1,
+      "pdq4-115": 1,
+      "pdq4-116": 1,
+      "pdq4-117": 1,
+      "pdq4-118": 1,
+      "pdq4-119": 1,
+      "pdq4-120": 1,
+      "pdq4-121": 1,
+      "pdq4-122": 1,
+      "pdq4-123": 1,
+      "pdq4-124": 1,
+      "pdq4-125": 1
+    },
+    "computed": {
+      "max": 93,
+      "cutoff": 30,
+      "band": {
+        "min": 30,
+        "max": 93,
+        "label": "总体分数较高",
+        "tone": "copper"
+      },
+      "score": 93,
+      "positive": true,
+      "verdict": "12 个分量表达到筛查界值；效度提示需核对",
+      "counted": "12 个分量表共 93 个计分单元。第 60 题在分裂样与分裂型中共享，总分只计一次；第 106、107 题按成组子题折算。",
+      "subscales": [
+        {
+          "key": "paranoid",
+          "label": "偏执型",
+          "score": 7,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "schizoid",
+          "label": "分裂样型",
+          "score": 7,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "schizotypal",
+          "label": "分裂型",
+          "score": 9,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "antisocial",
+          "label": "反社会型",
+          "score": 8,
+          "max": 8,
+          "cutoff": 3,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "borderline",
+          "label": "边缘型",
+          "score": 9,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "histrionic",
+          "label": "表演型",
+          "score": 8,
+          "max": 8,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "narcissistic",
+          "label": "自恋型",
+          "score": 9,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "avoidant",
+          "label": "回避型",
+          "score": 7,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "dependent",
+          "label": "依赖型",
+          "score": 8,
+          "max": 8,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "ocpd",
+          "label": "强迫型",
+          "score": 8,
+          "max": 8,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "passiveAggressive",
+          "label": "被动攻击型",
+          "score": 7,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "depressive",
+          "label": "抑郁型",
+          "score": 7,
+          "max": 7,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        }
+      ],
+      "validity": [
+        {
+          "key": "tooGood",
+          "label": "过度良好作答",
+          "score": 1,
+          "max": 4,
+          "note": "4 个效度条目中，落在过度良好方向的个数。",
+          "flagged": false
+        },
+        {
+          "key": "suspect",
+          "label": "可疑作答",
+          "score": 2,
+          "max": 2,
+          "note": "2 个可疑作答条目中回答“是”的个数。",
+          "flagged": true
+        }
+      ],
+      "safety": {
+        "level": "caution",
+        "title": "你报告了曾经的自伤或自杀尝试",
+        "message": "你在 PDQ-4+ 第 45 题回答“是”。这值得认真对待，不论它发生在多久以前。请告诉一个你信任的人，并考虑尽快与精神科或临床心理专业人员讨论。若你目前仍有伤害自己的冲动，请立即拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pdq4",
+    "pattern": "alternate",
+    "answers": {
+      "pdq4-1": 0,
+      "pdq4-2": 1,
+      "pdq4-3": 0,
+      "pdq4-4": 1,
+      "pdq4-5": 0,
+      "pdq4-6": 1,
+      "pdq4-7": 0,
+      "pdq4-8": 1,
+      "pdq4-9": 0,
+      "pdq4-10": 1,
+      "pdq4-11": 0,
+      "pdq4-12": 1,
+      "pdq4-13": 0,
+      "pdq4-14": 1,
+      "pdq4-15": 0,
+      "pdq4-16": 1,
+      "pdq4-17": 0,
+      "pdq4-18": 1,
+      "pdq4-19": 0,
+      "pdq4-20": 1,
+      "pdq4-21": 0,
+      "pdq4-22": 1,
+      "pdq4-23": 0,
+      "pdq4-24": 1,
+      "pdq4-25": 0,
+      "pdq4-26": 1,
+      "pdq4-27": 0,
+      "pdq4-28": 1,
+      "pdq4-29": 0,
+      "pdq4-30": 1,
+      "pdq4-31": 0,
+      "pdq4-32": 1,
+      "pdq4-33": 0,
+      "pdq4-34": 1,
+      "pdq4-35": 0,
+      "pdq4-36": 1,
+      "pdq4-37": 0,
+      "pdq4-38": 1,
+      "pdq4-39": 0,
+      "pdq4-40": 1,
+      "pdq4-41": 0,
+      "pdq4-42": 1,
+      "pdq4-43": 0,
+      "pdq4-44": 1,
+      "pdq4-45": 0,
+      "pdq4-46": 1,
+      "pdq4-47": 0,
+      "pdq4-48": 1,
+      "pdq4-49": 0,
+      "pdq4-50": 1,
+      "pdq4-51": 0,
+      "pdq4-52": 1,
+      "pdq4-53": 0,
+      "pdq4-54": 1,
+      "pdq4-55": 0,
+      "pdq4-56": 1,
+      "pdq4-57": 0,
+      "pdq4-58": 1,
+      "pdq4-59": 0,
+      "pdq4-60": 1,
+      "pdq4-61": 0,
+      "pdq4-62": 1,
+      "pdq4-63": 0,
+      "pdq4-64": 1,
+      "pdq4-65": 0,
+      "pdq4-66": 1,
+      "pdq4-67": 0,
+      "pdq4-68": 1,
+      "pdq4-69": 0,
+      "pdq4-70": 1,
+      "pdq4-71": 0,
+      "pdq4-72": 1,
+      "pdq4-73": 0,
+      "pdq4-74": 1,
+      "pdq4-75": 0,
+      "pdq4-76": 1,
+      "pdq4-77": 0,
+      "pdq4-78": 1,
+      "pdq4-79": 0,
+      "pdq4-80": 1,
+      "pdq4-81": 0,
+      "pdq4-82": 1,
+      "pdq4-83": 0,
+      "pdq4-84": 1,
+      "pdq4-85": 0,
+      "pdq4-86": 1,
+      "pdq4-87": 0,
+      "pdq4-88": 1,
+      "pdq4-89": 0,
+      "pdq4-90": 1,
+      "pdq4-91": 0,
+      "pdq4-92": 1,
+      "pdq4-93": 0,
+      "pdq4-94": 1,
+      "pdq4-95": 0,
+      "pdq4-96": 1,
+      "pdq4-97": 0,
+      "pdq4-98": 1,
+      "pdq4-99": 0,
+      "pdq4-100": 1,
+      "pdq4-101": 0,
+      "pdq4-102": 1,
+      "pdq4-103": 0,
+      "pdq4-104": 1,
+      "pdq4-105": 0,
+      "pdq4-106": 1,
+      "pdq4-107": 0,
+      "pdq4-108": 1,
+      "pdq4-109": 0,
+      "pdq4-110": 1,
+      "pdq4-111": 0,
+      "pdq4-112": 1,
+      "pdq4-113": 0,
+      "pdq4-114": 1,
+      "pdq4-115": 0,
+      "pdq4-116": 1,
+      "pdq4-117": 0,
+      "pdq4-118": 1,
+      "pdq4-119": 0,
+      "pdq4-120": 1,
+      "pdq4-121": 0,
+      "pdq4-122": 1,
+      "pdq4-123": 0,
+      "pdq4-124": 1,
+      "pdq4-125": 0
+    },
+    "computed": {
+      "max": 93,
+      "cutoff": 30,
+      "band": {
+        "min": 30,
+        "max": 93,
+        "label": "总体分数较高",
+        "tone": "copper"
+      },
+      "score": 48,
+      "positive": true,
+      "verdict": "6 个分量表达到筛查界值；效度提示需核对",
+      "counted": "12 个分量表共 93 个计分单元。第 60 题在分裂样与分裂型中共享，总分只计一次；第 106、107 题按成组子题折算。",
+      "subscales": [
+        {
+          "key": "paranoid",
+          "label": "偏执型",
+          "score": 4,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "schizoid",
+          "label": "分裂样型",
+          "score": 3,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "schizotypal",
+          "label": "分裂型",
+          "score": 7,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "antisocial",
+          "label": "反社会型",
+          "score": 5,
+          "max": 8,
+          "cutoff": 3,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "borderline",
+          "label": "边缘型",
+          "score": 5,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "histrionic",
+          "label": "表演型",
+          "score": 5,
+          "max": 8,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "narcissistic",
+          "label": "自恋型",
+          "score": 4,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "avoidant",
+          "label": "回避型",
+          "score": 3,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "dependent",
+          "label": "依赖型",
+          "score": 4,
+          "max": 8,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "ocpd",
+          "label": "强迫型",
+          "score": 3,
+          "max": 8,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "passiveAggressive",
+          "label": "被动攻击型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "depressive",
+          "label": "抑郁型",
+          "score": 6,
+          "max": 7,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        }
+      ],
+      "validity": [
+        {
+          "key": "tooGood",
+          "label": "过度良好作答",
+          "score": 1,
+          "max": 4,
+          "note": "4 个效度条目中，落在过度良好方向的个数。",
+          "flagged": false
+        },
+        {
+          "key": "suspect",
+          "label": "可疑作答",
+          "score": 2,
+          "max": 2,
+          "note": "2 个可疑作答条目中回答“是”的个数。",
+          "flagged": true
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pdq4",
+    "pattern": "random",
+    "answers": {
+      "pdq4-1": 0,
+      "pdq4-2": 1,
+      "pdq4-3": 1,
+      "pdq4-4": 0,
+      "pdq4-5": 1,
+      "pdq4-6": 0,
+      "pdq4-7": 0,
+      "pdq4-8": 1,
+      "pdq4-9": 0,
+      "pdq4-10": 0,
+      "pdq4-11": 0,
+      "pdq4-12": 0,
+      "pdq4-13": 0,
+      "pdq4-14": 0,
+      "pdq4-15": 1,
+      "pdq4-16": 0,
+      "pdq4-17": 1,
+      "pdq4-18": 1,
+      "pdq4-19": 1,
+      "pdq4-20": 1,
+      "pdq4-21": 1,
+      "pdq4-22": 1,
+      "pdq4-23": 0,
+      "pdq4-24": 1,
+      "pdq4-25": 1,
+      "pdq4-26": 0,
+      "pdq4-27": 0,
+      "pdq4-28": 1,
+      "pdq4-29": 0,
+      "pdq4-30": 0,
+      "pdq4-31": 0,
+      "pdq4-32": 0,
+      "pdq4-33": 1,
+      "pdq4-34": 0,
+      "pdq4-35": 0,
+      "pdq4-36": 1,
+      "pdq4-37": 0,
+      "pdq4-38": 1,
+      "pdq4-39": 0,
+      "pdq4-40": 1,
+      "pdq4-41": 1,
+      "pdq4-42": 0,
+      "pdq4-43": 1,
+      "pdq4-44": 1,
+      "pdq4-45": 0,
+      "pdq4-46": 0,
+      "pdq4-47": 1,
+      "pdq4-48": 0,
+      "pdq4-49": 1,
+      "pdq4-50": 1,
+      "pdq4-51": 0,
+      "pdq4-52": 0,
+      "pdq4-53": 1,
+      "pdq4-54": 0,
+      "pdq4-55": 0,
+      "pdq4-56": 1,
+      "pdq4-57": 1,
+      "pdq4-58": 1,
+      "pdq4-59": 0,
+      "pdq4-60": 1,
+      "pdq4-61": 0,
+      "pdq4-62": 0,
+      "pdq4-63": 0,
+      "pdq4-64": 0,
+      "pdq4-65": 0,
+      "pdq4-66": 1,
+      "pdq4-67": 0,
+      "pdq4-68": 0,
+      "pdq4-69": 0,
+      "pdq4-70": 0,
+      "pdq4-71": 1,
+      "pdq4-72": 0,
+      "pdq4-73": 0,
+      "pdq4-74": 1,
+      "pdq4-75": 1,
+      "pdq4-76": 1,
+      "pdq4-77": 1,
+      "pdq4-78": 0,
+      "pdq4-79": 0,
+      "pdq4-80": 0,
+      "pdq4-81": 1,
+      "pdq4-82": 1,
+      "pdq4-83": 0,
+      "pdq4-84": 1,
+      "pdq4-85": 1,
+      "pdq4-86": 0,
+      "pdq4-87": 0,
+      "pdq4-88": 0,
+      "pdq4-89": 0,
+      "pdq4-90": 0,
+      "pdq4-91": 0,
+      "pdq4-92": 1,
+      "pdq4-93": 1,
+      "pdq4-94": 1,
+      "pdq4-95": 1,
+      "pdq4-96": 1,
+      "pdq4-97": 0,
+      "pdq4-98": 0,
+      "pdq4-99": 0,
+      "pdq4-100": 0,
+      "pdq4-101": 0,
+      "pdq4-102": 1,
+      "pdq4-103": 1,
+      "pdq4-104": 0,
+      "pdq4-105": 1,
+      "pdq4-106": 1,
+      "pdq4-107": 1,
+      "pdq4-108": 1,
+      "pdq4-109": 0,
+      "pdq4-110": 0,
+      "pdq4-111": 0,
+      "pdq4-112": 1,
+      "pdq4-113": 1,
+      "pdq4-114": 1,
+      "pdq4-115": 1,
+      "pdq4-116": 0,
+      "pdq4-117": 0,
+      "pdq4-118": 1,
+      "pdq4-119": 1,
+      "pdq4-120": 0,
+      "pdq4-121": 0,
+      "pdq4-122": 0,
+      "pdq4-123": 1,
+      "pdq4-124": 1,
+      "pdq4-125": 0
+    },
+    "computed": {
+      "max": 93,
+      "cutoff": 30,
+      "band": {
+        "min": 30,
+        "max": 93,
+        "label": "总体分数较高",
+        "tone": "copper"
+      },
+      "score": 43,
+      "positive": true,
+      "verdict": "6 个分量表达到筛查界值；效度提示需核对",
+      "counted": "12 个分量表共 93 个计分单元。第 60 题在分裂样与分裂型中共享，总分只计一次；第 106、107 题按成组子题折算。",
+      "subscales": [
+        {
+          "key": "paranoid",
+          "label": "偏执型",
+          "score": 4,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "schizoid",
+          "label": "分裂样型",
+          "score": 5,
+          "max": 7,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "schizotypal",
+          "label": "分裂型",
+          "score": 3,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "antisocial",
+          "label": "反社会型",
+          "score": 6,
+          "max": 8,
+          "cutoff": 3,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "borderline",
+          "label": "边缘型",
+          "score": 3,
+          "max": 9,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "histrionic",
+          "label": "表演型",
+          "score": 3,
+          "max": 8,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "narcissistic",
+          "label": "自恋型",
+          "score": 5,
+          "max": 9,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "avoidant",
+          "label": "回避型",
+          "score": 0,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "dependent",
+          "label": "依赖型",
+          "score": 5,
+          "max": 8,
+          "cutoff": 5,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "ocpd",
+          "label": "强迫型",
+          "score": 4,
+          "max": 8,
+          "cutoff": 4,
+          "positive": true,
+          "tone": "red"
+        },
+        {
+          "key": "passiveAggressive",
+          "label": "被动攻击型",
+          "score": 3,
+          "max": 7,
+          "cutoff": 4,
+          "positive": false,
+          "tone": "amber"
+        },
+        {
+          "key": "depressive",
+          "label": "抑郁型",
+          "score": 3,
+          "max": 7,
+          "cutoff": 5,
+          "positive": false,
+          "tone": "sage"
+        }
+      ],
+      "validity": [
+        {
+          "key": "tooGood",
+          "label": "过度良好作答",
+          "score": 1,
+          "max": 4,
+          "note": "4 个效度条目中，落在过度良好方向的个数。",
+          "flagged": false
+        },
+        {
+          "key": "suspect",
+          "label": "可疑作答",
+          "score": 1,
+          "max": 2,
+          "note": "2 个可疑作答条目中回答“是”的个数。",
+          "flagged": true
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pid5sf",
+    "pattern": "min",
+    "answers": {
+      "pid5-1": 0,
+      "pid5-2": 0,
+      "pid5-3": 0,
+      "pid5-4": 0,
+      "pid5-5": 0,
+      "pid5-6": 0,
+      "pid5-7": 0,
+      "pid5-8": 0,
+      "pid5-9": 0,
+      "pid5-10": 0,
+      "pid5-11": 0,
+      "pid5-12": 0,
+      "pid5-13": 0,
+      "pid5-14": 0,
+      "pid5-15": 0,
+      "pid5-16": 0,
+      "pid5-17": 0,
+      "pid5-18": 0,
+      "pid5-19": 0,
+      "pid5-20": 0,
+      "pid5-21": 0,
+      "pid5-22": 0,
+      "pid5-23": 0,
+      "pid5-24": 0,
+      "pid5-25": 0,
+      "pid5-26": 0,
+      "pid5-27": 0,
+      "pid5-28": 0,
+      "pid5-29": 0,
+      "pid5-30": 0,
+      "pid5-31": 0,
+      "pid5-32": 0,
+      "pid5-33": 0,
+      "pid5-34": 0,
+      "pid5-35": 0,
+      "pid5-36": 0,
+      "pid5-37": 0,
+      "pid5-38": 0,
+      "pid5-39": 0,
+      "pid5-40": 0,
+      "pid5-41": 0,
+      "pid5-42": 0,
+      "pid5-43": 0,
+      "pid5-44": 0,
+      "pid5-45": 0,
+      "pid5-46": 0,
+      "pid5-47": 0,
+      "pid5-48": 0,
+      "pid5-49": 0,
+      "pid5-50": 0,
+      "pid5-51": 0,
+      "pid5-52": 0,
+      "pid5-53": 0,
+      "pid5-54": 0,
+      "pid5-55": 0,
+      "pid5-56": 0,
+      "pid5-57": 0,
+      "pid5-58": 0,
+      "pid5-59": 0,
+      "pid5-60": 0,
+      "pid5-61": 0,
+      "pid5-62": 0,
+      "pid5-63": 0,
+      "pid5-64": 0,
+      "pid5-65": 0,
+      "pid5-66": 0,
+      "pid5-67": 0,
+      "pid5-68": 0,
+      "pid5-69": 0,
+      "pid5-70": 0,
+      "pid5-71": 0,
+      "pid5-72": 0,
+      "pid5-73": 0,
+      "pid5-74": 0,
+      "pid5-75": 0,
+      "pid5-76": 0,
+      "pid5-77": 0,
+      "pid5-78": 0,
+      "pid5-79": 0,
+      "pid5-80": 0,
+      "pid5-81": 0,
+      "pid5-82": 0,
+      "pid5-83": 0,
+      "pid5-84": 0,
+      "pid5-85": 0,
+      "pid5-86": 0,
+      "pid5-87": 0,
+      "pid5-88": 0,
+      "pid5-89": 0,
+      "pid5-90": 0,
+      "pid5-91": 0,
+      "pid5-92": 0,
+      "pid5-93": 0,
+      "pid5-94": 0,
+      "pid5-95": 0,
+      "pid5-96": 0,
+      "pid5-97": 0,
+      "pid5-98": 0,
+      "pid5-99": 0,
+      "pid5-100": 0
+    },
+    "computed": {
+      "max": 3,
+      "cutoff": 0,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "维度剖面",
+        "tone": "neutral"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "25 个具体特质与 5 个领域的维度剖面",
+      "counted": "100 个条目按 25 个 facet 取均分（每个 facet 4 题，均分 0–3）；5 个 domain 取各自 3 个核心 facet 的均分。其余 10 个 facet 单独报告，不并入 domain。",
+      "subscales": [
+        {
+          "key": "negativeAffectivity",
+          "label": "负性情感",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "detachment",
+          "label": "疏离",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "antagonism",
+          "label": "对抗",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "disinhibition",
+          "label": "去抑制",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "facets": [
+        {
+          "key": "anhedonia",
+          "label": "快感缺失",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "anxiousness",
+          "label": "焦虑",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "attentionSeeking",
+          "label": "寻求注意",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "callousness",
+          "label": "冷酷",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "deceitfulness",
+          "label": "欺骗",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "depressivity",
+          "label": "抑郁",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "distractibility",
+          "label": "易分心",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "eccentricity",
+          "label": "古怪",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "emotionalLability",
+          "label": "情绪不稳",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "grandiosity",
+          "label": "夸大",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "hostility",
+          "label": "敌意",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "impulsivity",
+          "label": "冲动",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "intimacyAvoidance",
+          "label": "回避亲密",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "irresponsibility",
+          "label": "不负责任",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "manipulativeness",
+          "label": "操纵",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perceptualDysregulation",
+          "label": "知觉失调",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perseveration",
+          "label": "固着",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "restrictedAffectivity",
+          "label": "情感受限",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "rigidPerfectionism",
+          "label": "刻板完美主义",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "riskTaking",
+          "label": "冒险",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "separationInsecurity",
+          "label": "分离不安全感",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "submissiveness",
+          "label": "顺从",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "suspiciousness",
+          "label": "多疑",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "unusualBeliefs",
+          "label": "不寻常信念与体验",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "withdrawal",
+          "label": "社交退缩",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "pid5sf",
+    "pattern": "max",
+    "answers": {
+      "pid5-1": 3,
+      "pid5-2": 3,
+      "pid5-3": 3,
+      "pid5-4": 3,
+      "pid5-5": 3,
+      "pid5-6": 3,
+      "pid5-7": 3,
+      "pid5-8": 3,
+      "pid5-9": 3,
+      "pid5-10": 3,
+      "pid5-11": 3,
+      "pid5-12": 3,
+      "pid5-13": 3,
+      "pid5-14": 3,
+      "pid5-15": 3,
+      "pid5-16": 3,
+      "pid5-17": 3,
+      "pid5-18": 3,
+      "pid5-19": 3,
+      "pid5-20": 3,
+      "pid5-21": 3,
+      "pid5-22": 3,
+      "pid5-23": 3,
+      "pid5-24": 3,
+      "pid5-25": 3,
+      "pid5-26": 3,
+      "pid5-27": 3,
+      "pid5-28": 3,
+      "pid5-29": 3,
+      "pid5-30": 3,
+      "pid5-31": 3,
+      "pid5-32": 3,
+      "pid5-33": 3,
+      "pid5-34": 3,
+      "pid5-35": 3,
+      "pid5-36": 3,
+      "pid5-37": 3,
+      "pid5-38": 3,
+      "pid5-39": 3,
+      "pid5-40": 3,
+      "pid5-41": 3,
+      "pid5-42": 3,
+      "pid5-43": 3,
+      "pid5-44": 3,
+      "pid5-45": 3,
+      "pid5-46": 3,
+      "pid5-47": 3,
+      "pid5-48": 3,
+      "pid5-49": 3,
+      "pid5-50": 3,
+      "pid5-51": 3,
+      "pid5-52": 3,
+      "pid5-53": 3,
+      "pid5-54": 3,
+      "pid5-55": 3,
+      "pid5-56": 3,
+      "pid5-57": 3,
+      "pid5-58": 3,
+      "pid5-59": 3,
+      "pid5-60": 3,
+      "pid5-61": 3,
+      "pid5-62": 3,
+      "pid5-63": 3,
+      "pid5-64": 3,
+      "pid5-65": 3,
+      "pid5-66": 3,
+      "pid5-67": 3,
+      "pid5-68": 3,
+      "pid5-69": 3,
+      "pid5-70": 3,
+      "pid5-71": 3,
+      "pid5-72": 3,
+      "pid5-73": 3,
+      "pid5-74": 3,
+      "pid5-75": 3,
+      "pid5-76": 3,
+      "pid5-77": 3,
+      "pid5-78": 3,
+      "pid5-79": 3,
+      "pid5-80": 3,
+      "pid5-81": 3,
+      "pid5-82": 3,
+      "pid5-83": 3,
+      "pid5-84": 3,
+      "pid5-85": 3,
+      "pid5-86": 3,
+      "pid5-87": 3,
+      "pid5-88": 3,
+      "pid5-89": 3,
+      "pid5-90": 3,
+      "pid5-91": 3,
+      "pid5-92": 3,
+      "pid5-93": 3,
+      "pid5-94": 3,
+      "pid5-95": 3,
+      "pid5-96": 3,
+      "pid5-97": 3,
+      "pid5-98": 3,
+      "pid5-99": 3,
+      "pid5-100": 3
+    },
+    "computed": {
+      "max": 3,
+      "cutoff": 0,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "维度剖面",
+        "tone": "neutral"
+      },
+      "score": 3,
+      "positive": false,
+      "verdict": "25 个具体特质与 5 个领域的维度剖面",
+      "counted": "100 个条目按 25 个 facet 取均分（每个 facet 4 题，均分 0–3）；5 个 domain 取各自 3 个核心 facet 的均分。其余 10 个 facet 单独报告，不并入 domain。",
+      "subscales": [
+        {
+          "key": "negativeAffectivity",
+          "label": "负性情感",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "detachment",
+          "label": "疏离",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "antagonism",
+          "label": "对抗",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "disinhibition",
+          "label": "去抑制",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "facets": [
+        {
+          "key": "anhedonia",
+          "label": "快感缺失",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "anxiousness",
+          "label": "焦虑",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "attentionSeeking",
+          "label": "寻求注意",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "callousness",
+          "label": "冷酷",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "deceitfulness",
+          "label": "欺骗",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "depressivity",
+          "label": "抑郁",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "distractibility",
+          "label": "易分心",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "eccentricity",
+          "label": "古怪",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "emotionalLability",
+          "label": "情绪不稳",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "grandiosity",
+          "label": "夸大",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "hostility",
+          "label": "敌意",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "impulsivity",
+          "label": "冲动",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "intimacyAvoidance",
+          "label": "回避亲密",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "irresponsibility",
+          "label": "不负责任",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "manipulativeness",
+          "label": "操纵",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perceptualDysregulation",
+          "label": "知觉失调",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perseveration",
+          "label": "固着",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "restrictedAffectivity",
+          "label": "情感受限",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "rigidPerfectionism",
+          "label": "刻板完美主义",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "riskTaking",
+          "label": "冒险",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "separationInsecurity",
+          "label": "分离不安全感",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "submissiveness",
+          "label": "顺从",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "suspiciousness",
+          "label": "多疑",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "unusualBeliefs",
+          "label": "不寻常信念与体验",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "withdrawal",
+          "label": "社交退缩",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "safety": {
+        "level": "urgent",
+        "title": "请优先保证自己的安全",
+        "message": "你在 PID-5-SF 第 26 题报告了“如果我死了，世界会更好”这类想法，而且认为它相当符合自己。请不要等待测评结果，也不要独自处理。立即联系可信任的人陪伴；若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "urgent"
+    }
+  },
+  {
+    "testId": "pid5sf",
+    "pattern": "alternate",
+    "answers": {
+      "pid5-1": 0,
+      "pid5-2": 3,
+      "pid5-3": 0,
+      "pid5-4": 3,
+      "pid5-5": 0,
+      "pid5-6": 3,
+      "pid5-7": 0,
+      "pid5-8": 3,
+      "pid5-9": 0,
+      "pid5-10": 3,
+      "pid5-11": 0,
+      "pid5-12": 3,
+      "pid5-13": 0,
+      "pid5-14": 3,
+      "pid5-15": 0,
+      "pid5-16": 3,
+      "pid5-17": 0,
+      "pid5-18": 3,
+      "pid5-19": 0,
+      "pid5-20": 3,
+      "pid5-21": 0,
+      "pid5-22": 3,
+      "pid5-23": 0,
+      "pid5-24": 3,
+      "pid5-25": 0,
+      "pid5-26": 3,
+      "pid5-27": 0,
+      "pid5-28": 3,
+      "pid5-29": 0,
+      "pid5-30": 3,
+      "pid5-31": 0,
+      "pid5-32": 3,
+      "pid5-33": 0,
+      "pid5-34": 3,
+      "pid5-35": 0,
+      "pid5-36": 3,
+      "pid5-37": 0,
+      "pid5-38": 3,
+      "pid5-39": 0,
+      "pid5-40": 3,
+      "pid5-41": 0,
+      "pid5-42": 3,
+      "pid5-43": 0,
+      "pid5-44": 3,
+      "pid5-45": 0,
+      "pid5-46": 3,
+      "pid5-47": 0,
+      "pid5-48": 3,
+      "pid5-49": 0,
+      "pid5-50": 3,
+      "pid5-51": 0,
+      "pid5-52": 3,
+      "pid5-53": 0,
+      "pid5-54": 3,
+      "pid5-55": 0,
+      "pid5-56": 3,
+      "pid5-57": 0,
+      "pid5-58": 3,
+      "pid5-59": 0,
+      "pid5-60": 3,
+      "pid5-61": 0,
+      "pid5-62": 3,
+      "pid5-63": 0,
+      "pid5-64": 3,
+      "pid5-65": 0,
+      "pid5-66": 3,
+      "pid5-67": 0,
+      "pid5-68": 3,
+      "pid5-69": 0,
+      "pid5-70": 3,
+      "pid5-71": 0,
+      "pid5-72": 3,
+      "pid5-73": 0,
+      "pid5-74": 3,
+      "pid5-75": 0,
+      "pid5-76": 3,
+      "pid5-77": 0,
+      "pid5-78": 3,
+      "pid5-79": 0,
+      "pid5-80": 3,
+      "pid5-81": 0,
+      "pid5-82": 3,
+      "pid5-83": 0,
+      "pid5-84": 3,
+      "pid5-85": 0,
+      "pid5-86": 3,
+      "pid5-87": 0,
+      "pid5-88": 3,
+      "pid5-89": 0,
+      "pid5-90": 3,
+      "pid5-91": 0,
+      "pid5-92": 3,
+      "pid5-93": 0,
+      "pid5-94": 3,
+      "pid5-95": 0,
+      "pid5-96": 3,
+      "pid5-97": 0,
+      "pid5-98": 3,
+      "pid5-99": 0,
+      "pid5-100": 3
+    },
+    "computed": {
+      "max": 3,
+      "cutoff": 0,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "维度剖面",
+        "tone": "neutral"
+      },
+      "score": 1.5,
+      "positive": false,
+      "verdict": "25 个具体特质与 5 个领域的维度剖面",
+      "counted": "100 个条目按 25 个 facet 取均分（每个 facet 4 题，均分 0–3）；5 个 domain 取各自 3 个核心 facet 的均分。其余 10 个 facet 单独报告，不并入 domain。",
+      "subscales": [
+        {
+          "key": "negativeAffectivity",
+          "label": "负性情感",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "detachment",
+          "label": "疏离",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "antagonism",
+          "label": "对抗",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "disinhibition",
+          "label": "去抑制",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "facets": [
+        {
+          "key": "anhedonia",
+          "label": "快感缺失",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "anxiousness",
+          "label": "焦虑",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "attentionSeeking",
+          "label": "寻求注意",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "callousness",
+          "label": "冷酷",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "deceitfulness",
+          "label": "欺骗",
+          "score": 0.75,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "depressivity",
+          "label": "抑郁",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "distractibility",
+          "label": "易分心",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "eccentricity",
+          "label": "古怪",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "emotionalLability",
+          "label": "情绪不稳",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "grandiosity",
+          "label": "夸大",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "hostility",
+          "label": "敌意",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "impulsivity",
+          "label": "冲动",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "intimacyAvoidance",
+          "label": "回避亲密",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "irresponsibility",
+          "label": "不负责任",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "manipulativeness",
+          "label": "操纵",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perceptualDysregulation",
+          "label": "知觉失调",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perseveration",
+          "label": "固着",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "restrictedAffectivity",
+          "label": "情感受限",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "rigidPerfectionism",
+          "label": "刻板完美主义",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "riskTaking",
+          "label": "冒险",
+          "score": 0.75,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "separationInsecurity",
+          "label": "分离不安全感",
+          "score": 0.75,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "submissiveness",
+          "label": "顺从",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "suspiciousness",
+          "label": "多疑",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "unusualBeliefs",
+          "label": "不寻常信念与体验",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "withdrawal",
+          "label": "社交退缩",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "safety": {
+        "level": "urgent",
+        "title": "请优先保证自己的安全",
+        "message": "你在 PID-5-SF 第 26 题报告了“如果我死了，世界会更好”这类想法，而且认为它相当符合自己。请不要等待测评结果，也不要独自处理。立即联系可信任的人陪伴；若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "urgent"
+    }
+  },
+  {
+    "testId": "pid5sf",
+    "pattern": "random",
+    "answers": {
+      "pid5-1": 0,
+      "pid5-2": 3,
+      "pid5-3": 2,
+      "pid5-4": 1,
+      "pid5-5": 2,
+      "pid5-6": 1,
+      "pid5-7": 1,
+      "pid5-8": 2,
+      "pid5-9": 1,
+      "pid5-10": 0,
+      "pid5-11": 1,
+      "pid5-12": 1,
+      "pid5-13": 1,
+      "pid5-14": 1,
+      "pid5-15": 2,
+      "pid5-16": 1,
+      "pid5-17": 3,
+      "pid5-18": 3,
+      "pid5-19": 2,
+      "pid5-20": 3,
+      "pid5-21": 2,
+      "pid5-22": 2,
+      "pid5-23": 1,
+      "pid5-24": 2,
+      "pid5-25": 2,
+      "pid5-26": 1,
+      "pid5-27": 1,
+      "pid5-28": 3,
+      "pid5-29": 1,
+      "pid5-30": 0,
+      "pid5-31": 0,
+      "pid5-32": 1,
+      "pid5-33": 2,
+      "pid5-34": 1,
+      "pid5-35": 1,
+      "pid5-36": 3,
+      "pid5-37": 0,
+      "pid5-38": 3,
+      "pid5-39": 0,
+      "pid5-40": 2,
+      "pid5-41": 3,
+      "pid5-42": 1,
+      "pid5-43": 2,
+      "pid5-44": 3,
+      "pid5-45": 0,
+      "pid5-46": 0,
+      "pid5-47": 3,
+      "pid5-48": 1,
+      "pid5-49": 2,
+      "pid5-50": 3,
+      "pid5-51": 1,
+      "pid5-52": 1,
+      "pid5-53": 2,
+      "pid5-54": 0,
+      "pid5-55": 1,
+      "pid5-56": 3,
+      "pid5-57": 2,
+      "pid5-58": 2,
+      "pid5-59": 0,
+      "pid5-60": 2,
+      "pid5-61": 1,
+      "pid5-62": 1,
+      "pid5-63": 0,
+      "pid5-64": 0,
+      "pid5-65": 0,
+      "pid5-66": 3,
+      "pid5-67": 1,
+      "pid5-68": 0,
+      "pid5-69": 0,
+      "pid5-70": 0,
+      "pid5-71": 3,
+      "pid5-72": 0,
+      "pid5-73": 0,
+      "pid5-74": 2,
+      "pid5-75": 2,
+      "pid5-76": 3,
+      "pid5-77": 3,
+      "pid5-78": 0,
+      "pid5-79": 1,
+      "pid5-80": 0,
+      "pid5-81": 2,
+      "pid5-82": 2,
+      "pid5-83": 1,
+      "pid5-84": 2,
+      "pid5-85": 2,
+      "pid5-86": 0,
+      "pid5-87": 1,
+      "pid5-88": 1,
+      "pid5-89": 1,
+      "pid5-90": 1,
+      "pid5-91": 1,
+      "pid5-92": 3,
+      "pid5-93": 2,
+      "pid5-94": 2,
+      "pid5-95": 2,
+      "pid5-96": 3,
+      "pid5-97": 0,
+      "pid5-98": 0,
+      "pid5-99": 0,
+      "pid5-100": 0
+    },
+    "computed": {
+      "max": 3,
+      "cutoff": 0,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "维度剖面",
+        "tone": "neutral"
+      },
+      "score": 1.37,
+      "positive": false,
+      "verdict": "25 个具体特质与 5 个领域的维度剖面",
+      "counted": "100 个条目按 25 个 facet 取均分（每个 facet 4 题，均分 0–3）；5 个 domain 取各自 3 个核心 facet 的均分。其余 10 个 facet 单独报告，不并入 domain。",
+      "subscales": [
+        {
+          "key": "negativeAffectivity",
+          "label": "负性情感",
+          "score": 1.83,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "detachment",
+          "label": "疏离",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "antagonism",
+          "label": "对抗",
+          "score": 1.17,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "disinhibition",
+          "label": "去抑制",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "facets": [
+        {
+          "key": "anhedonia",
+          "label": "快感缺失",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "anxiousness",
+          "label": "焦虑",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "attentionSeeking",
+          "label": "寻求注意",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "callousness",
+          "label": "冷酷",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "deceitfulness",
+          "label": "欺骗",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "depressivity",
+          "label": "抑郁",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "distractibility",
+          "label": "易分心",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "eccentricity",
+          "label": "古怪",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "emotionalLability",
+          "label": "情绪不稳",
+          "score": 2.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "grandiosity",
+          "label": "夸大",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "hostility",
+          "label": "敌意",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "impulsivity",
+          "label": "冲动",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "intimacyAvoidance",
+          "label": "回避亲密",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "irresponsibility",
+          "label": "不负责任",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "manipulativeness",
+          "label": "操纵",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perceptualDysregulation",
+          "label": "知觉失调",
+          "score": 0.75,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "perseveration",
+          "label": "固着",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "restrictedAffectivity",
+          "label": "情感受限",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "rigidPerfectionism",
+          "label": "刻板完美主义",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "riskTaking",
+          "label": "冒险",
+          "score": 1.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "separationInsecurity",
+          "label": "分离不安全感",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "submissiveness",
+          "label": "顺从",
+          "score": 2.25,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "suspiciousness",
+          "label": "多疑",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "unusualBeliefs",
+          "label": "不寻常信念与体验",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "withdrawal",
+          "label": "社交退缩",
+          "score": 1.5,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "asrs18",
+    "pattern": "min",
+    "answers": {
+      "asrs18-1": 0,
+      "asrs18-2": 0,
+      "asrs18-3": 0,
+      "asrs18-4": 0,
+      "asrs18-5": 0,
+      "asrs18-6": 0,
+      "asrs18-7": 0,
+      "asrs18-8": 0,
+      "asrs18-9": 0,
+      "asrs18-10": 0,
+      "asrs18-11": 0,
+      "asrs18-12": 0,
+      "asrs18-13": 0,
+      "asrs18-14": 0,
+      "asrs18-15": 0,
+      "asrs18-16": 0,
+      "asrs18-17": 0,
+      "asrs18-18": 0
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "6 项筛查低于界值",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "6 项筛查未达到界值",
+      "counted": "6 项快速筛查按各自阈值计数（≥4 为筛查阳性）；A 部分 9 项与 B 部分 9 项分别为 0–36 分。6 项筛查是 18 项中的一部分，不等同于 18 项症状清单的 A 部分。",
+      "subscales": [
+        {
+          "key": "inattention",
+          "label": "A 部分：注意缺陷（9 项）",
+          "score": 0,
+          "max": 36,
+          "cutoff": 17,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "hyperactive",
+          "label": "B 部分：多动/冲动（9 项）",
+          "score": 0,
+          "max": 36,
+          "cutoff": 17,
+          "positive": false,
+          "tone": "sage"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "asrs18",
+    "pattern": "max",
+    "answers": {
+      "asrs18-1": 4,
+      "asrs18-2": 4,
+      "asrs18-3": 4,
+      "asrs18-4": 4,
+      "asrs18-5": 4,
+      "asrs18-6": 4,
+      "asrs18-7": 4,
+      "asrs18-8": 4,
+      "asrs18-9": 4,
+      "asrs18-10": 4,
+      "asrs18-11": 4,
+      "asrs18-12": 4,
+      "asrs18-13": 4,
+      "asrs18-14": 4,
+      "asrs18-15": 4,
+      "asrs18-16": 4,
+      "asrs18-17": 4,
+      "asrs18-18": 4
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 4,
+        "max": 6,
+        "label": "6 项筛查达到界值",
+        "tone": "copper"
+      },
+      "score": 6,
+      "positive": true,
+      "verdict": "6 项筛查达到界值",
+      "counted": "6 项快速筛查按各自阈值计数（≥4 为筛查阳性）；A 部分 9 项与 B 部分 9 项分别为 0–36 分。6 项筛查是 18 项中的一部分，不等同于 18 项症状清单的 A 部分。",
+      "subscales": [
+        {
+          "key": "inattention",
+          "label": "A 部分：注意缺陷（9 项）",
+          "score": 36,
+          "max": 36,
+          "cutoff": 17,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "hyperactive",
+          "label": "B 部分：多动/冲动（9 项）",
+          "score": 36,
+          "max": 36,
+          "cutoff": 17,
+          "positive": true,
+          "tone": "copper"
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "asrs18",
+    "pattern": "alternate",
+    "answers": {
+      "asrs18-1": 0,
+      "asrs18-2": 4,
+      "asrs18-3": 0,
+      "asrs18-4": 4,
+      "asrs18-5": 0,
+      "asrs18-6": 4,
+      "asrs18-7": 0,
+      "asrs18-8": 4,
+      "asrs18-9": 0,
+      "asrs18-10": 4,
+      "asrs18-11": 0,
+      "asrs18-12": 4,
+      "asrs18-13": 0,
+      "asrs18-14": 4,
+      "asrs18-15": 0,
+      "asrs18-16": 4,
+      "asrs18-17": 0,
+      "asrs18-18": 4
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 4,
+        "max": 6,
+        "label": "6 项筛查达到界值",
+        "tone": "copper"
+      },
+      "score": 4,
+      "positive": true,
+      "verdict": "6 项筛查达到界值",
+      "counted": "6 项快速筛查按各自阈值计数（≥4 为筛查阳性）；A 部分 9 项与 B 部分 9 项分别为 0–36 分。6 项筛查是 18 项中的一部分，不等同于 18 项症状清单的 A 部分。",
+      "subscales": [
+        {
+          "key": "inattention",
+          "label": "A 部分：注意缺陷（9 项）",
+          "score": 16,
+          "max": 36,
+          "cutoff": 17,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "hyperactive",
+          "label": "B 部分：多动/冲动（9 项）",
+          "score": 20,
+          "max": 36,
+          "cutoff": 17,
+          "positive": true,
+          "tone": "amber"
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "asrs18",
+    "pattern": "random",
+    "answers": {
+      "asrs18-1": 1,
+      "asrs18-2": 4,
+      "asrs18-3": 2,
+      "asrs18-4": 1,
+      "asrs18-5": 2,
+      "asrs18-6": 1,
+      "asrs18-7": 1,
+      "asrs18-8": 2,
+      "asrs18-9": 1,
+      "asrs18-10": 0,
+      "asrs18-11": 2,
+      "asrs18-12": 1,
+      "asrs18-13": 1,
+      "asrs18-14": 1,
+      "asrs18-15": 3,
+      "asrs18-16": 1,
+      "asrs18-17": 4,
+      "asrs18-18": 4
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "6 项筛查低于界值",
+        "tone": "sage"
+      },
+      "score": 1,
+      "positive": false,
+      "verdict": "6 项筛查未达到界值",
+      "counted": "6 项快速筛查按各自阈值计数（≥4 为筛查阳性）；A 部分 9 项与 B 部分 9 项分别为 0–36 分。6 项筛查是 18 项中的一部分，不等同于 18 项症状清单的 A 部分。",
+      "subscales": [
+        {
+          "key": "inattention",
+          "label": "A 部分：注意缺陷（9 项）",
+          "score": 15,
+          "max": 36,
+          "cutoff": 17,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "hyperactive",
+          "label": "B 部分：多动/冲动（9 项）",
+          "score": 17,
+          "max": 36,
+          "cutoff": 17,
+          "positive": true,
+          "tone": "amber"
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "scl90",
+    "pattern": "min",
+    "answers": {
+      "scl90-1": 1,
+      "scl90-2": 1,
+      "scl90-3": 1,
+      "scl90-4": 1,
+      "scl90-5": 1,
+      "scl90-6": 1,
+      "scl90-7": 1,
+      "scl90-8": 1,
+      "scl90-9": 1,
+      "scl90-10": 1,
+      "scl90-11": 1,
+      "scl90-12": 1,
+      "scl90-13": 1,
+      "scl90-14": 1,
+      "scl90-15": 1,
+      "scl90-16": 1,
+      "scl90-17": 1,
+      "scl90-18": 1,
+      "scl90-19": 1,
+      "scl90-20": 1,
+      "scl90-21": 1,
+      "scl90-22": 1,
+      "scl90-23": 1,
+      "scl90-24": 1,
+      "scl90-25": 1,
+      "scl90-26": 1,
+      "scl90-27": 1,
+      "scl90-28": 1,
+      "scl90-29": 1,
+      "scl90-30": 1,
+      "scl90-31": 1,
+      "scl90-32": 1,
+      "scl90-33": 1,
+      "scl90-34": 1,
+      "scl90-35": 1,
+      "scl90-36": 1,
+      "scl90-37": 1,
+      "scl90-38": 1,
+      "scl90-39": 1,
+      "scl90-40": 1,
+      "scl90-41": 1,
+      "scl90-42": 1,
+      "scl90-43": 1,
+      "scl90-44": 1,
+      "scl90-45": 1,
+      "scl90-46": 1,
+      "scl90-47": 1,
+      "scl90-48": 1,
+      "scl90-49": 1,
+      "scl90-50": 1,
+      "scl90-51": 1,
+      "scl90-52": 1,
+      "scl90-53": 1,
+      "scl90-54": 1,
+      "scl90-55": 1,
+      "scl90-56": 1,
+      "scl90-57": 1,
+      "scl90-58": 1,
+      "scl90-59": 1,
+      "scl90-60": 1,
+      "scl90-61": 1,
+      "scl90-62": 1,
+      "scl90-63": 1,
+      "scl90-64": 1,
+      "scl90-65": 1,
+      "scl90-66": 1,
+      "scl90-67": 1,
+      "scl90-68": 1,
+      "scl90-69": 1,
+      "scl90-70": 1,
+      "scl90-71": 1,
+      "scl90-72": 1,
+      "scl90-73": 1,
+      "scl90-74": 1,
+      "scl90-75": 1,
+      "scl90-76": 1,
+      "scl90-77": 1,
+      "scl90-78": 1,
+      "scl90-79": 1,
+      "scl90-80": 1,
+      "scl90-81": 1,
+      "scl90-82": 1,
+      "scl90-83": 1,
+      "scl90-84": 1,
+      "scl90-85": 1,
+      "scl90-86": 1,
+      "scl90-87": 1,
+      "scl90-88": 1,
+      "scl90-89": 1,
+      "scl90-90": 1
+    },
+    "computed": {
+      "max": 450,
+      "cutoff": 160,
+      "band": {
+        "min": 0,
+        "max": 160,
+        "label": "总分未超过 160",
+        "tone": "sage"
+      },
+      "score": 90,
+      "positive": false,
+      "verdict": "未达到 SCL-90 常用筛查标准",
+      "counted": "90 个条目按 1–5 分相加；阳性项目指单项分 ≥2；9 个因子分为对应条目均分。另有 7 个附加条目（睡眠、饮食等）计入总分，不进入 9 个因子。",
+      "subscales": [
+        {
+          "key": "somatization",
+          "label": "躯体化",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "obsessiveCompulsive",
+          "label": "强迫症状",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "interpersonalSensitivity",
+          "label": "人际关系敏感",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "depression",
+          "label": "抑郁",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "anxiety",
+          "label": "焦虑",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "hostility",
+          "label": "敌对",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "phobicAnxiety",
+          "label": "恐怖",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "paranoidIdeation",
+          "label": "偏执",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 1,
+          "max": 5,
+          "cutoff": 2,
+          "positive": false,
+          "tone": "sage"
+        }
+      ],
+      "conditions": [
+        {
+          "label": "总分超过 160 分",
+          "met": false,
+          "detail": "90 分"
+        },
+        {
+          "label": "阳性项目数超过 43 项",
+          "met": false,
+          "detail": "0 项"
+        },
+        {
+          "label": "任一因子均分超过 2 分",
+          "met": false,
+          "detail": "无"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "scl90",
+    "pattern": "max",
+    "answers": {
+      "scl90-1": 5,
+      "scl90-2": 5,
+      "scl90-3": 5,
+      "scl90-4": 5,
+      "scl90-5": 5,
+      "scl90-6": 5,
+      "scl90-7": 5,
+      "scl90-8": 5,
+      "scl90-9": 5,
+      "scl90-10": 5,
+      "scl90-11": 5,
+      "scl90-12": 5,
+      "scl90-13": 5,
+      "scl90-14": 5,
+      "scl90-15": 5,
+      "scl90-16": 5,
+      "scl90-17": 5,
+      "scl90-18": 5,
+      "scl90-19": 5,
+      "scl90-20": 5,
+      "scl90-21": 5,
+      "scl90-22": 5,
+      "scl90-23": 5,
+      "scl90-24": 5,
+      "scl90-25": 5,
+      "scl90-26": 5,
+      "scl90-27": 5,
+      "scl90-28": 5,
+      "scl90-29": 5,
+      "scl90-30": 5,
+      "scl90-31": 5,
+      "scl90-32": 5,
+      "scl90-33": 5,
+      "scl90-34": 5,
+      "scl90-35": 5,
+      "scl90-36": 5,
+      "scl90-37": 5,
+      "scl90-38": 5,
+      "scl90-39": 5,
+      "scl90-40": 5,
+      "scl90-41": 5,
+      "scl90-42": 5,
+      "scl90-43": 5,
+      "scl90-44": 5,
+      "scl90-45": 5,
+      "scl90-46": 5,
+      "scl90-47": 5,
+      "scl90-48": 5,
+      "scl90-49": 5,
+      "scl90-50": 5,
+      "scl90-51": 5,
+      "scl90-52": 5,
+      "scl90-53": 5,
+      "scl90-54": 5,
+      "scl90-55": 5,
+      "scl90-56": 5,
+      "scl90-57": 5,
+      "scl90-58": 5,
+      "scl90-59": 5,
+      "scl90-60": 5,
+      "scl90-61": 5,
+      "scl90-62": 5,
+      "scl90-63": 5,
+      "scl90-64": 5,
+      "scl90-65": 5,
+      "scl90-66": 5,
+      "scl90-67": 5,
+      "scl90-68": 5,
+      "scl90-69": 5,
+      "scl90-70": 5,
+      "scl90-71": 5,
+      "scl90-72": 5,
+      "scl90-73": 5,
+      "scl90-74": 5,
+      "scl90-75": 5,
+      "scl90-76": 5,
+      "scl90-77": 5,
+      "scl90-78": 5,
+      "scl90-79": 5,
+      "scl90-80": 5,
+      "scl90-81": 5,
+      "scl90-82": 5,
+      "scl90-83": 5,
+      "scl90-84": 5,
+      "scl90-85": 5,
+      "scl90-86": 5,
+      "scl90-87": 5,
+      "scl90-88": 5,
+      "scl90-89": 5,
+      "scl90-90": 5
+    },
+    "computed": {
+      "max": 450,
+      "cutoff": 160,
+      "band": {
+        "min": 161,
+        "max": 450,
+        "label": "总分超过 160",
+        "tone": "copper"
+      },
+      "score": 450,
+      "positive": true,
+      "verdict": "达到 SCL-90 常用筛查标准",
+      "counted": "90 个条目按 1–5 分相加；阳性项目指单项分 ≥2；9 个因子分为对应条目均分。另有 7 个附加条目（睡眠、饮食等）计入总分，不进入 9 个因子。",
+      "subscales": [
+        {
+          "key": "somatization",
+          "label": "躯体化",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "obsessiveCompulsive",
+          "label": "强迫症状",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "interpersonalSensitivity",
+          "label": "人际关系敏感",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "depression",
+          "label": "抑郁",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "anxiety",
+          "label": "焦虑",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "hostility",
+          "label": "敌对",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "phobicAnxiety",
+          "label": "恐怖",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "paranoidIdeation",
+          "label": "偏执",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 5,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        }
+      ],
+      "conditions": [
+        {
+          "label": "总分超过 160 分",
+          "met": true,
+          "detail": "450 分"
+        },
+        {
+          "label": "阳性项目数超过 43 项",
+          "met": true,
+          "detail": "90 项"
+        },
+        {
+          "label": "任一因子均分超过 2 分",
+          "met": true,
+          "detail": "9 个因子"
+        }
+      ],
+      "safety": {
+        "level": "urgent",
+        "title": "你报告了与结束生命相关的想法",
+        "message": "你在 SCL-90 第 15 题“想结束自己的生命”上选择了有困扰的选项。请不要等待测评结果；尽快联系一个你信任的人或专业人员。若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "scl90",
+    "pattern": "alternate",
+    "answers": {
+      "scl90-1": 1,
+      "scl90-2": 5,
+      "scl90-3": 1,
+      "scl90-4": 5,
+      "scl90-5": 1,
+      "scl90-6": 5,
+      "scl90-7": 1,
+      "scl90-8": 5,
+      "scl90-9": 1,
+      "scl90-10": 5,
+      "scl90-11": 1,
+      "scl90-12": 5,
+      "scl90-13": 1,
+      "scl90-14": 5,
+      "scl90-15": 1,
+      "scl90-16": 5,
+      "scl90-17": 1,
+      "scl90-18": 5,
+      "scl90-19": 1,
+      "scl90-20": 5,
+      "scl90-21": 1,
+      "scl90-22": 5,
+      "scl90-23": 1,
+      "scl90-24": 5,
+      "scl90-25": 1,
+      "scl90-26": 5,
+      "scl90-27": 1,
+      "scl90-28": 5,
+      "scl90-29": 1,
+      "scl90-30": 5,
+      "scl90-31": 1,
+      "scl90-32": 5,
+      "scl90-33": 1,
+      "scl90-34": 5,
+      "scl90-35": 1,
+      "scl90-36": 5,
+      "scl90-37": 1,
+      "scl90-38": 5,
+      "scl90-39": 1,
+      "scl90-40": 5,
+      "scl90-41": 1,
+      "scl90-42": 5,
+      "scl90-43": 1,
+      "scl90-44": 5,
+      "scl90-45": 1,
+      "scl90-46": 5,
+      "scl90-47": 1,
+      "scl90-48": 5,
+      "scl90-49": 1,
+      "scl90-50": 5,
+      "scl90-51": 1,
+      "scl90-52": 5,
+      "scl90-53": 1,
+      "scl90-54": 5,
+      "scl90-55": 1,
+      "scl90-56": 5,
+      "scl90-57": 1,
+      "scl90-58": 5,
+      "scl90-59": 1,
+      "scl90-60": 5,
+      "scl90-61": 1,
+      "scl90-62": 5,
+      "scl90-63": 1,
+      "scl90-64": 5,
+      "scl90-65": 1,
+      "scl90-66": 5,
+      "scl90-67": 1,
+      "scl90-68": 5,
+      "scl90-69": 1,
+      "scl90-70": 5,
+      "scl90-71": 1,
+      "scl90-72": 5,
+      "scl90-73": 1,
+      "scl90-74": 5,
+      "scl90-75": 1,
+      "scl90-76": 5,
+      "scl90-77": 1,
+      "scl90-78": 5,
+      "scl90-79": 1,
+      "scl90-80": 5,
+      "scl90-81": 1,
+      "scl90-82": 5,
+      "scl90-83": 1,
+      "scl90-84": 5,
+      "scl90-85": 1,
+      "scl90-86": 5,
+      "scl90-87": 1,
+      "scl90-88": 5,
+      "scl90-89": 1,
+      "scl90-90": 5
+    },
+    "computed": {
+      "max": 450,
+      "cutoff": 160,
+      "band": {
+        "min": 161,
+        "max": 450,
+        "label": "总分超过 160",
+        "tone": "copper"
+      },
+      "score": 270,
+      "positive": true,
+      "verdict": "达到 SCL-90 常用筛查标准",
+      "counted": "90 个条目按 1–5 分相加；阳性项目指单项分 ≥2；9 个因子分为对应条目均分。另有 7 个附加条目（睡眠、饮食等）计入总分，不进入 9 个因子。",
+      "subscales": [
+        {
+          "key": "somatization",
+          "label": "躯体化",
+          "score": 3.67,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "obsessiveCompulsive",
+          "label": "强迫症状",
+          "score": 2.6,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "interpersonalSensitivity",
+          "label": "人际关系敏感",
+          "score": 2.33,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "depression",
+          "label": "抑郁",
+          "score": 3.15,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "anxiety",
+          "label": "焦虑",
+          "score": 3,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "hostility",
+          "label": "敌对",
+          "score": 2.33,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "phobicAnxiety",
+          "label": "恐怖",
+          "score": 2.71,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "paranoidIdeation",
+          "label": "偏执",
+          "score": 3.67,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 3,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        }
+      ],
+      "conditions": [
+        {
+          "label": "总分超过 160 分",
+          "met": true,
+          "detail": "270 分"
+        },
+        {
+          "label": "阳性项目数超过 43 项",
+          "met": true,
+          "detail": "45 项"
+        },
+        {
+          "label": "任一因子均分超过 2 分",
+          "met": true,
+          "detail": "9 个因子"
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "scl90",
+    "pattern": "random",
+    "answers": {
+      "scl90-1": 2,
+      "scl90-2": 5,
+      "scl90-3": 3,
+      "scl90-4": 2,
+      "scl90-5": 3,
+      "scl90-6": 2,
+      "scl90-7": 2,
+      "scl90-8": 3,
+      "scl90-9": 2,
+      "scl90-10": 1,
+      "scl90-11": 3,
+      "scl90-12": 2,
+      "scl90-13": 2,
+      "scl90-14": 2,
+      "scl90-15": 4,
+      "scl90-16": 2,
+      "scl90-17": 5,
+      "scl90-18": 5,
+      "scl90-19": 3,
+      "scl90-20": 5,
+      "scl90-21": 3,
+      "scl90-22": 3,
+      "scl90-23": 3,
+      "scl90-24": 4,
+      "scl90-25": 4,
+      "scl90-26": 2,
+      "scl90-27": 3,
+      "scl90-28": 5,
+      "scl90-29": 2,
+      "scl90-30": 1,
+      "scl90-31": 2,
+      "scl90-32": 2,
+      "scl90-33": 3,
+      "scl90-34": 3,
+      "scl90-35": 3,
+      "scl90-36": 5,
+      "scl90-37": 1,
+      "scl90-38": 5,
+      "scl90-39": 1,
+      "scl90-40": 4,
+      "scl90-41": 4,
+      "scl90-42": 3,
+      "scl90-43": 3,
+      "scl90-44": 5,
+      "scl90-45": 1,
+      "scl90-46": 2,
+      "scl90-47": 4,
+      "scl90-48": 2,
+      "scl90-49": 4,
+      "scl90-50": 4,
+      "scl90-51": 2,
+      "scl90-52": 3,
+      "scl90-53": 3,
+      "scl90-54": 1,
+      "scl90-55": 3,
+      "scl90-56": 5,
+      "scl90-57": 3,
+      "scl90-58": 4,
+      "scl90-59": 1,
+      "scl90-60": 3,
+      "scl90-61": 2,
+      "scl90-62": 3,
+      "scl90-63": 1,
+      "scl90-64": 2,
+      "scl90-65": 2,
+      "scl90-66": 5,
+      "scl90-67": 3,
+      "scl90-68": 1,
+      "scl90-69": 1,
+      "scl90-70": 1,
+      "scl90-71": 5,
+      "scl90-72": 1,
+      "scl90-73": 1,
+      "scl90-74": 4,
+      "scl90-75": 4,
+      "scl90-76": 5,
+      "scl90-77": 4,
+      "scl90-78": 1,
+      "scl90-79": 3,
+      "scl90-80": 1,
+      "scl90-81": 4,
+      "scl90-82": 3,
+      "scl90-83": 3,
+      "scl90-84": 4,
+      "scl90-85": 3,
+      "scl90-86": 1,
+      "scl90-87": 2,
+      "scl90-88": 2,
+      "scl90-89": 2,
+      "scl90-90": 2
+    },
+    "computed": {
+      "max": 450,
+      "cutoff": 160,
+      "band": {
+        "min": 161,
+        "max": 450,
+        "label": "总分超过 160",
+        "tone": "copper"
+      },
+      "score": 253,
+      "positive": true,
+      "verdict": "达到 SCL-90 常用筛查标准",
+      "counted": "90 个条目按 1–5 分相加；阳性项目指单项分 ≥2；9 个因子分为对应条目均分。另有 7 个附加条目（睡眠、饮食等）计入总分，不进入 9 个因子。",
+      "subscales": [
+        {
+          "key": "somatization",
+          "label": "躯体化",
+          "score": 3.08,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "obsessiveCompulsive",
+          "label": "强迫症状",
+          "score": 2.6,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "interpersonalSensitivity",
+          "label": "人际关系敏感",
+          "score": 2.44,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "depression",
+          "label": "抑郁",
+          "score": 2.69,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "anxiety",
+          "label": "焦虑",
+          "score": 2.4,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "hostility",
+          "label": "敌对",
+          "score": 3.17,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "phobicAnxiety",
+          "label": "恐怖",
+          "score": 3.14,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "paranoidIdeation",
+          "label": "偏执",
+          "score": 3.33,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        },
+        {
+          "key": "psychoticism",
+          "label": "精神病性",
+          "score": 2.7,
+          "max": 5,
+          "cutoff": 2,
+          "positive": true,
+          "tone": "copper"
+        }
+      ],
+      "conditions": [
+        {
+          "label": "总分超过 160 分",
+          "met": true,
+          "detail": "253 分"
+        },
+        {
+          "label": "阳性项目数超过 43 项",
+          "met": true,
+          "detail": "74 项"
+        },
+        {
+          "label": "任一因子均分超过 2 分",
+          "met": true,
+          "detail": "9 个因子"
+        }
+      ],
+      "safety": {
+        "level": "urgent",
+        "title": "你报告了与结束生命相关的想法",
+        "message": "你在 SCL-90 第 15 题“想结束自己的生命”上选择了有困扰的选项。请不要等待测评结果；尽快联系一个你信任的人或专业人员。若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "hcl32",
+    "pattern": "min",
+    "answers": {
+      "hcl32-1": 0,
+      "hcl32-2": 0,
+      "hcl32-3": 0,
+      "hcl32-4": 0,
+      "hcl32-5": 0,
+      "hcl32-6": 0,
+      "hcl32-7": -1,
+      "hcl32-8": 0,
+      "hcl32-9": 0,
+      "hcl32-10": 0,
+      "hcl32-11": 0,
+      "hcl32-12": 0,
+      "hcl32-13": 0,
+      "hcl32-14": 0,
+      "hcl32-15": 0,
+      "hcl32-16": 0,
+      "hcl32-17": 0,
+      "hcl32-18": 0,
+      "hcl32-19": 0,
+      "hcl32-20": 0,
+      "hcl32-21": 0,
+      "hcl32-22": 0,
+      "hcl32-23": 0,
+      "hcl32-24": 0,
+      "hcl32-25": 0,
+      "hcl32-26": 0,
+      "hcl32-27": 0,
+      "hcl32-28": 0,
+      "hcl32-29": -1,
+      "hcl32-30": -1,
+      "hcl32-31": -1,
+      "hcl32-32": -1
+    },
+    "computed": {
+      "max": 32,
+      "cutoff": 14,
+      "band": {
+        "min": 0,
+        "max": 13,
+        "label": "低于常用筛查界值",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "低于 HCL-32 常用筛查界值",
+      "counted": "32 个条目中回答“是”的个数；“不适用”和“否”都不计分。常用筛查界值为 ≥14 项。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "hcl32",
+    "pattern": "max",
+    "answers": {
+      "hcl32-1": 1,
+      "hcl32-2": 1,
+      "hcl32-3": 1,
+      "hcl32-4": 1,
+      "hcl32-5": 1,
+      "hcl32-6": 1,
+      "hcl32-7": 1,
+      "hcl32-8": 1,
+      "hcl32-9": 1,
+      "hcl32-10": 1,
+      "hcl32-11": 1,
+      "hcl32-12": 1,
+      "hcl32-13": 1,
+      "hcl32-14": 1,
+      "hcl32-15": 1,
+      "hcl32-16": 1,
+      "hcl32-17": 1,
+      "hcl32-18": 1,
+      "hcl32-19": 1,
+      "hcl32-20": 1,
+      "hcl32-21": 1,
+      "hcl32-22": 1,
+      "hcl32-23": 1,
+      "hcl32-24": 1,
+      "hcl32-25": 1,
+      "hcl32-26": 1,
+      "hcl32-27": 1,
+      "hcl32-28": 1,
+      "hcl32-29": 1,
+      "hcl32-30": 1,
+      "hcl32-31": 1,
+      "hcl32-32": 1
+    },
+    "computed": {
+      "max": 32,
+      "cutoff": 14,
+      "band": {
+        "min": 14,
+        "max": 32,
+        "label": "达到常用筛查界值",
+        "tone": "copper"
+      },
+      "score": 32,
+      "positive": true,
+      "verdict": "达到 HCL-32 常用筛查界值",
+      "counted": "32 个条目中回答“是”的个数；“不适用”和“否”都不计分。常用筛查界值为 ≥14 项。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "hcl32",
+    "pattern": "alternate",
+    "answers": {
+      "hcl32-1": 0,
+      "hcl32-2": 1,
+      "hcl32-3": 0,
+      "hcl32-4": 1,
+      "hcl32-5": 0,
+      "hcl32-6": 1,
+      "hcl32-7": -1,
+      "hcl32-8": 1,
+      "hcl32-9": 0,
+      "hcl32-10": 1,
+      "hcl32-11": 0,
+      "hcl32-12": 1,
+      "hcl32-13": 0,
+      "hcl32-14": 1,
+      "hcl32-15": 0,
+      "hcl32-16": 1,
+      "hcl32-17": 0,
+      "hcl32-18": 1,
+      "hcl32-19": 0,
+      "hcl32-20": 1,
+      "hcl32-21": 0,
+      "hcl32-22": 1,
+      "hcl32-23": 0,
+      "hcl32-24": 1,
+      "hcl32-25": 0,
+      "hcl32-26": 1,
+      "hcl32-27": 0,
+      "hcl32-28": 1,
+      "hcl32-29": -1,
+      "hcl32-30": 1,
+      "hcl32-31": -1,
+      "hcl32-32": 1
+    },
+    "computed": {
+      "max": 32,
+      "cutoff": 14,
+      "band": {
+        "min": 14,
+        "max": 32,
+        "label": "达到常用筛查界值",
+        "tone": "copper"
+      },
+      "score": 16,
+      "positive": true,
+      "verdict": "达到 HCL-32 常用筛查界值",
+      "counted": "32 个条目中回答“是”的个数；“不适用”和“否”都不计分。常用筛查界值为 ≥14 项。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "hcl32",
+    "pattern": "random",
+    "answers": {
+      "hcl32-1": 0,
+      "hcl32-2": 1,
+      "hcl32-3": 1,
+      "hcl32-4": 0,
+      "hcl32-5": 1,
+      "hcl32-6": 0,
+      "hcl32-7": -1,
+      "hcl32-8": 1,
+      "hcl32-9": 0,
+      "hcl32-10": 0,
+      "hcl32-11": 0,
+      "hcl32-12": 0,
+      "hcl32-13": 0,
+      "hcl32-14": 0,
+      "hcl32-15": 1,
+      "hcl32-16": 0,
+      "hcl32-17": 1,
+      "hcl32-18": 1,
+      "hcl32-19": 1,
+      "hcl32-20": 1,
+      "hcl32-21": 1,
+      "hcl32-22": 1,
+      "hcl32-23": 0,
+      "hcl32-24": 1,
+      "hcl32-25": 1,
+      "hcl32-26": 0,
+      "hcl32-27": 0,
+      "hcl32-28": 1,
+      "hcl32-29": -1,
+      "hcl32-30": -1,
+      "hcl32-31": -1,
+      "hcl32-32": 0
+    },
+    "computed": {
+      "max": 32,
+      "cutoff": 14,
+      "band": {
+        "min": 14,
+        "max": 32,
+        "label": "达到常用筛查界值",
+        "tone": "copper"
+      },
+      "score": 14,
+      "positive": true,
+      "verdict": "达到 HCL-32 常用筛查界值",
+      "counted": "32 个条目中回答“是”的个数；“不适用”和“否”都不计分。常用筛查界值为 ≥14 项。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "psqi",
+    "pattern": "min",
+    "answers": {
+      "psqi-1": 1380,
+      "psqi-2": 0,
+      "psqi-3": 420,
+      "psqi-4": 0,
+      "psqi-5a": 0,
+      "psqi-5b": 0,
+      "psqi-5c": 0,
+      "psqi-5d": 0,
+      "psqi-5e": 0,
+      "psqi-5f": 0,
+      "psqi-5g": 0,
+      "psqi-5h": 0,
+      "psqi-5i": 0,
+      "psqi-5j": 0,
+      "psqi-6": 0,
+      "psqi-7": 0,
+      "psqi-8": 0,
+      "psqi-9": 0,
+      "psqi-10": 0
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 5,
+      "band": {
+        "min": 6,
+        "max": 21,
+        "label": "睡眠质量差",
+        "tone": "copper"
+      },
+      "score": 6,
+      "positive": true,
+      "verdict": "PSQI 总分提示睡眠质量差",
+      "counted": "7 个成分各 0–3 分，相加为 0–21 分；总分 >5 提示睡眠质量差。第 10 题（同床/同室情况）不计分。",
+      "subscales": [
+        {
+          "key": "sleepQuality",
+          "label": "睡眠质量",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepLatency",
+          "label": "入睡时间",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDuration",
+          "label": "睡眠时间",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepEfficiency",
+          "label": "睡眠效率",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDisturbance",
+          "label": "睡眠障碍",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepMedication",
+          "label": "催眠药物",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "daytimeDysfunction",
+          "label": "日间功能",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "psqi",
+    "pattern": "max",
+    "answers": {
+      "psqi-1": 1410,
+      "psqi-2": 720,
+      "psqi-3": 390,
+      "psqi-4": 24,
+      "psqi-5a": 3,
+      "psqi-5b": 3,
+      "psqi-5c": 3,
+      "psqi-5d": 3,
+      "psqi-5e": 3,
+      "psqi-5f": 3,
+      "psqi-5g": 3,
+      "psqi-5h": 3,
+      "psqi-5i": 3,
+      "psqi-5j": 3,
+      "psqi-6": 3,
+      "psqi-7": 3,
+      "psqi-8": 3,
+      "psqi-9": 3,
+      "psqi-10": 3
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 5,
+      "band": {
+        "min": 6,
+        "max": 21,
+        "label": "睡眠质量差",
+        "tone": "copper"
+      },
+      "score": 15,
+      "positive": true,
+      "verdict": "PSQI 总分提示睡眠质量差",
+      "counted": "7 个成分各 0–3 分，相加为 0–21 分；总分 >5 提示睡眠质量差。第 10 题（同床/同室情况）不计分。",
+      "subscales": [
+        {
+          "key": "sleepQuality",
+          "label": "睡眠质量",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepLatency",
+          "label": "入睡时间",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDuration",
+          "label": "睡眠时间",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepEfficiency",
+          "label": "睡眠效率",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDisturbance",
+          "label": "睡眠障碍",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepMedication",
+          "label": "催眠药物",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "daytimeDysfunction",
+          "label": "日间功能",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "psqi",
+    "pattern": "alternate",
+    "answers": {
+      "psqi-1": 1320,
+      "psqi-2": 30,
+      "psqi-3": 360,
+      "psqi-4": 6.5,
+      "psqi-5a": 0,
+      "psqi-5b": 3,
+      "psqi-5c": 0,
+      "psqi-5d": 3,
+      "psqi-5e": 0,
+      "psqi-5f": 3,
+      "psqi-5g": 0,
+      "psqi-5h": 3,
+      "psqi-5i": 0,
+      "psqi-5j": 3,
+      "psqi-6": 0,
+      "psqi-7": 3,
+      "psqi-8": 0,
+      "psqi-9": 3,
+      "psqi-10": 0
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 5,
+      "band": {
+        "min": 6,
+        "max": 21,
+        "label": "睡眠质量差",
+        "tone": "copper"
+      },
+      "score": 10,
+      "positive": true,
+      "verdict": "PSQI 总分提示睡眠质量差",
+      "counted": "7 个成分各 0–3 分，相加为 0–21 分；总分 >5 提示睡眠质量差。第 10 题（同床/同室情况）不计分。",
+      "subscales": [
+        {
+          "key": "sleepQuality",
+          "label": "睡眠质量",
+          "score": 0,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepLatency",
+          "label": "入睡时间",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDuration",
+          "label": "睡眠时间",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepEfficiency",
+          "label": "睡眠效率",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDisturbance",
+          "label": "睡眠障碍",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepMedication",
+          "label": "催眠药物",
+          "score": 3,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "daytimeDysfunction",
+          "label": "日间功能",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "psqi",
+    "pattern": "random",
+    "answers": {
+      "psqi-1": 1380,
+      "psqi-2": 45,
+      "psqi-3": 420,
+      "psqi-4": 5.5,
+      "psqi-5a": 0,
+      "psqi-5b": 3,
+      "psqi-5c": 2,
+      "psqi-5d": 1,
+      "psqi-5e": 2,
+      "psqi-5f": 1,
+      "psqi-5g": 1,
+      "psqi-5h": 2,
+      "psqi-5i": 1,
+      "psqi-5j": 0,
+      "psqi-6": 1,
+      "psqi-7": 1,
+      "psqi-8": 1,
+      "psqi-9": 1,
+      "psqi-10": 2
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 5,
+      "band": {
+        "min": 6,
+        "max": 21,
+        "label": "睡眠质量差",
+        "tone": "copper"
+      },
+      "score": 10,
+      "positive": true,
+      "verdict": "PSQI 总分提示睡眠质量差",
+      "counted": "7 个成分各 0–3 分，相加为 0–21 分；总分 >5 提示睡眠质量差。第 10 题（同床/同室情况）不计分。",
+      "subscales": [
+        {
+          "key": "sleepQuality",
+          "label": "睡眠质量",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepLatency",
+          "label": "入睡时间",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDuration",
+          "label": "睡眠时间",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepEfficiency",
+          "label": "睡眠效率",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepDisturbance",
+          "label": "睡眠障碍",
+          "score": 2,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "sleepMedication",
+          "label": "催眠药物",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        },
+        {
+          "key": "daytimeDysfunction",
+          "label": "日间功能",
+          "score": 1,
+          "max": 3,
+          "tone": "neutral"
+        }
+      ],
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "npd",
+    "pattern": "min",
+    "answers": {
+      "npd-1": 0,
+      "npd-2": 0,
+      "npd-3": 0,
+      "npd-4": 0,
+      "npd-5": 0,
+      "npd-6": 0,
+      "npd-7": 0,
+      "npd-8": 0,
+      "npd-9": 0
+    },
+    "computed": {
+      "max": 9,
+      "cutoff": 5,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "低于筛查界值",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "未达 NPD 筛查界值",
+      "counted": "9 个条目中回答“是”的个数；每个“是”记 1 分。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "npd",
+    "pattern": "max",
+    "answers": {
+      "npd-1": 1,
+      "npd-2": 1,
+      "npd-3": 1,
+      "npd-4": 1,
+      "npd-5": 1,
+      "npd-6": 1,
+      "npd-7": 1,
+      "npd-8": 1,
+      "npd-9": 1
+    },
+    "computed": {
+      "max": 9,
+      "cutoff": 5,
+      "band": {
+        "min": 5,
+        "max": 9,
+        "label": "达到筛查界值",
+        "tone": "copper"
+      },
+      "score": 9,
+      "positive": true,
+      "verdict": "达到 NPD 筛查界值",
+      "counted": "9 个条目中回答“是”的个数；每个“是”记 1 分。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "npd",
+    "pattern": "alternate",
+    "answers": {
+      "npd-1": 0,
+      "npd-2": 1,
+      "npd-3": 0,
+      "npd-4": 1,
+      "npd-5": 0,
+      "npd-6": 1,
+      "npd-7": 0,
+      "npd-8": 1,
+      "npd-9": 0
+    },
+    "computed": {
+      "max": 9,
+      "cutoff": 5,
+      "band": {
+        "min": 4,
+        "max": 4,
+        "label": "接近筛查界值",
+        "tone": "amber"
+      },
+      "score": 4,
+      "positive": false,
+      "verdict": "接近 NPD 筛查界值",
+      "counted": "9 个条目中回答“是”的个数；每个“是”记 1 分。",
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "npd",
+    "pattern": "random",
+    "answers": {
+      "npd-1": 0,
+      "npd-2": 1,
+      "npd-3": 1,
+      "npd-4": 0,
+      "npd-5": 1,
+      "npd-6": 0,
+      "npd-7": 0,
+      "npd-8": 1,
+      "npd-9": 0
+    },
+    "computed": {
+      "max": 9,
+      "cutoff": 5,
+      "band": {
+        "min": 4,
+        "max": 4,
+        "label": "接近筛查界值",
+        "tone": "amber"
+      },
+      "score": 4,
+      "positive": false,
+      "verdict": "接近 NPD 筛查界值",
+      "counted": "9 个条目中回答“是”的个数；每个“是”记 1 分。",
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "phq9",
+    "pattern": "min",
+    "answers": {
+      "phq9-1": 0,
+      "phq9-2": 0,
+      "phq9-3": 0,
+      "phq9-4": 0,
+      "phq9-5": 0,
+      "phq9-6": 0,
+      "phq9-7": 0,
+      "phq9-8": 0,
+      "phq9-9": 0
+    },
+    "computed": {
+      "max": 27,
+      "cutoff": 10,
+      "band": {
+        "min": 0,
+        "max": 4,
+        "label": "无 / 极轻",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "无 / 极轻抑郁症状范围",
+      "counted": "9 个条目的 0–3 分相加，总分 0–27 分。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "phq9",
+    "pattern": "max",
+    "answers": {
+      "phq9-1": 3,
+      "phq9-2": 3,
+      "phq9-3": 3,
+      "phq9-4": 3,
+      "phq9-5": 3,
+      "phq9-6": 3,
+      "phq9-7": 3,
+      "phq9-8": 3,
+      "phq9-9": 3
+    },
+    "computed": {
+      "max": 27,
+      "cutoff": 10,
+      "band": {
+        "min": 20,
+        "max": 27,
+        "label": "重度",
+        "tone": "red"
+      },
+      "score": 27,
+      "positive": true,
+      "verdict": "重度抑郁症状范围",
+      "counted": "9 个条目的 0–3 分相加，总分 0–27 分。",
+      "safety": {
+        "level": "urgent",
+        "title": "请优先保证自己的安全",
+        "message": "你在第 9 题报告了“几乎每天”出现不如死掉或伤害自己的念头。请不要等待测评结果，也不要独自处理。立即联系可信任的人陪伴，拨打 120 / 110 或前往最近医院急诊；也可以拨打全国心理援助热线 12356。"
+      },
+      "actionLevel": "urgent"
+    }
+  },
+  {
+    "testId": "phq9",
+    "pattern": "alternate",
+    "answers": {
+      "phq9-1": 0,
+      "phq9-2": 3,
+      "phq9-3": 0,
+      "phq9-4": 3,
+      "phq9-5": 0,
+      "phq9-6": 3,
+      "phq9-7": 0,
+      "phq9-8": 3,
+      "phq9-9": 0
+    },
+    "computed": {
+      "max": 27,
+      "cutoff": 10,
+      "band": {
+        "min": 10,
+        "max": 14,
+        "label": "中度",
+        "tone": "amber"
+      },
+      "score": 12,
+      "positive": true,
+      "verdict": "中度抑郁症状范围",
+      "counted": "9 个条目的 0–3 分相加，总分 0–27 分。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "phq9",
+    "pattern": "random",
+    "answers": {
+      "phq9-1": 0,
+      "phq9-2": 3,
+      "phq9-3": 2,
+      "phq9-4": 1,
+      "phq9-5": 2,
+      "phq9-6": 1,
+      "phq9-7": 1,
+      "phq9-8": 2,
+      "phq9-9": 1
+    },
+    "computed": {
+      "max": 27,
+      "cutoff": 10,
+      "band": {
+        "min": 10,
+        "max": 14,
+        "label": "中度",
+        "tone": "amber"
+      },
+      "score": 13,
+      "positive": true,
+      "verdict": "中度抑郁症状范围",
+      "counted": "9 个条目的 0–3 分相加，总分 0–27 分。",
+      "safety": {
+        "level": "caution",
+        "title": "你在第 9 题报告了自伤或死亡相关念头",
+        "message": "这值得认真对待，不论总分高低。请不要独自承受：尽快告诉一个你信任的人，并联系专业人员。若你此刻有立即伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。"
+      },
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "gad7",
+    "pattern": "min",
+    "answers": {
+      "gad7-1": 0,
+      "gad7-2": 0,
+      "gad7-3": 0,
+      "gad7-4": 0,
+      "gad7-5": 0,
+      "gad7-6": 0,
+      "gad7-7": 0
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 10,
+      "band": {
+        "min": 0,
+        "max": 4,
+        "label": "无 / 极轻",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "无 / 极轻焦虑症状范围",
+      "counted": "7 个条目的 0–3 分相加，总分 0–21 分。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "gad7",
+    "pattern": "max",
+    "answers": {
+      "gad7-1": 3,
+      "gad7-2": 3,
+      "gad7-3": 3,
+      "gad7-4": 3,
+      "gad7-5": 3,
+      "gad7-6": 3,
+      "gad7-7": 3
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 10,
+      "band": {
+        "min": 15,
+        "max": 21,
+        "label": "重度",
+        "tone": "red"
+      },
+      "score": 21,
+      "positive": true,
+      "verdict": "重度焦虑症状范围",
+      "counted": "7 个条目的 0–3 分相加，总分 0–21 分。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "gad7",
+    "pattern": "alternate",
+    "answers": {
+      "gad7-1": 0,
+      "gad7-2": 3,
+      "gad7-3": 0,
+      "gad7-4": 3,
+      "gad7-5": 0,
+      "gad7-6": 3,
+      "gad7-7": 0
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 10,
+      "band": {
+        "min": 5,
+        "max": 9,
+        "label": "轻度",
+        "tone": "amber"
+      },
+      "score": 9,
+      "positive": false,
+      "verdict": "轻度焦虑症状范围",
+      "counted": "7 个条目的 0–3 分相加，总分 0–21 分。",
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "gad7",
+    "pattern": "random",
+    "answers": {
+      "gad7-1": 0,
+      "gad7-2": 3,
+      "gad7-3": 2,
+      "gad7-4": 1,
+      "gad7-5": 2,
+      "gad7-6": 1,
+      "gad7-7": 1
+    },
+    "computed": {
+      "max": 21,
+      "cutoff": 10,
+      "band": {
+        "min": 10,
+        "max": 14,
+        "label": "中度",
+        "tone": "amber"
+      },
+      "score": 10,
+      "positive": true,
+      "verdict": "中度焦虑症状范围",
+      "counted": "7 个条目的 0–3 分相加，总分 0–21 分。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pcl5",
+    "pattern": "min",
+    "answers": {
+      "pcl5-1": 0,
+      "pcl5-2": 0,
+      "pcl5-3": 0,
+      "pcl5-4": 0,
+      "pcl5-5": 0,
+      "pcl5-6": 0,
+      "pcl5-7": 0,
+      "pcl5-8": 0,
+      "pcl5-9": 0,
+      "pcl5-10": 0,
+      "pcl5-11": 0,
+      "pcl5-12": 0,
+      "pcl5-13": 0,
+      "pcl5-14": 0,
+      "pcl5-15": 0,
+      "pcl5-16": 0,
+      "pcl5-17": 0,
+      "pcl5-18": 0,
+      "pcl5-19": 0,
+      "pcl5-20": 0
+    },
+    "computed": {
+      "max": 80,
+      "cutoff": 33,
+      "band": {
+        "min": 0,
+        "max": 32,
+        "label": "低于筛查界值",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "低于 PTSD 症状筛查界值",
+      "counted": "20 个条目的 0–4 分相加，总分 0–80 分。",
+      "clusters": [
+        {
+          "key": "B",
+          "label": "侵入性症状",
+          "score": 0,
+          "max": 20
+        },
+        {
+          "key": "C",
+          "label": "回避性症状",
+          "score": 0,
+          "max": 8
+        },
+        {
+          "key": "D",
+          "label": "认知与情绪负性改变",
+          "score": 0,
+          "max": 28
+        },
+        {
+          "key": "E",
+          "label": "警觉性增高",
+          "score": 0,
+          "max": 24
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "pcl5",
+    "pattern": "max",
+    "answers": {
+      "pcl5-1": 4,
+      "pcl5-2": 4,
+      "pcl5-3": 4,
+      "pcl5-4": 4,
+      "pcl5-5": 4,
+      "pcl5-6": 4,
+      "pcl5-7": 4,
+      "pcl5-8": 4,
+      "pcl5-9": 4,
+      "pcl5-10": 4,
+      "pcl5-11": 4,
+      "pcl5-12": 4,
+      "pcl5-13": 4,
+      "pcl5-14": 4,
+      "pcl5-15": 4,
+      "pcl5-16": 4,
+      "pcl5-17": 4,
+      "pcl5-18": 4,
+      "pcl5-19": 4,
+      "pcl5-20": 4
+    },
+    "computed": {
+      "max": 80,
+      "cutoff": 33,
+      "band": {
+        "min": 33,
+        "max": 80,
+        "label": "达到筛查界值",
+        "tone": "copper"
+      },
+      "score": 80,
+      "positive": true,
+      "verdict": "达到 PTSD 症状筛查界值",
+      "counted": "20 个条目的 0–4 分相加，总分 0–80 分。",
+      "clusters": [
+        {
+          "key": "B",
+          "label": "侵入性症状",
+          "score": 20,
+          "max": 20
+        },
+        {
+          "key": "C",
+          "label": "回避性症状",
+          "score": 8,
+          "max": 8
+        },
+        {
+          "key": "D",
+          "label": "认知与情绪负性改变",
+          "score": 28,
+          "max": 28
+        },
+        {
+          "key": "E",
+          "label": "警觉性增高",
+          "score": 24,
+          "max": 24
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pcl5",
+    "pattern": "alternate",
+    "answers": {
+      "pcl5-1": 0,
+      "pcl5-2": 4,
+      "pcl5-3": 0,
+      "pcl5-4": 4,
+      "pcl5-5": 0,
+      "pcl5-6": 4,
+      "pcl5-7": 0,
+      "pcl5-8": 4,
+      "pcl5-9": 0,
+      "pcl5-10": 4,
+      "pcl5-11": 0,
+      "pcl5-12": 4,
+      "pcl5-13": 0,
+      "pcl5-14": 4,
+      "pcl5-15": 0,
+      "pcl5-16": 4,
+      "pcl5-17": 0,
+      "pcl5-18": 4,
+      "pcl5-19": 0,
+      "pcl5-20": 4
+    },
+    "computed": {
+      "max": 80,
+      "cutoff": 33,
+      "band": {
+        "min": 33,
+        "max": 80,
+        "label": "达到筛查界值",
+        "tone": "copper"
+      },
+      "score": 40,
+      "positive": true,
+      "verdict": "达到 PTSD 症状筛查界值",
+      "counted": "20 个条目的 0–4 分相加，总分 0–80 分。",
+      "clusters": [
+        {
+          "key": "B",
+          "label": "侵入性症状",
+          "score": 8,
+          "max": 20
+        },
+        {
+          "key": "C",
+          "label": "回避性症状",
+          "score": 4,
+          "max": 8
+        },
+        {
+          "key": "D",
+          "label": "认知与情绪负性改变",
+          "score": 16,
+          "max": 28
+        },
+        {
+          "key": "E",
+          "label": "警觉性增高",
+          "score": 12,
+          "max": 24
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "pcl5",
+    "pattern": "random",
+    "answers": {
+      "pcl5-1": 1,
+      "pcl5-2": 4,
+      "pcl5-3": 2,
+      "pcl5-4": 1,
+      "pcl5-5": 2,
+      "pcl5-6": 1,
+      "pcl5-7": 1,
+      "pcl5-8": 2,
+      "pcl5-9": 1,
+      "pcl5-10": 0,
+      "pcl5-11": 2,
+      "pcl5-12": 1,
+      "pcl5-13": 1,
+      "pcl5-14": 1,
+      "pcl5-15": 3,
+      "pcl5-16": 1,
+      "pcl5-17": 4,
+      "pcl5-18": 4,
+      "pcl5-19": 2,
+      "pcl5-20": 4
+    },
+    "computed": {
+      "max": 80,
+      "cutoff": 33,
+      "band": {
+        "min": 33,
+        "max": 80,
+        "label": "达到筛查界值",
+        "tone": "copper"
+      },
+      "score": 38,
+      "positive": true,
+      "verdict": "达到 PTSD 症状筛查界值",
+      "counted": "20 个条目的 0–4 分相加，总分 0–80 分。",
+      "clusters": [
+        {
+          "key": "B",
+          "label": "侵入性症状",
+          "score": 10,
+          "max": 20
+        },
+        {
+          "key": "C",
+          "label": "回避性症状",
+          "score": 2,
+          "max": 8
+        },
+        {
+          "key": "D",
+          "label": "认知与情绪负性改变",
+          "score": 8,
+          "max": 28
+        },
+        {
+          "key": "E",
+          "label": "警觉性增高",
+          "score": 18,
+          "max": 24
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "asrs",
+    "pattern": "min",
+    "answers": {
+      "asrs-1": 0,
+      "asrs-2": 0,
+      "asrs-3": 0,
+      "asrs-4": 0,
+      "asrs-5": 0,
+      "asrs-6": 0
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "低于筛查界值",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "低于 ADHD 筛查界值",
+      "counted": "6 个条目中落入各自筛查阳性区间的条目数；阳性条目 ≥4 为筛查阳性。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "asrs",
+    "pattern": "max",
+    "answers": {
+      "asrs-1": 4,
+      "asrs-2": 4,
+      "asrs-3": 4,
+      "asrs-4": 4,
+      "asrs-5": 4,
+      "asrs-6": 4
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 4,
+        "max": 6,
+        "label": "达到筛查界值",
+        "tone": "copper"
+      },
+      "score": 6,
+      "positive": true,
+      "verdict": "达到 ADHD 筛查界值",
+      "counted": "6 个条目中落入各自筛查阳性区间的条目数；阳性条目 ≥4 为筛查阳性。",
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "asrs",
+    "pattern": "alternate",
+    "answers": {
+      "asrs-1": 0,
+      "asrs-2": 4,
+      "asrs-3": 0,
+      "asrs-4": 4,
+      "asrs-5": 0,
+      "asrs-6": 4
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "低于筛查界值",
+        "tone": "sage"
+      },
+      "score": 3,
+      "positive": false,
+      "verdict": "低于 ADHD 筛查界值",
+      "counted": "6 个条目中落入各自筛查阳性区间的条目数；阳性条目 ≥4 为筛查阳性。",
+      "actionLevel": "discuss"
+    }
+  },
+  {
+    "testId": "asrs",
+    "pattern": "random",
+    "answers": {
+      "asrs-1": 1,
+      "asrs-2": 4,
+      "asrs-3": 2,
+      "asrs-4": 1,
+      "asrs-5": 2,
+      "asrs-6": 1
+    },
+    "computed": {
+      "max": 6,
+      "cutoff": 4,
+      "band": {
+        "min": 0,
+        "max": 3,
+        "label": "低于筛查界值",
+        "tone": "sage"
+      },
+      "score": 2,
+      "positive": false,
+      "verdict": "低于 ADHD 筛查界值",
+      "counted": "6 个条目中落入各自筛查阳性区间的条目数；阳性条目 ≥4 为筛查阳性。",
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "mdq",
+    "pattern": "min",
+    "answers": {
+      "mdq-1": 0,
+      "mdq-2": 0,
+      "mdq-3": 0,
+      "mdq-4": 0,
+      "mdq-5": 0,
+      "mdq-6": 0,
+      "mdq-7": 0,
+      "mdq-8": 0,
+      "mdq-9": 0,
+      "mdq-10": 0,
+      "mdq-11": 0,
+      "mdq-12": 0,
+      "mdq-13": 0,
+      "mdq-14": 0,
+      "mdq-15": 0
+    },
+    "computed": {
+      "max": 13,
+      "cutoff": 7,
+      "band": {
+        "min": 0,
+        "max": 6,
+        "label": "症状 < 7 项",
+        "tone": "sage"
+      },
+      "score": 0,
+      "positive": false,
+      "verdict": "未达到 MDQ 筛查标准",
+      "counted": "前 13 个症状条目中回答“是”的个数；同时期发生与功能损害单独判断。",
+      "conditions": [
+        {
+          "label": "前 13 项中有 ≥7 项为“是”",
+          "met": false,
+          "detail": "0 / 13"
+        },
+        {
+          "label": "这些症状曾在同一时期发生",
+          "met": false,
+          "detail": "否"
+        },
+        {
+          "label": "造成中度或严重功能损害",
+          "met": false,
+          "detail": "没有问题"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "mdq",
+    "pattern": "max",
+    "answers": {
+      "mdq-1": 1,
+      "mdq-2": 1,
+      "mdq-3": 1,
+      "mdq-4": 1,
+      "mdq-5": 1,
+      "mdq-6": 1,
+      "mdq-7": 1,
+      "mdq-8": 1,
+      "mdq-9": 1,
+      "mdq-10": 1,
+      "mdq-11": 1,
+      "mdq-12": 1,
+      "mdq-13": 1,
+      "mdq-14": 1,
+      "mdq-15": 3
+    },
+    "computed": {
+      "max": 13,
+      "cutoff": 7,
+      "band": {
+        "min": 7,
+        "max": 13,
+        "label": "症状 ≥ 7 项",
+        "tone": "copper"
+      },
+      "score": 13,
+      "positive": true,
+      "verdict": "符合 MDQ 筛查阳性标准",
+      "counted": "前 13 个症状条目中回答“是”的个数；同时期发生与功能损害单独判断。",
+      "conditions": [
+        {
+          "label": "前 13 项中有 ≥7 项为“是”",
+          "met": true,
+          "detail": "13 / 13"
+        },
+        {
+          "label": "这些症状曾在同一时期发生",
+          "met": true,
+          "detail": "是"
+        },
+        {
+          "label": "造成中度或严重功能损害",
+          "met": true,
+          "detail": "严重问题"
+        }
+      ],
+      "actionLevel": "evaluate"
+    }
+  },
+  {
+    "testId": "mdq",
+    "pattern": "alternate",
+    "answers": {
+      "mdq-1": 0,
+      "mdq-2": 1,
+      "mdq-3": 0,
+      "mdq-4": 1,
+      "mdq-5": 0,
+      "mdq-6": 1,
+      "mdq-7": 0,
+      "mdq-8": 1,
+      "mdq-9": 0,
+      "mdq-10": 1,
+      "mdq-11": 0,
+      "mdq-12": 1,
+      "mdq-13": 0,
+      "mdq-14": 1,
+      "mdq-15": 0
+    },
+    "computed": {
+      "max": 13,
+      "cutoff": 7,
+      "band": {
+        "min": 0,
+        "max": 6,
+        "label": "症状 < 7 项",
+        "tone": "sage"
+      },
+      "score": 6,
+      "positive": false,
+      "verdict": "未达到 MDQ 筛查标准",
+      "counted": "前 13 个症状条目中回答“是”的个数；同时期发生与功能损害单独判断。",
+      "conditions": [
+        {
+          "label": "前 13 项中有 ≥7 项为“是”",
+          "met": false,
+          "detail": "6 / 13"
+        },
+        {
+          "label": "这些症状曾在同一时期发生",
+          "met": true,
+          "detail": "是"
+        },
+        {
+          "label": "造成中度或严重功能损害",
+          "met": false,
+          "detail": "没有问题"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  },
+  {
+    "testId": "mdq",
+    "pattern": "random",
+    "answers": {
+      "mdq-1": 0,
+      "mdq-2": 1,
+      "mdq-3": 1,
+      "mdq-4": 0,
+      "mdq-5": 1,
+      "mdq-6": 0,
+      "mdq-7": 0,
+      "mdq-8": 1,
+      "mdq-9": 0,
+      "mdq-10": 0,
+      "mdq-11": 0,
+      "mdq-12": 0,
+      "mdq-13": 0,
+      "mdq-14": 0,
+      "mdq-15": 2
+    },
+    "computed": {
+      "max": 13,
+      "cutoff": 7,
+      "band": {
+        "min": 0,
+        "max": 6,
+        "label": "症状 < 7 项",
+        "tone": "sage"
+      },
+      "score": 4,
+      "positive": false,
+      "verdict": "未达到 MDQ 筛查标准",
+      "counted": "前 13 个症状条目中回答“是”的个数；同时期发生与功能损害单独判断。",
+      "conditions": [
+        {
+          "label": "前 13 项中有 ≥7 项为“是”",
+          "met": false,
+          "detail": "4 / 13"
+        },
+        {
+          "label": "这些症状曾在同一时期发生",
+          "met": false,
+          "detail": "否"
+        },
+        {
+          "label": "造成中度或严重功能损害",
+          "met": true,
+          "detail": "中度"
+        }
+      ],
+      "actionLevel": "routine"
+    }
+  }
+]

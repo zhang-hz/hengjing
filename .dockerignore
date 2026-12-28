@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+node_modules
+app/node_modules
+dist
+index.html
+docs
+scripts
+README.md
+AGENTS.md
+AGENT.md
+*.log
+.env
+.env.*

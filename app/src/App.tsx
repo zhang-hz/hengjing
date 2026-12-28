@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Toast, toast } from '@heroui/react';
 import { AppShell, type AppSection } from './components/AppShell';
 import { ASSESSMENT_BY_ID } from './data/assessments';
+import { requestServerScore } from './lib/api';
 import { APP_VERSION } from './lib/constants';
 import { navigate, parseRoute, type AppRoute } from './lib/router';
 import { computeResult } from './lib/scoring';
@@ -120,7 +121,8 @@ export default function App() {
     answers: Record<string, number>,
     startedAt: number,
   ) {
-    const computed = computeResult(assessment, answers);
+    const serverComputed = await requestServerScore(assessment.id, answers);
+    const computed = serverComputed ?? computeResult(assessment, answers);
     const record: ResultRecord = {
       id: makeResultId(assessment.id),
       testId: assessment.id,
@@ -128,7 +130,7 @@ export default function App() {
       createdAt: Date.now(),
       durationSec: Math.max(1, Math.round((Date.now() - startedAt) / 1000)),
       computed,
-      scoredBy: 'local',
+      scoredBy: serverComputed ? 'server' : 'local',
     };
 
     setResults((current) => {

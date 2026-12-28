@@ -26,7 +26,7 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
         <Principle
           icon={<LockKeyhole className="size-5" />}
           title="记录留在手边"
-          text="进度和报告保存在这台设备。没有账号，也不会上传到其他设备；共用设备时请及时清理。"
+          text="进度和报告保存在这台设备。交卷时答案只用于当次计分，服务器不留存答案。共用设备时请及时清理。"
         />
         <Principle
           icon={<span className="font-display text-xl">1</span>}
@@ -131,7 +131,7 @@ export function MethodPage({ onClearAllData }: { onClearAllData: () => void }) {
             <Accordion.Panel>
               <Accordion.Body>
                 <p className="text-sm leading-7 text-ink-soft">
-                  答题进度和已完成报告只保存在这台设备。清除记录后不能恢复。它们不是医疗档案，也不会因为换一台设备而同步。
+                  答题进度和已完成报告只保存在这台设备。交卷时，答案会发送到计分服务完成这一次计算，不会保存在服务器或写入日志。清除记录后不能恢复；它们不是医疗档案，也不会因为换一台设备而同步。
                 </p>
                 <div className="mt-4">
                   <Button

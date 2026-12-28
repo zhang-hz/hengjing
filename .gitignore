@@ -6,5 +6,6 @@ dist/
 .vscode/
 .env
 .env.*
+/hengjing
 server/internal/web/dist/*
 !server/internal/web/dist/.keep
