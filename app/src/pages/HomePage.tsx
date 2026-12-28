@@ -103,7 +103,9 @@ export function HomePage({
                           ) : latestResult ? (
                             <div>
                               <p className="text-xs font-medium text-ink">
-                                上次 {latestResult.computed.score} / {assessment.maxScore}
+                                {assessment.resultView === 'pid5sf'
+                                  ? '维度剖面已生成'
+                                  : `上次 ${latestResult.computed.score} / ${assessment.maxScore}`}
                               </p>
                               <Button
                                 className="mt-1 h-auto min-h-0 px-0"

@@ -18,6 +18,8 @@ import { formatDate, formatDuration } from '../lib/format';
 import { buildNarrative } from '../lib/narrative';
 import { navigate } from '../lib/router';
 import type { Assessment, ComputedResult, ResultRecord } from '../types';
+import { Pid5Report } from './Pid5Report';
+import { PdqReport } from './PdqReport';
 
 const ACTION_LABEL: Record<ComputedResult['actionLevel'], string> = {
   routine: '可先观察',
@@ -42,6 +44,13 @@ export function ResultPage({
   result: ResultRecord;
   notify: (message: string) => void;
 }) {
+  if (assessment.scoring === 'pdq4') {
+    return <PdqReport assessment={assessment} notify={notify} result={result} />;
+  }
+  if (assessment.scoring === 'pid5sf') {
+    return <Pid5Report assessment={assessment} notify={notify} result={result} />;
+  }
+
   const computed = result.computed;
   const narrative = buildNarrative(assessment, computed);
   const optionsById = new Map(

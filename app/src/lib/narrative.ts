@@ -6,6 +6,70 @@ function pctPhrase(value: number): string {
 
 export function buildNarrative(assessment: Assessment, result: ComputedResult): ResultNarrative {
   switch (assessment.id) {
+    case 'pid5sf': {
+      const domains = result.subscales ?? [];
+      const facets = result.facets ?? [];
+      return {
+        headline: '维度剖面已生成',
+        meaning: [
+          '5 个领域都按各自 3 个核心具体特质取均分，25 个具体特质也分别列出。',
+          '这些是 0–3 分的维度均分：分数越高，表示该特质在当前自评中越突出；本量表不设诊断界值。',
+        ],
+        limits: [
+          '这是维度结果，不能诊断 NPD 或其他具体人格障碍，也不能用来评价别人。',
+          '得分高不等于患病；得分低也不能排除困扰。人格判断还需要成长史、关系史、功能损害和临床访谈。',
+          '当前压力、睡眠、物质使用、共病或作答时的情绪会影响这些均分。',
+        ],
+        nextSteps: [
+          '如果这些特质已经影响关系、工作或情绪，建议带着具体生活场景与精神科或临床心理专业人员讨论。',
+          '如果想进一步了解 NPD 相关的评估层级，可以查看 NPD 工具页，了解自评、维度剖面与结构化访谈的区别。',
+        ],
+        clinicianPrompt: `我完成了 PID-5-SF。5 个领域均分：${domains
+          .map((domain) => `${domain.label} ${domain.score}`)
+          .join('，')}。25 个具体特质的均分我已看到。我想讨论这些分布与我的实际困扰有什么关系，而不是只寻求一个标签。`,
+      };
+    }
+
+    case 'pdq4': {
+      const positiveScales = (result.subscales ?? []).filter((scale) => scale.positive);
+      const positiveLabels = positiveScales.map((scale) => scale.label).join('、');
+      const validityFlagged = (result.validity ?? []).some((item) => item.flagged);
+      const headline = validityFlagged
+        ? `${positiveScales.length} 个分量表达到筛查界值，效度需核对`
+        : positiveScales.length > 0
+          ? `${positiveScales.length} 个分量表达到筛查界值`
+          : '没有分量表达到筛查界值';
+      const meaning = [
+        positiveScales.length > 0
+          ? `达到常用筛查界值的分量表：${positiveLabels}。`
+          : '12 个分量表都没有达到常用筛查界值；这不能排除人格相关问题。',
+        `总体分数 ${result.score}/93，常用参考界值为 ≥30；总分只作总体负荷参考，不能替代 12 个分量表。`,
+        '这些分数反映你此刻对自己长期行为模式的描述，不是诊断。',
+      ];
+      const limits = [
+        'PDQ-4+ 是筛查工具；诊断需要受训临床人员通过结构化访谈、成长史、关系史、功能损害与鉴别诊断综合判断。',
+        '当前情绪、焦虑、物质使用、睡眠不足或急性压力会抬高分量表分数；过度良好作答或低觉察也会影响结果。',
+        '不能用来评价伴侣、家人、同事或任何第三人。',
+      ];
+      const nextSteps =
+        positiveScales.length > 0
+          ? [
+              '建议预约精神科或临床心理科，说明哪些分量表达到筛查界值，并带上 1–2 个具体生活场景。',
+              '如果专业人员认为需要，可进一步使用 SCID-5-PD 等结构化访谈确认，而不是只凭这份自评。',
+            ]
+          : [
+              '如果这些模式仍然反复影响关系、工作或情绪，不必因为分数低就忽略。',
+              '可以带着具体情境与专业人员讨论，而不是用分数给自己或别人定性。',
+            ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 PDQ-4+ 完整版，总体 ${result.score}/93；${positiveScales.length} 个分量表达到常用筛查界值${positiveLabels ? `（${positiveLabels}）` : ''}。我想讨论这些模式是否长期存在、对生活的影响，以及是否需要 SCID-5-PD 等结构化访谈评估。`,
+      };
+    }
+
     case 'npd': {
       const positive = result.positive;
       const near = result.score === assessment.cutoff - 1;

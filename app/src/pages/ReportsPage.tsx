@@ -94,10 +94,18 @@ export function ReportsPage({
                 </div>
                 <div className="flex items-center justify-between gap-4 sm:justify-end">
                   <div className="text-right">
-                    <span className="font-display text-4xl leading-none text-ink">
-                      {result.computed.score}
-                    </span>
-                    <span className="ml-1 text-xs text-ink-soft">/ {assessment.maxScore}</span>
+                    {assessment.resultView === 'pid5sf' ? (
+                      <Chip color="default" size="sm" variant="soft">
+                        维度剖面
+                      </Chip>
+                    ) : (
+                      <>
+                        <span className="font-display text-4xl leading-none text-ink">
+                          {result.computed.score}
+                        </span>
+                        <span className="ml-1 text-xs text-ink-soft">/ {assessment.maxScore}</span>
+                      </>
+                    )}
                   </div>
                   <div className="flex items-center gap-1">
                     <Button

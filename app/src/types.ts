@@ -1,4 +1,4 @@
-export type ScaleId = 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScaleId = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
 
 export type Tone = 'sage' | 'amber' | 'copper' | 'red' | 'neutral';
 
@@ -23,6 +23,8 @@ export interface AssessmentOption {
 export interface AssessmentItem {
   id: string;
   text: string;
+  /** Optional display number for grouped items (e.g. 106a). */
+  displayNumber?: string;
   /** Education-only label, e.g. the DSM dimension covered by a PDQ-4+ item. */
   criterion?: string;
   /** PCL-5 symptom cluster (B/C/D/E). */
@@ -33,6 +35,8 @@ export interface AssessmentItem {
   positiveFrom?: number;
   /** Item 9 of the PHQ-9. Shows an extra safety note when > 0. */
   safety?: boolean;
+  /** Minimum response value that triggers the safety note. */
+  safetyFrom?: number;
 }
 
 export interface Band {
@@ -42,7 +46,7 @@ export interface Band {
   tone: Tone;
 }
 
-export type ScoringKind = 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScoringKind = 'pdq4' | 'pid5sf' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
 
 export interface Assessment {
   id: ScaleId;
@@ -54,6 +58,8 @@ export interface Assessment {
   categoryKey: 'personality' | 'mood' | 'trauma' | 'attention' | 'bipolar';
   /** User-facing role, e.g. 快速自筛 / 症状筛查 / 完整筛查 / 维度剖面. */
   roleLabel: string;
+  /** Optional result presentation; defaults to the single-score report. */
+  resultView?: 'score' | 'pdq4' | 'pid5sf';
   icon: IconName;
   accent: string;
   /** Short card copy. */
@@ -77,6 +83,8 @@ export interface Assessment {
     threshold: string;
   };
   items: AssessmentItem[];
+  /** Number of items per page for long instruments. Omit for one item per screen. */
+  pageSize?: number;
   options: AssessmentOption[];
   scoring: ScoringKind;
   bands: Band[];
@@ -125,6 +133,25 @@ export interface ClusterScore {
   max: number;
 }
 
+export interface SubscaleScore {
+  key: string;
+  label: string;
+  score: number;
+  max: number;
+  cutoff?: number;
+  positive?: boolean;
+  tone?: Tone;
+}
+
+export interface ValidityScore {
+  key: string;
+  label: string;
+  score: number;
+  max: number;
+  note: string;
+  flagged?: boolean;
+}
+
 export interface ConditionCheck {
   label: string;
   met: boolean;
@@ -148,6 +175,9 @@ export interface ComputedResult {
   /** A plain-language explanation of what was counted. */
   counted: string;
   clusters?: ClusterScore[];
+  subscales?: SubscaleScore[];
+  facets?: SubscaleScore[];
+  validity?: ValidityScore[];
   conditions?: ConditionCheck[];
   safety?: SafetyAlert;
   /**

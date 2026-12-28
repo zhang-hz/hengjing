@@ -6,7 +6,10 @@ import type {
   ConditionCheck,
   SafetyAlert,
   ScaleId,
+  SubscaleScore,
+  ValidityScore,
 } from '../types';
+import { PID5_DOMAINS, PID5_FACETS } from '../data/pid5sf';
 
 function bandFor(assessment: Assessment, score: number): Band {
   const band = assessment.bands.find((item) => score >= item.min && score <= item.max);
@@ -16,6 +19,44 @@ function bandFor(assessment: Assessment, score: number): Band {
 
 function sumAnswers(assessment: Assessment, answers: Record<string, number>): number {
   return assessment.items.reduce((total, item) => total + (answers[item.id] ?? 0), 0);
+}
+
+const PDQ_SCALES = [
+  { key: 'paranoid', label: '偏执型', items: [11, 24, 37, 50, 62, 85, 96], cutoff: 4 },
+  { key: 'schizoid', label: '分裂样型', items: [9, 22, 34, 47, 60, 71, 95], cutoff: 4 },
+  { key: 'schizotypal', label: '分裂型', items: [10, 23, 36, 48, 60, 61, 72, 74, 86], cutoff: 5 },
+  { key: 'antisocial', label: '反社会型', items: [8, 20, 33, 46, 59, 75, 94, 107], cutoff: 3 },
+  { key: 'borderline', label: '边缘型', items: [100, 101, 32, 45, 58, 69, 78, 93, 106], cutoff: 5 },
+  { key: 'histrionic', label: '表演型', items: [4, 17, 30, 43, 55, 102, 80, 90], cutoff: 5 },
+  { key: 'narcissistic', label: '自恋型', items: [5, 18, 31, 44, 57, 68, 73, 79, 92], cutoff: 5 },
+  { key: 'avoidant', label: '回避型', items: [98, 13, 26, 39, 52, 83, 87], cutoff: 4 },
+  { key: 'dependent', label: '依赖型', items: [2, 15, 27, 40, 53, 65, 82, 88], cutoff: 5 },
+  { key: 'ocpd', label: '强迫型', items: [99, 16, 29, 41, 54, 66, 81, 105], cutoff: 4 },
+  { key: 'passiveAggressive', label: '被动攻击型', items: [7, 21, 35, 49, 63, 77, 91], cutoff: 4 },
+  { key: 'depressive', label: '抑郁型', items: [14, 28, 42, 56, 70, 84, 97], cutoff: 5 },
+] as const;
+
+function pdqAnswer(answers: Record<string, number>, itemNumber: number): number {
+  return answers[`pdq4-${itemNumber}`] === 1 ? 1 : 0;
+}
+
+function pdqGroupScore(
+  answers: Record<string, number>,
+  start: number,
+  end: number,
+  threshold: number,
+): number {
+  let count = 0;
+  for (let itemNumber = start; itemNumber <= end; itemNumber += 1) {
+    count += pdqAnswer(answers, itemNumber);
+  }
+  return count >= threshold ? 1 : 0;
+}
+
+function pdqItemScore(answers: Record<string, number>, itemNumber: number): number {
+  if (itemNumber === 106) return pdqGroupScore(answers, 106, 110, 2);
+  if (itemNumber === 107) return pdqGroupScore(answers, 111, 125, 3);
+  return pdqAnswer(answers, itemNumber);
 }
 
 function safetyForPhq9(answers: Record<string, number>): SafetyAlert | undefined {
@@ -37,6 +78,39 @@ function safetyForPhq9(answers: Record<string, number>): SafetyAlert | undefined
   };
 }
 
+function round2(value: number): number {
+  return Math.round(value * 100) / 100;
+}
+
+function safetyForPid5sf(answers: Record<string, number>): SafetyAlert | undefined {
+  const value = answers['pid5-26'];
+  if (value === undefined || value < 2) return undefined;
+  if (value >= 3) {
+    return {
+      level: 'urgent',
+      title: '请优先保证自己的安全',
+      message:
+        '你在 PID-5-SF 第 26 题报告了“如果我死了，世界会更好”这类想法，而且认为它相当符合自己。请不要等待测评结果，也不要独自处理。立即联系可信任的人陪伴；若你此刻有伤害自己的冲动，请直接拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。',
+    };
+  }
+  return {
+    level: 'caution',
+    title: '你报告了与死亡相关的想法',
+    message:
+      '你在 PID-5-SF 第 26 题报告了“如果我死了，世界会更好”这类想法。它值得认真对待，不论你在其他条目上得分如何。请不要独自承受：尽快告诉一个你信任的人，并联系专业人员。若你此刻有立即伤害自己的冲动，请拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。',
+  };
+}
+
+function safetyForPdq4(answers: Record<string, number>): SafetyAlert | undefined {
+  if (answers['pdq4-45'] !== 1) return undefined;
+  return {
+    level: 'caution',
+    title: '你报告了曾经的自伤或自杀尝试',
+    message:
+      '你在 PDQ-4+ 第 45 题回答“是”。这值得认真对待，不论它发生在多久以前。请告诉一个你信任的人，并考虑尽快与精神科或临床心理专业人员讨论。若你目前仍有伤害自己的冲动，请立即拨打 120 / 110，或前往最近医院急诊。全国心理援助热线：12356。',
+  };
+}
+
 export function computeResult(assessment: Assessment, answers: Record<string, number>): ComputedResult {
   const base = {
     max: assessment.maxScore,
@@ -45,6 +119,121 @@ export function computeResult(assessment: Assessment, answers: Record<string, nu
   };
 
   switch (assessment.scoring) {
+    case 'pid5sf': {
+      const facetScores = PID5_FACETS.map((facet) => {
+        const total = facet.items.reduce((sum, itemNumber) => sum + (answers[`pid5-${itemNumber}`] ?? 0), 0);
+        return {
+          key: facet.key,
+          label: facet.label,
+          score: round2(total / facet.items.length),
+          max: 3,
+          tone: 'neutral' as const,
+        };
+      });
+      const facetByKey = new Map(facetScores.map((facet) => [facet.key, facet]));
+      const domains = PID5_DOMAINS.map((domain) => {
+        const scores = domain.facets.map((key) => facetByKey.get(key)?.score ?? 0);
+        return {
+          key: domain.key,
+          label: domain.label,
+          score: round2(scores.reduce((sum, value) => sum + value, 0) / scores.length),
+          max: 3,
+          tone: 'neutral' as const,
+        };
+      });
+      const overall = round2(
+        facetScores.reduce((sum, facet) => sum + facet.score, 0) / facetScores.length,
+      );
+      const safety = safetyForPid5sf(answers);
+      return {
+        ...base,
+        score: overall,
+        band: bandFor(assessment, overall),
+        positive: false,
+        verdict: '25 个具体特质与 5 个领域的维度剖面',
+        counted:
+          '100 个条目按 25 个 facet 取均分（每个 facet 4 题，均分 0–3）；5 个 domain 取各自 3 个核心 facet 的均分。其余 10 个 facet 单独报告，不并入 domain。',
+        subscales: domains,
+        facets: facetScores,
+        safety,
+        actionLevel: safety?.level === 'urgent' ? 'urgent' : safety?.level === 'caution' ? 'evaluate' : 'routine',
+      };
+    }
+
+    case 'pdq4': {
+      const subscales: SubscaleScore[] = PDQ_SCALES.map((scale) => {
+        const score = scale.items.reduce(
+          (total, itemNumber) => total + pdqItemScore(answers, itemNumber),
+          0,
+        );
+        const positive = score >= scale.cutoff;
+        return {
+          key: scale.key,
+          label: scale.label,
+          score,
+          max: scale.items.length,
+          cutoff: scale.cutoff,
+          positive,
+          tone: positive ? 'red' : score === scale.cutoff - 1 ? 'amber' : 'sage',
+        };
+      });
+
+      const uniqueScoredItems = new Set<number>();
+      for (const scale of PDQ_SCALES) {
+        for (const itemNumber of scale.items) uniqueScoredItems.add(itemNumber);
+      }
+      const score = Array.from(uniqueScoredItems).reduce(
+        (total, itemNumber) => total + pdqItemScore(answers, itemNumber),
+        0,
+      );
+      const tooGood =
+        (answers['pdq4-12'] === 0 ? 1 : 0) +
+        (answers['pdq4-25'] === 0 ? 1 : 0) +
+        (answers['pdq4-38'] === 0 ? 1 : 0) +
+        (answers['pdq4-51'] === 1 ? 1 : 0);
+      const suspect = (answers['pdq4-64'] === 1 ? 1 : 0) + (answers['pdq4-76'] === 1 ? 1 : 0);
+      const validity: ValidityScore[] = [
+        {
+          key: 'tooGood',
+          label: '过度良好作答',
+          score: tooGood,
+          max: 4,
+          note: '4 个效度条目中，落在过度良好方向的个数。',
+          flagged: tooGood >= 3,
+        },
+        {
+          key: 'suspect',
+          label: '可疑作答',
+          score: suspect,
+          max: 2,
+          note: '2 个可疑作答条目中回答“是”的个数。',
+          flagged: suspect >= 1,
+        },
+      ];
+      const validityFlagged = validity.some((item) => item.flagged);
+      const positiveCount = subscales.filter((item) => item.positive).length;
+      const positive = positiveCount > 0;
+      const safety = safetyForPdq4(answers);
+      let verdict = positive
+        ? `${positiveCount} 个分量表达到筛查界值`
+        : '没有分量表达到筛查界值';
+      if (validityFlagged) verdict += '；效度提示需核对';
+
+      return {
+        ...base,
+        score,
+        band: bandFor(assessment, score),
+        positive,
+        verdict,
+        counted:
+          '12 个分量表共 93 个计分单元。第 60 题在分裂样与分裂型中共享，总分只计一次；第 106、107 题按成组子题折算。',
+        subscales,
+        validity,
+        safety,
+        actionLevel: positive || safety ? 'evaluate' : validityFlagged || score >= 20 ? 'discuss' : 'routine',
+      };
+    }
+
     case 'npd': {
       const score = sumAnswers(assessment, answers);
       const band = bandFor(assessment, score);

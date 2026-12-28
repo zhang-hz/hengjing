@@ -1,4 +1,6 @@
 import type { Assessment } from '../types';
+import { pid5sf } from './pid5sf';
+import { pdq4 } from './pdq4';
 
 /**
  * Content and scoring thresholds are kept in one place so the UI can never
@@ -575,7 +577,7 @@ const mdq: Assessment = {
   resultTag: 'MDQ',
 };
 
-export const ASSESSMENTS: Assessment[] = [npd, phq9, gad7, pcl5, asrs, mdq];
+export const ASSESSMENTS: Assessment[] = [pdq4, pid5sf, npd, phq9, gad7, pcl5, asrs, mdq];
 
 export const ASSESSMENT_BY_ID = Object.fromEntries(
   ASSESSMENTS.map((assessment) => [assessment.id, assessment]),

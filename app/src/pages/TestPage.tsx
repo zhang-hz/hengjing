@@ -14,6 +14,7 @@ import {
 import { Brand } from '../components/Brand';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { AssessmentIcon } from '../components/Icon';
+import { LongFormView } from '../components/LongFormView';
 import type { Assessment, ProgressState } from '../types';
 
 export function TestPage({
@@ -66,7 +67,6 @@ export function TestPage({
             <Button
               className="rounded-full text-ink"
               onPress={() => {
-                window.clearTimeout(undefined);
                 notify('进度已保存，可以稍后继续');
                 onExit();
               }}
@@ -78,23 +78,42 @@ export function TestPage({
           </div>
         </header>
 
-        <QuestionView
-          assessment={assessment}
-          onComplete={async (answers, startedAt) => {
-            if (finishing) return;
-            setFinishing(true);
-            try {
-              await onComplete(answers, startedAt);
-            } catch {
-              setFinishing(false);
-              notify('暂时无法生成结果，请稍后再试');
-            }
-          }}
-          onExit={onExit}
-          onRestart={() => setRestartOpen(true)}
-          onUpdateProgress={onUpdateProgress}
-          progress={progress}
-        />
+        {assessment.pageSize && assessment.pageSize > 1 ? (
+          <LongFormView
+            assessment={assessment}
+            onComplete={async (answers, startedAt) => {
+              if (finishing) return;
+              setFinishing(true);
+              try {
+                await onComplete(answers, startedAt);
+              } catch {
+                setFinishing(false);
+                notify('暂时无法生成结果，请稍后再试');
+              }
+            }}
+            onRestart={() => setRestartOpen(true)}
+            onUpdateProgress={onUpdateProgress}
+            progress={progress}
+          />
+        ) : (
+          <QuestionView
+            assessment={assessment}
+            onComplete={async (answers, startedAt) => {
+              if (finishing) return;
+              setFinishing(true);
+              try {
+                await onComplete(answers, startedAt);
+              } catch {
+                setFinishing(false);
+                notify('暂时无法生成结果，请稍后再试');
+              }
+            }}
+            onExit={onExit}
+            onRestart={() => setRestartOpen(true)}
+            onUpdateProgress={onUpdateProgress}
+            progress={progress}
+          />
+        )}
         <div className="pb-8 text-center text-xs leading-6 text-ink-soft">
           如你正处于危机，请拨打 12356，或 120 / 110。
         </div>
