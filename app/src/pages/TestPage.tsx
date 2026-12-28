@@ -175,45 +175,11 @@ function TestIntro({
               <IntroFact icon={<ShieldCheck className="size-4" />} label="判读" value={assessment.facts.threshold} />
             </div>
 
-            <div className="mt-8 grid gap-4">
-              {assessment.intro.bullets.map((bullet) => (
-                <div className="flex items-start gap-3 text-sm leading-7 text-ink-soft" key={bullet}>
-                  <span className="mt-[5px] grid size-4 shrink-0 place-items-center rounded-full bg-sage text-forest">
-                    <Check className="size-2.5" strokeWidth={3} />
-                  </span>
-                  {bullet}
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-8 rounded-2xl border border-hairline/80 bg-cream px-4 py-3">
-              <p className="text-xs leading-6 text-ink-soft">{assessment.about}</p>
-            </div>
-
-            <details className="group mt-5">
-              <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium text-ink-soft transition-colors hover:text-ink [&::-webkit-details-marker]:hidden">
-                <span className="grid size-5 place-items-center rounded-full border border-hairline text-[11px] transition-transform group-open:rotate-45">
-                  +
-                </span>
-                这项测评的判读边界
-              </summary>
-              <ul className="mt-4 grid gap-2.5 pl-7">
-                {assessment.intro.limits.map((limit) => (
-                  <li className="text-sm leading-7 text-ink-soft" key={limit}>
-                    {limit}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 pl-7 text-xs leading-5 text-ink-soft/80">来源：{assessment.source}</p>
-            </details>
           </div>
 
           <aside className="lg:pt-12">
             <div className="rounded-[2rem] border border-hairline/90 bg-cream p-6 shadow-card">
               <p className="eyebrow text-copper">开始前</p>
-              <p className="mt-4 text-sm leading-7 text-ink-soft">
-                请确认你已理解下面的事项。这一步只是让结果更可靠，不会保存你的身份信息。
-              </p>
 
               <div className="mt-6 grid gap-4">
                 <Checkbox
@@ -259,9 +225,9 @@ function TestIntro({
                 开始作答
                 <ArrowRight className="size-4" />
               </Button>
-              <p className="mt-3 text-center text-xs leading-5 text-ink-soft">
-                {allChecked ? '准备好后再开始；中途可以随时离开。' : '请先勾选上方确认项。'}
-              </p>
+              {!allChecked ? (
+                <p className="mt-3 text-center text-xs leading-5 text-ink-soft">请先勾选确认项</p>
+              ) : null}
             </div>
           </aside>
         </div>
