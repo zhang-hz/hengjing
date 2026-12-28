@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Toast, toast } from '@heroui/react';
 import { AppShell, type AppSection } from './components/AppShell';
 import { ASSESSMENT_BY_ID } from './data/assessments';
 import { APP_VERSION } from './lib/constants';
@@ -25,11 +26,6 @@ import type {
   ResultRecord,
   ScaleId,
 } from './types';
-
-interface ToastState {
-  id: number;
-  message: string;
-}
 
 function routeActive(route: AppRoute): AppSection | undefined {
   if (route.name === 'home') return 'home';
@@ -62,8 +58,6 @@ export default function App() {
   const [route, setRoute] = useState<AppRoute>(() => parseRoute(window.location.hash));
   const [progressMap, setProgressMap] = useState<ProgressMap>(() => loadProgress());
   const [results, setResults] = useState<ResultRecord[]>(() => loadResults());
-  const [toast, setToast] = useState<ToastState | null>(null);
-  const toastTimer = useRef<number | null>(null);
 
   useEffect(() => {
     const handleHashChange = () => {
@@ -78,12 +72,6 @@ export default function App() {
     document.title = documentTitle(route);
   }, [route]);
 
-  useEffect(() => {
-    return () => {
-      if (toastTimer.current) window.clearTimeout(toastTimer.current);
-    };
-  }, []);
-
   const latestProgress = useMemo(() => {
     return Object.values(progressMap)
       .filter((item): item is ProgressState => Boolean(item))
@@ -91,9 +79,7 @@ export default function App() {
   }, [progressMap]);
 
   function notify(message: string) {
-    setToast({ id: Date.now(), message });
-    if (toastTimer.current) window.clearTimeout(toastTimer.current);
-    toastTimer.current = window.setTimeout(() => setToast(null), 2800);
+    toast(message);
   }
 
   function updateProgress(next: ProgressState) {
@@ -194,6 +180,7 @@ export default function App() {
     const assessment = ASSESSMENT_BY_ID[route.id];
     return (
       <>
+        <Toast.Provider />
         <TestPage
           assessment={assessment}
           notify={notify}
@@ -204,7 +191,6 @@ export default function App() {
           onUpdateProgress={updateProgress}
           progress={progressMap[assessment.id]}
         />
-        <Toast toast={toast} />
       </>
     );
   }
@@ -214,7 +200,8 @@ export default function App() {
 
   return (
     <>
-      <AppShell active={routeActive(route)} latestProgress={latestProgress} onStart={handleHeaderStart}>
+      <Toast.Provider />
+      <AppShell active={routeActive(route)} onStart={handleHeaderStart}>
         {route.name === 'home' ? (
           <HomePage latestProgress={latestProgress} progressMap={progressMap} results={results} />
         ) : null}
@@ -243,23 +230,8 @@ export default function App() {
           <NotFoundView description="这个地址不存在，或测评已经下线。" title="页面不存在" />
         ) : null}
       </AppShell>
-      <Toast toast={toast} />
       <span className="sr-only">{APP_VERSION}</span>
     </>
-  );
-}
-
-function Toast({ toast }: { toast: ToastState | null }) {
-  if (!toast) return null;
-  return (
-    <div
-      aria-live="polite"
-      className="fixed bottom-6 left-1/2 z-[120] w-max max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-full border border-white/10 bg-ink px-5 py-3 text-sm font-medium text-cream shadow-overlay animate-soft-in"
-      key={toast.id}
-      role="status"
-    >
-      {toast.message}
-    </div>
   );
 }
 

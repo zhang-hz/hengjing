@@ -1,46 +1,46 @@
-import { Button } from '@heroui/react';
+import { useState } from 'react';
+import { Button, Drawer } from '@heroui/react';
 import {
   BookOpen,
   ClipboardList,
+  Gauge,
   Layers,
   LayoutDashboard,
+  Menu,
   Plus,
 } from 'lucide-react';
-import { ASSESSMENT_BY_ID } from '../data/assessments';
 import { navigate } from '../lib/router';
-import type { ProgressState } from '../types';
-import { AppHeader } from './AppHeader';
 import { Brand } from './Brand';
 
 export type AppSection = 'home' | 'npdTools' | 'reports' | 'method';
 
 const NAV: Array<{
   label: string;
-  href: string;
+  path: string;
   key: AppSection;
   icon: typeof LayoutDashboard;
 }> = [
-  { label: '测评中心', href: '#/', key: 'home', icon: LayoutDashboard },
-  { label: '我的报告', href: '#/reports', key: 'reports', icon: ClipboardList },
-  { label: 'NPD 评估', href: '#/npd-tools', key: 'npdTools', icon: Layers },
-  { label: '方法学', href: '#/method', key: 'method', icon: BookOpen },
+  { label: '测评中心', path: '/', key: 'home', icon: Gauge },
+  { label: '我的报告', path: '/reports', key: 'reports', icon: ClipboardList },
+  { label: 'NPD 评估', path: '/npd-tools', key: 'npdTools', icon: Layers },
+  { label: '方法学', path: '/method', key: 'method', icon: BookOpen },
 ];
 
 export function AppShell({
   active,
   children,
   onStart,
-  latestProgress,
 }: {
   active?: AppSection;
   children: React.ReactNode;
   onStart: () => void;
-  latestProgress?: ProgressState;
 }) {
-  const latestAssessment = latestProgress ? ASSESSMENT_BY_ID[latestProgress.testId] : undefined;
-  const latestAnswered = latestAssessment
-    ? latestAssessment.items.filter((item) => latestProgress?.answers[item.id] !== undefined).length
-    : 0;
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  function go(path: string) {
+    setMenuOpen(false);
+    navigate(path);
+  }
 
   return (
     <div className="min-h-screen bg-background">
@@ -50,7 +50,7 @@ export function AppShell({
         </div>
         <div className="px-4">
           <Button
-            className="min-h-10 w-full rounded-xl text-sm"
+            className="min-h-10 w-full"
             fullWidth
             onPress={onStart}
             size="md"
@@ -61,52 +61,84 @@ export function AppShell({
         </div>
 
         <nav aria-label="主导航" className="mt-6 flex-1 px-3">
-          <p className="px-3 pb-2 text-[10px] font-semibold tracking-[0.16em] text-ink-soft/65">导航</p>
           <div className="grid gap-1">
             {NAV.map((item) => {
               const Icon = item.icon;
-              const current = active === item.key;
               return (
-                <a
-                  className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition-colors ${
-                    current
-                      ? 'bg-sage font-semibold text-ink'
-                      : 'text-ink-soft hover:bg-paper hover:text-ink'
-                  }`}
-                  href={item.href}
+                <Button
+                  className="justify-start"
+                  fullWidth
                   key={item.key}
+                  onPress={() => go(item.path)}
+                  size="md"
+                  variant={active === item.key ? 'secondary' : 'ghost'}
                 >
                   <Icon className="size-[18px]" strokeWidth={1.8} />
                   {item.label}
-                </a>
+                </Button>
               );
             })}
           </div>
-
-          {latestProgress && latestAssessment ? (
-            <div className="mt-6 px-1">
-              <p className="px-2 pb-2 text-[10px] font-semibold tracking-[0.16em] text-ink-soft/65">继续上次</p>
-              <button
-                className="w-full rounded-2xl border border-hairline bg-paper p-3 text-left transition-colors hover:border-ink/20"
-                onClick={() => navigate(`/test/${latestAssessment.id}`)}
-                type="button"
-              >
-                <span className="block text-[11px] text-ink-soft">进行中</span>
-                <span className="mt-1 block text-sm font-semibold leading-6 text-ink">
-                  {latestAssessment.name}
-                </span>
-                <span className="mt-1 block text-xs text-ink-soft">
-                  {latestAnswered} / {latestAssessment.items.length} 题
-                </span>
-              </button>
-            </div>
-          ) : null}
         </nav>
-
       </aside>
 
       <div className="lg:pl-[248px]">
-        <AppHeader active={active} className="lg:hidden" onStart={onStart} />
+        <header className="no-print sticky top-0 z-40 flex h-[64px] items-center justify-between border-b border-hairline bg-background/92 px-4 backdrop-blur-xl sm:px-6 lg:hidden">
+          <Brand />
+          <Button
+            aria-label="打开导航"
+            isIconOnly
+            onPress={() => setMenuOpen(true)}
+            size="sm"
+            variant="tertiary"
+          >
+            <Menu className="size-5" />
+          </Button>
+        </header>
+
+        <Drawer.Backdrop isOpen={menuOpen} onOpenChange={setMenuOpen}>
+          <Drawer.Content placement="left">
+            <Drawer.Dialog>
+              <Drawer.CloseTrigger />
+              <Drawer.Header>
+                <Drawer.Heading>导航</Drawer.Heading>
+              </Drawer.Header>
+              <Drawer.Body>
+                <nav aria-label="移动端导航" className="flex flex-col gap-2">
+                  {NAV.map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <Button
+                        className="justify-start"
+                        fullWidth
+                        key={item.key}
+                        onPress={() => go(item.path)}
+                        size="lg"
+                        variant={active === item.key ? 'secondary' : 'ghost'}
+                      >
+                        <Icon className="size-5" strokeWidth={1.8} />
+                        {item.label}
+                      </Button>
+                    );
+                  })}
+                </nav>
+                <Button
+                  className="mt-6 w-full"
+                  fullWidth
+                  onPress={() => {
+                    setMenuOpen(false);
+                    onStart();
+                  }}
+                  size="lg"
+                >
+                  <Plus className="size-4" />
+                  开始新评估
+                </Button>
+              </Drawer.Body>
+            </Drawer.Dialog>
+          </Drawer.Content>
+        </Drawer.Backdrop>
+
         <main className="mx-auto w-full max-w-[1400px] px-4 pb-12 pt-5 sm:px-6 lg:px-8 lg:pt-7">
           {children}
         </main>
