@@ -1,0 +1,387 @@
+[
+  {
+    "id": "psqi-1",
+    "displayNumber": "1",
+    "text": "过去一个月里，你通常几点上床睡觉？",
+    "input": {
+      "type": "time"
+    }
+  },
+  {
+    "id": "psqi-2",
+    "displayNumber": "2",
+    "text": "过去一个月里，你通常需要多少分钟才能入睡？",
+    "input": {
+      "type": "number",
+      "min": 0,
+      "max": 720,
+      "step": 5,
+      "unit": "分钟"
+    }
+  },
+  {
+    "id": "psqi-3",
+    "displayNumber": "3",
+    "text": "过去一个月里，你通常几点起床？",
+    "input": {
+      "type": "time"
+    }
+  },
+  {
+    "id": "psqi-4",
+    "displayNumber": "4",
+    "text": "过去一个月里，你每夜实际睡眠通常有几个小时？",
+    "input": {
+      "type": "number",
+      "min": 0,
+      "max": 24,
+      "step": 0.5,
+      "unit": "小时"
+    }
+  },
+  {
+    "id": "psqi-5a",
+    "displayNumber": "5a",
+    "text": "入睡困难（30 分钟内不能入睡）",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5b",
+    "displayNumber": "5b",
+    "text": "夜间易醒或早醒",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5c",
+    "displayNumber": "5c",
+    "text": "夜间去厕所",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5d",
+    "displayNumber": "5d",
+    "text": "呼吸不畅",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5e",
+    "displayNumber": "5e",
+    "text": "咳嗽或鼾声高",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5f",
+    "displayNumber": "5f",
+    "text": "感觉冷",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5g",
+    "displayNumber": "5g",
+    "text": "感觉热",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5h",
+    "displayNumber": "5h",
+    "text": "做噩梦",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5i",
+    "displayNumber": "5i",
+    "text": "疼痛不适",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-5j",
+    "displayNumber": "5j",
+    "text": "其他影响睡眠的事情",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-6",
+    "displayNumber": "6",
+    "text": "过去一个月里，总的来说你对自己的睡眠质量评价如何？",
+    "options": [
+      {
+        "value": 0,
+        "label": "很好"
+      },
+      {
+        "value": 1,
+        "label": "较好"
+      },
+      {
+        "value": 2,
+        "label": "较差"
+      },
+      {
+        "value": 3,
+        "label": "很差"
+      }
+    ]
+  },
+  {
+    "id": "psqi-7",
+    "displayNumber": "7",
+    "text": "过去一个月里，你是否使用过药物助眠（医生开的或自行购买的）？",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-8",
+    "displayNumber": "8",
+    "text": "过去一个月里，你多经常在开车、吃饭或参加社交活动时感到困倦？",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "不到每周一次"
+      },
+      {
+        "value": 2,
+        "label": "每周一两次"
+      },
+      {
+        "value": 3,
+        "label": "每周三次或更多"
+      }
+    ]
+  },
+  {
+    "id": "psqi-9",
+    "displayNumber": "9",
+    "text": "过去一个月里，你在做事情时多经常感到精力不足？",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有"
+      },
+      {
+        "value": 1,
+        "label": "偶尔有"
+      },
+      {
+        "value": 2,
+        "label": "有时有"
+      },
+      {
+        "value": 3,
+        "label": "经常有"
+      }
+    ]
+  },
+  {
+    "id": "psqi-10",
+    "displayNumber": "10",
+    "text": "你有同床或同室的伴侣吗？（不计分，仅用于了解睡眠环境）",
+    "options": [
+      {
+        "value": 0,
+        "label": "没有同床或同室的人"
+      },
+      {
+        "value": 1,
+        "label": "伴侣/同室人在另一个房间"
+      },
+      {
+        "value": 2,
+        "label": "同室但不同床"
+      },
+      {
+        "value": 3,
+        "label": "同床"
+      }
+    ]
+  }
+]

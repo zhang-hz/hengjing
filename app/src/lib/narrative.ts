@@ -6,6 +6,74 @@ function pctPhrase(value: number): string {
 
 export function buildNarrative(assessment: Assessment, result: ComputedResult): ResultNarrative {
   switch (assessment.id) {
+    case 'psqi': {
+      const positive = result.positive;
+      const headline = positive ? '睡眠质量值得进一步评估' : 'PSQI 总分处于较好范围';
+      const components = result.subscales ?? [];
+      return {
+        headline,
+        meaning: [
+          `PSQI 总分 ${result.score}/21，7 个成分分别为睡眠质量、入睡时间、睡眠时间、睡眠效率、睡眠障碍、催眠药物和日间功能。`,
+          '常用筛查界值为总分 >5；分数越高，表示最近一个月的睡眠问题越多。',
+          components.length > 0
+            ? `各成分得分为：${components.map((component) => `${component.label} ${component.score}`).join('、')}。`
+            : '各成分分数见报告。',
+        ],
+        limits: [
+          'PSQI 是睡眠质量自评，不是诊断；失眠、睡眠呼吸暂停、不宁腿、药物或情绪问题需要进一步评估。',
+          '它只反映最近一个月；轮班、照护、急性压力或环境变化会影响结果。',
+          '打鼾伴呼吸暂停、白天严重嗜睡、开车打瞌睡或危及安全的情况，应尽快就医，不能只看总分。',
+        ],
+        nextSteps: positive
+          ? [
+              '建议与精神科、睡眠专科或全科医生讨论，尤其是存在打鼾、憋醒、白天嗜睡或长期失眠时。',
+              '可以先记录 1–2 周的睡眠时间、入睡耗时、夜醒次数和白天精力，帮助评估。',
+            ]
+          : [
+              '如果睡眠问题仍然影响白天精力或情绪，不要因为分数低就忽略。',
+              '保持规律作息，并记录最困扰你的具体睡眠问题；必要时与专业人员讨论。',
+            ],
+        clinicianPrompt: `我完成了 PSQI，总分 ${result.score}/21${components.length > 0 ? `，成分分为：${components.map((component) => `${component.label} ${component.score}`).join('、')}` : ''}。我想讨论最近一个月的睡眠问题是否需要进一步评估，以及是否有打鼾、呼吸暂停或白天嗜睡等情况。`,
+      };
+    }
+
+    case 'hcl32': {
+      const positive = result.positive;
+      const headline = positive ? '轻躁狂症状值得进一步评估' : '这次没有达到常用筛查界值';
+      const meaning = positive
+        ? [
+            `32 个条目中有 ${result.score} 项为“是”，达到常用筛查界值（≥14）。`,
+            '它提示你可能经历过精力、活动、社交、思维速度或冲动明显高于平常的时期。',
+            '这只是一种筛查线索，不能区分双相 I 型、双相 II 型或单相抑郁。',
+          ]
+        : [
+            `32 个条目中有 ${result.score} 项为“是”，低于常用筛查界值（≥14）。`,
+            '阴性不能排除双相障碍，尤其在目前处于抑郁期、过去只有轻微轻躁狂或回忆不准确时。',
+          ];
+      const limits = [
+        'HCL-32 是筛查工具，不是诊断；诊断需要临床访谈、病程、功能损害和鉴别诊断。',
+        '轻躁狂常被回忆为“状态特别好”，也可能被忽略；抑郁期尤其容易漏报。',
+        '睡眠不足、物质使用、ADHD、甲状腺问题、边缘型特质等也可能造成类似表现。',
+        '部分中国研究使用 12 分作为更敏感的筛查界值；本页以 14 分作为常用界值，12–13 分也值得留意。',
+      ];
+      const nextSteps = positive
+        ? [
+            '建议预约精神科，尤其是近期有严重失眠、冲动、自伤风险或抑郁治疗效果不佳时。',
+            '如果方便，带上过去“状态特别高”的具体例子和时间线，帮助医生判断。',
+          ]
+        : [
+            '如果之后出现明显的精力、睡眠、社交或冲动变化，再次测评或直接告诉医生。',
+            '如果正在治疗抑郁但效果不佳，可以请医生重新评估是否存在双相谱系可能。',
+          ];
+      return {
+        headline,
+        meaning,
+        limits,
+        nextSteps,
+        clinicianPrompt: `我做了 HCL-32，32 项中有 ${result.score} 项回答“是”。我想讨论这些精力、活动和情绪变化是否持续或反复出现，对生活造成了什么影响，以及是否需要进一步评估双相谱系。`,
+      };
+    }
+
     case 'scl90': {
       const positiveFactors = (result.subscales ?? []).filter((factor) => factor.positive);
       const positiveCount = result.conditions?.[1]?.detail ?? '';

@@ -10,6 +10,7 @@ import type {
   ValidityScore,
 } from '../types';
 import { PID5_DOMAINS, PID5_FACETS } from '../data/pid5sf';
+import { PSQI_COMPONENTS } from '../data/psqi';
 import { SCL90_FACTORS } from '../data/scl90';
 
 function bandFor(assessment: Assessment, score: number): Band {
@@ -150,6 +151,90 @@ export function computeResult(assessment: Assessment, answers: Record<string, nu
   };
 
   switch (assessment.scoring) {
+    case 'psqi': {
+      const q1 = answers['psqi-1'] ?? 0;
+      const q2 = answers['psqi-2'] ?? 0;
+      const q3 = answers['psqi-3'] ?? 0;
+      const q4 = answers['psqi-4'] ?? 0;
+      const q6 = answers['psqi-6'] ?? 0;
+      const q7 = answers['psqi-7'] ?? 0;
+      const q8 = answers['psqi-8'] ?? 0;
+      const q9 = answers['psqi-9'] ?? 0;
+      const q5a = answers['psqi-5a'] ?? 0;
+      const q5bToJ = ['5b', '5c', '5d', '5e', '5f', '5g', '5h', '5i', '5j'].reduce(
+        (sum, key) => sum + (answers[`psqi-${key}`] ?? 0),
+        0,
+      );
+
+      const latencyRecoded = q2 <= 15 ? 0 : q2 <= 30 ? 1 : q2 <= 60 ? 2 : 3;
+      const sleepLatency =
+        latencyRecoded + q5a === 0
+          ? 0
+          : latencyRecoded + q5a <= 2
+            ? 1
+            : latencyRecoded + q5a <= 4
+              ? 2
+              : 3;
+      const sleepDuration = q4 > 7 ? 0 : q4 > 6 ? 1 : q4 > 5 ? 2 : 3;
+      const minutesInBedRaw = q3 - q1;
+      const minutesInBed = minutesInBedRaw <= 0 ? minutesInBedRaw + 1440 : minutesInBedRaw;
+      const efficiencyValue = minutesInBed > 0 ? (q4 / (minutesInBed / 60)) * 100 : 0;
+      const sleepEfficiency = efficiencyValue >= 85 ? 0 : efficiencyValue >= 75 ? 1 : efficiencyValue >= 65 ? 2 : 3;
+      const sleepDisturbance = q5bToJ === 0 ? 0 : q5bToJ <= 9 ? 1 : q5bToJ <= 18 ? 2 : 3;
+      const daytimeDysfunction = q8 + q9 === 0 ? 0 : q8 + q9 <= 2 ? 1 : q8 + q9 <= 4 ? 2 : 3;
+      const scores: Record<string, number> = {
+        sleepQuality: q6,
+        sleepLatency,
+        sleepDuration,
+        sleepEfficiency,
+        sleepDisturbance,
+        sleepMedication: q7,
+        daytimeDysfunction,
+      };
+      const total = Object.values(scores).reduce((sum, value) => sum + value, 0);
+      return {
+        ...base,
+        score: total,
+        band: bandFor(assessment, total),
+        positive: total > assessment.cutoff,
+        verdict:
+          total > assessment.cutoff
+            ? 'PSQI 总分提示睡眠质量差'
+            : 'PSQI 总分处于较好范围',
+        counted:
+          '7 个成分各 0–3 分，相加为 0–21 分；总分 >5 提示睡眠质量差。第 10 题（同床/同室情况）不计分。',
+        subscales: PSQI_COMPONENTS.map((component) => ({
+          key: component.key,
+          label: component.label,
+          score: scores[component.key],
+          max: 3,
+          tone: 'neutral' as const,
+        })),
+        actionLevel: total > assessment.cutoff ? 'discuss' : 'routine',
+      };
+    }
+
+    case 'hcl32': {
+      const score = assessment.items.reduce(
+        (total, item) => total + (answers[item.id] === 1 ? 1 : 0),
+        0,
+      );
+      const band = bandFor(assessment, score);
+      return {
+        ...base,
+        score,
+        band,
+        positive: score >= assessment.cutoff,
+        verdict:
+          score >= assessment.cutoff
+            ? '达到 HCL-32 常用筛查界值'
+            : '低于 HCL-32 常用筛查界值',
+        counted:
+          '32 个条目中回答“是”的个数；“不适用”和“否”都不计分。常用筛查界值为 ≥14 项。',
+        actionLevel: score >= assessment.cutoff ? 'evaluate' : score >= 12 ? 'discuss' : 'routine',
+      };
+    }
+
     case 'scl90': {
       const total = assessment.items.reduce(
         (sum, item) => sum + (answers[item.id] ?? 1),

@@ -2,7 +2,7 @@ import type { ProgressMap, ResultRecord, ScaleId } from '../types';
 
 const PROGRESS_KEY = 'hengjing.progress.v1';
 const RESULTS_KEY = 'hengjing.results.v1';
-const SCALE_IDS: ScaleId[] = ['pdq4', 'pid5sf', 'asrs18', 'scl90', 'npd', 'phq9', 'gad7', 'pcl5', 'asrs', 'mdq'];
+const SCALE_IDS: ScaleId[] = ['pdq4', 'pid5sf', 'asrs18', 'scl90', 'hcl32', 'psqi', 'npd', 'phq9', 'gad7', 'pcl5', 'asrs', 'mdq'];
 const memory = new Map<string, string>();
 
 function readRaw(key: string): string | null {

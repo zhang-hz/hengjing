@@ -1,4 +1,4 @@
-export type ScaleId = 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScaleId = 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90' | 'hcl32' | 'psqi' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
 
 export type Tone = 'sage' | 'amber' | 'copper' | 'red' | 'neutral';
 
@@ -37,6 +37,14 @@ export interface AssessmentItem {
   safety?: boolean;
   /** Minimum response value that triggers the safety note. */
   safetyFrom?: number;
+  /** Numeric/time input used by instruments such as the PSQI. */
+  input?: {
+    type: 'time' | 'number';
+    min?: number;
+    max?: number;
+    step?: number;
+    unit?: string;
+  };
 }
 
 export interface Band {
@@ -46,7 +54,7 @@ export interface Band {
   tone: Tone;
 }
 
-export type ScoringKind = 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
+export type ScoringKind = 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90' | 'hcl32' | 'psqi' | 'npd' | 'phq9' | 'gad7' | 'pcl5' | 'asrs' | 'mdq';
 
 export interface Assessment {
   id: ScaleId;
@@ -55,11 +63,11 @@ export interface Assessment {
   name: string;
   fullName: string;
   category: string;
-  categoryKey: 'personality' | 'mood' | 'trauma' | 'attention' | 'bipolar' | 'general';
+  categoryKey: 'personality' | 'mood' | 'trauma' | 'attention' | 'bipolar' | 'general' | 'sleep';
   /** User-facing role, e.g. 快速自筛 / 症状筛查 / 完整筛查 / 维度剖面. */
   roleLabel: string;
   /** Optional result presentation; defaults to the single-score report. */
-  resultView?: 'score' | 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90';
+  resultView?: 'score' | 'pdq4' | 'pid5sf' | 'asrs18' | 'scl90' | 'psqi';
   icon: IconName;
   accent: string;
   /** Short card copy. */

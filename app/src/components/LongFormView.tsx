@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
-import { Alert, Button, Card, ProgressBar } from '@heroui/react';
+import { Alert, Button, Card, NumberField, ProgressBar, TimeField } from '@heroui/react';
 import { CircleAlert } from 'lucide-react';
+import { Time } from '@internationalized/date';
 import type { Assessment, ProgressState } from '../types';
 
 export function LongFormView({
@@ -38,6 +39,11 @@ export function LongFormView({
       currentIndex: pageStart,
       updatedAt: Date.now(),
     });
+  }
+
+  function toTimeValue(minutes: number | undefined): Time | null {
+    if (minutes === undefined) return null;
+    return new Time(Math.floor(minutes / 60), minutes % 60);
   }
 
   function goPrevious() {
@@ -100,19 +106,59 @@ export function LongFormView({
                   <span className="mr-2 text-xs text-ink-soft">{displayNumber}.</span>
                   {item.text}
                 </p>
-                <div aria-label={`第 ${displayNumber} 项选项`} className="mt-3 flex flex-wrap gap-2" role="group">
-                  {options.map((option) => (
-                    <Button
-                      aria-pressed={currentAnswer === option.value}
-                      key={option.value}
-                      onPress={() => selectOption(item.id, option.value)}
-                      size="sm"
-                      variant={currentAnswer === option.value ? 'primary' : 'secondary'}
+                {item.input?.type === 'time' ? (
+                  <div className="mt-3">
+                    <TimeField
+                      aria-label={item.text}
+                      onChange={(value) => {
+                        if (value) selectOption(item.id, value.hour * 60 + value.minute);
+                      }}
+                      value={toTimeValue(currentAnswer)}
                     >
-                      {option.label}
-                    </Button>
-                  ))}
-                </div>
+                      <TimeField.Group>
+                        <TimeField.Input>
+                          {(segment) => <TimeField.Segment segment={segment} />}
+                        </TimeField.Input>
+                      </TimeField.Group>
+                    </TimeField>
+                  </div>
+                ) : item.input?.type === 'number' ? (
+                  <div className="mt-3 flex flex-wrap items-center gap-2">
+                    <NumberField
+                      aria-label={item.text}
+                      maxValue={item.input.max}
+                      minValue={item.input.min}
+                      onChange={(value) => {
+                        if (value !== null) selectOption(item.id, value);
+                      }}
+                      step={item.input.step}
+                      value={currentAnswer ?? null}
+                    >
+                      <NumberField.Group>
+                        <NumberField.DecrementButton />
+                        <NumberField.Input />
+                        <NumberField.IncrementButton />
+                      </NumberField.Group>
+                    </NumberField>
+                    {item.input.unit ? (
+                      <span className="text-xs text-ink-soft">{item.input.unit}</span>
+                    ) : null}
+                  </div>
+                ) : (
+                  <div aria-label={`第 ${displayNumber} 项选项`} className="mt-3 flex flex-wrap gap-2" role="group">
+                    {options.map((option) => (
+                      <Button
+                        aria-pressed={currentAnswer === option.value}
+                        key={option.value}
+                        onPress={() => selectOption(item.id, option.value)}
+                        size="sm"
+                        variant={currentAnswer === option.value ? 'primary' : 'secondary'}
+                      >
+                        {option.label}
+                      </Button>
+                    ))}
+                  </div>
+                )}
                 {item.safety &&
                 currentAnswer !== undefined &&
                 currentAnswer >= (item.safetyFrom ?? 1) ? (

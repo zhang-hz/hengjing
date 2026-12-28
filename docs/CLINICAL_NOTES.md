@@ -15,10 +15,10 @@
 | ASRS-v1.1 6 项快速筛查 | 6 | 落在阈值区间的条目数 0–6 | ≥4 | 快速筛查 |
 | MDQ | 13+2 | 症状条目 ≥7、同时期发生、中度以上损害 | 三条件同时满足 | 双相谱系筛查 |
 | SCL-90 | 90 | 1–5；9 个症状维度 | 总分、阳性项目数与因子分 | 整体症状自评 |
-| HCL-32 | 32 | 二分/多选；轻躁狂症状 | 按原始研究界值 | 轻躁狂自评（待准入，补充 MDQ） |
-| PSQI | 19 | 7 个成分；总分 0–21 | >5 提示睡眠质量差 | 睡眠质量自评（待准入） |
+| HCL-32 | 32 | 是=1，否/不适用=0；总分 0–32 | ≥14（部分研究用 12） | 轻躁狂自评（补充 MDQ） |
+| PSQI | 19 | 7 个成分各 0–3；总分 0–21 | >5 提示睡眠质量差 | 睡眠质量自评 |
 
-当前实现状态：PDQ-4+ 完整版、PID-5-SF、ASRS-18 与 SCL-90 已接入（中文条目待临床复核）；HCL-32、PSQI 仍待接入。
+当前实现状态：本轮要求的 12 个量表均已接入；各中文版本的逐条临床复核仍在进行。
 
 ## 工具层级约束
 
@@ -97,6 +97,21 @@ PID-5-SF 是 DSM-5 人格障碍替代模型 Criterion B 的 100 题自评：25 �
 - 因子条目归属参考北京师范大学心理学部公开的 SCL-90 计分说明；中文条目列表参考公开中文版并修正明显打字错误。中文条目和因子归属仍需临床专业人员复核。
 - 第 15 题（“想结束自己的生命”）回答 2 分及以上时触发安全提示。
 
+### HCL-32 实现说明
+
+- 32 个轻躁狂症状条目；回答“是”计 1 分，“否”和“不适用”均计 0 分。第 7、29–32 题提供“不适用”选项。
+- 常用筛查界值为总分 ≥14；部分中国研究为减少漏筛也使用 12 分，本页以 14 分为主，12–13 分提示值得留意。
+- 中文条目参考公开中文版，并与 32 项轻躁狂症状清单的常用内容核对；中文措辞和“不适用”选项需临床复核。
+- HCL-32 是筛查工具，不区分双相 I 型、II 型或单相抑郁；诊断需要临床访谈、病程和功能损害评估。
+
+### PSQI 实现说明
+
+- 19 个自评条目：第 1–4 题为上床时间、入睡分钟数、起床时间、实际睡眠小时；第 5a–5j 为 10 类睡眠困扰频率；第 6–9 题为总体睡眠质量、助眠药物、日间困倦与精力；第 10 题为同床/同室情况（不计分）。
+- 7 个成分：睡眠质量（第 6 题）、入睡时间（第 2 题与 5a）、睡眠时间（第 4 题）、睡眠效率（第 1、3、4 题）、睡眠障碍（5b–5j）、催眠药物（第 7 题）、日间功能（第 8、9 题）。各成分 0–3 分，总分 0–21 分；总分 >5 提示睡眠质量差。
+- 按 Buysse 等（1989）官方评分说明实现；伴侣/同室人他评的 5 项不进入自评问卷。
+- 目前只问第 5j 的频率，不收集“其他原因”的自由文本；若需要完整开放文本记录，应在后续版本单独设计。
+- 中文条目参考公开中文版；睡眠效率等涉及时间的计算仍需临床专业人员复核。
+
 ### 不在线实施的诊断工具
 
 #### SCID-5-PD 与 SCID-5-SPQ
@@ -140,6 +155,10 @@ DSM-5 人格障碍替代模型。完整版 220 题；25 题简版为 PID-5-BF。
 - Kessler RC, et al. The WHO Adult ADHD Self-Report Scale (ASRS). Psychol Med. 2005;35(2):245–256.
 - Adult ADHD Self-Report Scale (ASRS) v1.1 Symptom Checklist, 18-item version. New York University & Ronald C. Kessler; Chinese translation by Susan Shur-Fen Gau.
 - 金华, 吴文源, 张明园. 中国正常人SCL-90评定结果的初步分析. 中国神经精神疾病杂志. 1986;12(5):260–263.
+- Angst J, et al. The HCL-32: towards a self-assessment tool for hypomanic symptoms in outpatients. J Affect Disord. 2005;88(2):217–233.
+- Yang HC, et al. Validity of the 32-item Hypomania Checklist (HCL-32) in a clinical sample with mood disorders in China. BMC Psychiatry. 2011;11:84.
+- Buysse DJ, et al. The Pittsburgh Sleep Quality Index: a new instrument for psychiatric practice and research. Psychiatry Res. 1989;28(2):193–213.
+- 刘贤臣, 唐茂芹, 胡蕾, 等. 匹兹堡睡眠质量指数的信度和效度研究. 中华精神科杂志. 1996;29(2):103–107.
 - Hirschfeld RMA, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873–1875.
 - Yang HC, et al. Validity of the Chinese version Mood Disorder Questionnaire (MDQ) and the optimal cutoff screening bipolar disorders. Psychiatry Res. 2011;189(3):446–450.
 - Pincus AL, et al. Initial construction and validation of the Pathological Narcissism Inventory. Psychol Assess. 2009;21(3):365–379.
